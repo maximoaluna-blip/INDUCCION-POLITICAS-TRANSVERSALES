@@ -3,7 +3,7 @@
   "title": "Mi Compromiso con los Entornos Seguros",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Aquí no se aprende nada nuevo: se cobra lo aprendido. Vas a mirar tu grupo con el semáforo oficial de la Asociación —17 preguntas, cinco áreas, tres colores—, a recoger lo que fuiste escribiendo curso a curso, y a salir con dos compromisos con fecha (tres si te animas con el de Inclusión) que puedas llevar al próximo consejo. Es el último curso publicado de la ruta, y el único que mira a tu grupo entero.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-12-06",
   "icon": "🗺️",
   "duration": "60 minutos",
   "status": "active",
@@ -185,22 +185,24 @@
         "nextLabel": "Continuar: el semáforo 🚦",
         "questions": [
           {
-            "text": "Vuelves a leer las cinco frases que escribiste al cerrar cada curso. ¿Para qué sirve verlas juntas?",
+            "text": "Tu caja del Curso 03 salió vacía porque lo cursaste en otro dispositivo. ¿Qué escribes tú ahora en tu hoja?",
             "options": [
-              "Para ver que juntas ya son un plan al que solo le falta fecha.",
-              "Para elegir la mejor de las cinco y descartar las otras cuatro.",
-              "Para comprobar que hiciste los cinco cursos en el orden bueno."
+              "Escribes una cosa que vas a hacer distinto desde mañana mismo.",
+              "Escribes tres frases sobre qué haces si alguien te cuenta algo.",
+              "Escribes un ajuste para que tu grupo sea más abierto con todos."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "tres frases sobre qué haces si alguien te cuenta algo (Curso 03), un ajuste para que tu grupo sea más abierto (Curso 04)"
           },
           {
-            "text": "Una de esas cinco frases quedó sin cumplir. ¿Qué hace este curso con ella?",
+            "text": "Una de las cinco frases quedó sin cumplir. ¿Qué escribes en la reflexión de esta lección?",
             "options": [
-              "La usa como dato: es la que más dice sobre qué se te atraviesa.",
-              "La descarta, porque un compromiso incumplido ya no sirve de nada.",
-              "La repite igual, porque lo que se promete una vez se sostiene."
+              "Escribes de qué curso era y, en pocas palabras y sin nombres, qué habrías hecho distinto en el camino.",
+              "Escribes de qué curso era y, en pocas palabras y sin nombres, cuánto te faltó para cumplirla del todo.",
+              "Escribes de qué curso era y, en pocas palabras y sin nombres, qué se te cruzó en el camino."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Escribe solo de qué curso era (del 01 al 05) y, en pocas palabras y sin nombres, qué se cruzó."
           }
         ]
       },
@@ -266,22 +268,24 @@
         "nextLabel": "Continuar: el resto del semáforo 👦",
         "questions": [
           {
-            "text": "El ítem 4 del semáforo nombra un cargo con el vocabulario de 2023. ¿Cómo se contesta hoy?",
+            "text": "Al contestar el ítem 4 te preguntan quién recibe y gestiona hoy un caso en la ASC. ¿Qué respondes?",
             "options": [
-              "Leyéndolo como «sabemos por dónde se reporta y quién responde».",
-              "Preguntando al referente regional para que él gestione el caso.",
-              "Marcándolo en rojo, porque ese cargo se eliminó y no hay quien lo haga."
+              "El Comité de Gestión de Incidentes, según la Política de 2025.",
+              "El referente regional «Safe From Harm», según la Política de 2025.",
+              "El consejo de grupo con el jefe de grupo, según la Política de 2025."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "quien recibe y gestiona un caso hoy es el Comité de Gestión de Incidentes (Política Nacional A Salvo del Peligro, dic-2025, pp. 39-42)"
           },
           {
-            "text": "El semáforo de tu grupo sale con dos ítems en rojo y cinco en amarillo. El jefe de grupo propone dejar los amarillos para el año que viene. ¿Qué le dices?",
+            "text": "Un dirigente dice que todo el semáforo de Política mira solo a los adultos. ¿Qué dos ítems de Política nombran a todo el Grupo, jóvenes incluidos?",
             "options": [
-              "Que los amarillos también son aspectos a mejorar y entran en la lista.",
-              "Que los amarillos están aprobados y el plan solo mira los dos rojos.",
-              "Que hay que atacar los siete a la vez, porque todos son a mejorar."
+              "Los ítems 1 y 5, los de estar con menores y respetar límites.",
+              "Los ítems 2 y 3, los de antecedentes y signos del abuso.",
+              "Los ítems 4 y 6, los de conocer al referente y saber reportar."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Solo dos, la 4 y la 6, dicen «cada miembro del Grupo» y «todos los miembros del Grupo»: ahí ya entran los jóvenes"
           }
         ]
       },
@@ -366,22 +370,24 @@
         "nextLabel": "Continuar: tus compromisos ✍️",
         "questions": [
           {
-            "text": "El área de Compromiso juvenil tiene dos ítems. ¿Qué piden, en el fondo?",
+            "text": "Los dirigentes de tu grupo hablaron de protección con los jóvenes en el campamento de enero y no han vuelto a hacerlo. ¿Cada cuánto pide hacerlo el ítem de Compromiso juvenil?",
             "options": [
-              "Que los jóvenes sepan protegerse, no solo que se les proteja.",
-              "Que los jóvenes tengan un referente adulto asignado por rama.",
-              "Que los jóvenes firmen que conocen la política de su grupo."
+              "Una vez por campamento, de manera apropiada para su edad.",
+              "Una vez por trimestre, de manera apropiada para su edad.",
+              "Una vez por semestre, de manera apropiada para su edad."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Nuestros líderes están hablando sobre la protección de los niños, de manera apropiada para su edad, con niños, niñas y adolescentes una vez por trimestre."
           },
           {
-            "text": "Un dirigente de tu grupo dice: «lo de los baños diferenciados es exagerado, aquí nos conocemos todos». ¿En qué área del semáforo está ese ítem?",
+            "text": "Tu grupo ya tiene avisos para los baños y dos dirigentes en cada nocturna. ¿En qué áreas el semáforo deja de preguntar si tú proteges y pregunta si los demás saben?",
             "options": [
-              "En Programa: pregunta por lo que el grupo prevé antes de la actividad.",
-              "En Política: es una norma de conducta de los adultos con los jóvenes.",
-              "En Liderazgo: depende de que el equipo adulto lo trate en sus reuniones."
+              "En Compromiso juvenil y Compromiso de los padres, que suman cinco ítems.",
+              "En Programa y Compromiso juvenil, que suman seis ítems en total.",
+              "En Liderazgo y Programa, las dos áreas que suman seis ítems en total."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Las cinco últimas cambian de pregunta: ya no preguntan si proteges, preguntan si los jóvenes y sus familias lo saben."
           }
         ]
       },
@@ -448,22 +454,24 @@
         "nextLabel": "Continuar: llevarlo al consejo 📄",
         "questions": [
           {
-            "text": "Tres dirigentes de tu grupo escriben su compromiso para octubre. ¿Cuál de los tres se va a poder dar por cumplido —o no— sin que nadie discuta?",
+            "text": "Tres dirigentes escriben su compromiso. ¿Cuál falla porque nadie puede verlo desde fuera?",
             "options": [
-              "Hablar con las familias de mi unidad en la reunión del 18 de octubre.",
-              "Hablar con las familias cuando el jefe de grupo dé el visto bueno.",
-              "Hablar más seguido con las familias de mi unidad durante el trimestre."
+              "Que el consejo se tome en serio la protección en el grupo.",
+              "Hablar de protección con las familias cuando haya tiempo.",
+              "Estar más pendiente de los baños en las actividades."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "«Estar más pendiente de los baños» tampoco — falla la segunda, porque nadie puede verlo."
           },
           {
-            "text": "Tu semáforo sale con tres rojos en Compromiso de los padres, uno en Política y uno en Programa. Eliges enfocarte en padres. ¿Qué pasa con los otros dos rojos?",
+            "text": "Tu compromiso más claro es sobre Diversidad e Inclusión, por el ajuste del Curso 04. En el constructor de compromisos, ¿qué se te pide?",
             "options": [
-              "Se anotan y se vuelven a mirar cuando repitas la evaluación.",
-              "Se atienden también, que son solo dos y se resuelven más rápido.",
-              "Se dan por verdes, porque el área elegida fue otra y no hay tiempo."
+              "Elegir solo esa política, porque el semáforo ya te marcó una única área.",
+              "Elegir al menos dos políticas; marcar las tres también está permitido.",
+              "Elegir exactamente dos políticas, sin poder marcar la tercera."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Te pedimos dos, y es a propósito: el semáforo solo te mira por el lado de A Salvo del Peligro"
           }
         ]
       },
@@ -522,22 +530,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Llenas el semáforo por tu cuenta y otro dirigente lo llena aparte. En un ítem marcan colores distintos. ¿Qué es eso?",
+            "text": "Hiciste el semáforo en marzo y elegiste tus áreas. ¿Cuándo dice la hoja que vuelves a realizar la evaluación?",
             "options": [
-              "Un dato: la diferencia es justo lo que hay que hablar en consejo.",
-              "Un error de método: hay que repetirlo hasta que coincidan los dos.",
-              "Un empate: se toma el color intermedio y se sigue adelante."
+              "A lo largo del año, para ver cómo se está realizando el seguimiento.",
+              "Al final del año, para ver si todos los rojos quedaron en verde.",
+              "Cada vez que cambie la jefatura del grupo, para empezar de cero."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "volver a realizar esta evaluación a lo largo del año para ver cómo se está realizando el seguimiento"
           },
           {
-            "text": "Terminas este curso y descargas tu certificado. ¿Qué acredita exactamente?",
+            "text": "Te falta uno de los cuatro módulos oficiales de A Salvo del Peligro que exige la Asociación. ¿Dónde los encuentras enlazados?",
             "options": [
-              "Haber cursado esta formación; no sustituye los módulos oficiales.",
-              "Haber cursado esta formación y los módulos oficiales de la ASC.",
-              "Haber cursado esta formación y quedar habilitado para reportar."
+              "En el Curso 03, el que desarrolla la ruta de reporte.",
+              "En el Curso 05, el que habla de motivar al equipo.",
+              "En el Curso 01, en la lección «📋 Lo exigido»."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "los cuatro están enlazados en el Curso 01, lección «📋 Lo exigido»."
           }
         ]
       },

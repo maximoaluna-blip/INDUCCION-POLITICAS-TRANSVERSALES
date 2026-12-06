@@ -3,7 +3,7 @@
   "title": "Responsable de A Salvo del Peligro en un evento",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Un campamento distrital, un encuentro regional, un evento nacional: todos tienen que cumplir la Política A Salvo del Peligro. Aquí aprendes quién responde en cada escala, cómo se prepara el plan y el equipo antes, qué se vigila durante, qué haces cuando un dinamizador de ¡Óyeme! te enlaza un caso —y qué no te toca— y cómo se cierra el evento para que el siguiente sea mejor.",
-  "contentVersion": "2026-10-04",
+  "contentVersion": "2026-12-06",
   "icon": "🎪",
   "duration": "30 minutos",
   "status": "active",
@@ -150,22 +150,24 @@
         "nextLabel": "Continuar: antes del evento 📋",
         "questions": [
           {
-            "text": "En un evento masivo, la persona responsable del plan A Salvo del Peligro pide revisar con la Dirección el cronograma antes de publicarlo. La Dirección opina que eso es mezclar funciones. ¿Qué te propone la lección?",
+            "text": "Te designan como la persona responsable de que el plan A Salvo del Peligro se aplique en un evento masivo. ¿Cómo describe la Política tu trabajo?",
             "options": [
-              "Que la responsable tiene razón: el plan se aplica en cada decisión del programa, y por eso trabajan coordinadas.",
-              "Que la Dirección tiene razón: la persona responsable vela por el plan, y el programa es asunto de la Dirección.",
-              "Que lo más simple es que la persona responsable asuma también la Dirección, y así decide una sola mano."
+              "Coordinada con el Comité de Gestión de Incidentes, para que el plan se aplique en todas las etapas.",
+              "Coordinada con la Dirección del Evento, para que el plan se aplique en todas las etapas.",
+              "Coordinada con el Comité de Gestión de Incidentes, para que el plan se aplique durante el evento."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Además, se designa una persona responsable de que el plan se aplique en todas las etapas, que trabaja coordinada con la Dirección del Evento (p. 33)."
           },
           {
-            "text": "Tu Región va a organizar un campamento regional. ¿Quién arma el plan A Salvo del Peligro de ese evento?",
+            "text": "Tu Región va a organizar un campamento regional y quiere tener listo con tiempo el plan A Salvo del Peligro. ¿Quién arma ese plan, según la lección?",
             "options": [
-              "La Comisión Nacional de A Salvo del Peligro, con la de Gestión del Riesgo.",
-              "El Comisionado Regional de Gestión del Riesgo, con el equipo de la Región.",
-              "La persona responsable designada, con la Dirección del Evento regional."
+              "La Dirección del Evento regional, junto con la Comisión Nacional de Gestión del Riesgo.",
+              "El Comité de Gestión de Incidentes, junto con la Comisión Nacional de Gestión del Riesgo.",
+              "La Comisión Nacional de A Salvo del Peligro, junto con la Comisión Nacional de Gestión del Riesgo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Lo que cambia con la escala es quién responde por el plan: en los nacionales y regionales, la Comisión Nacional de A Salvo del Peligro"
           }
         ]
       },
@@ -226,22 +228,24 @@
         "nextLabel": "Continuar: durante el evento 👁️",
         "questions": [
           {
-            "text": "En la acreditación de un evento nacional, un dirigente del equipo de servicio no ha hecho el módulo A Salvo del Peligro. El jefe de su contingente propone devolverlo a casa para que no haya excepciones. ¿Qué te propone la lección?",
+            "text": "En la acreditación de un evento nacional, un dirigente del equipo de servicio llega sin el módulo A Salvo del Peligro. ¿Qué te propone la lección?",
             "options": [
-              "Que no se le devuelve: la Política prevé que haga el módulo ahí mismo, en el evento.",
-              "Que el jefe tiene razón: sin certificado no sirve, y el evento no puede abrir excepciones.",
-              "Que se le deja servir el primer día, si se compromete por escrito a enviar el certificado."
+              "Que haga el módulo ahí mismo, con los mecanismos que el evento dispone para hacerlo en sitio.",
+              "Que sirva solo en tareas sin contacto con jóvenes, y haga el módulo en línea al volver.",
+              "Que sirva acompañado por un adulto certificado, mientras completa el módulo en línea."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "En los eventos nacionales y regionales se le exige el curso o módulo ASP, y si alguien llega sin certificado, se dispone de los mecanismos para hacerlo en sitio (p. 33)."
           },
           {
-            "text": "Un dirigente del equipo de servicio propone mandar a los contingentes, dos semanas antes, cómo plantear una preocupación. La Dirección de este evento regional dice que sobra: con los QR del evento alcanza. ¿Qué te propone la lección?",
+            "text": "Preparas lo que se envía a los contingentes de un evento nacional antes de que lleguen. Según la Política Mundial que cita la lección, ¿qué debe incluir esa información?",
             "options": [
-              "Que el dirigente tiene razón: cómo reportar se sabe antes de llegar, no el día que hace falta.",
-              "Que la Dirección tiene razón: con los QR a la vista durante el evento, el aviso previo sobra.",
-              "Que se mande antes, pero a los jefes de contingente, para que ellos decidan cómo transmitirlo."
+              "Para todos, adultos y jóvenes: el código de prácticas y cómo plantear una preocupación.",
+              "Para todos, adultos y jóvenes: el código de prácticas y las rutas de atención del municipio.",
+              "Para todos, adultos y jóvenes: el código de prácticas y el manual de convivencia del evento."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Política Mundial pide dar a todos, adultos y jóvenes, la información del programa A Salvo del Peligro, incluido un código de prácticas y «cómo plantear las preocupaciones» (4.1)."
           }
         ]
       },
@@ -302,22 +306,24 @@
         "nextLabel": "Continuar: cuando te enlazan un caso 🚨",
         "questions": [
           {
-            "text": "Como responsable A Salvo del Peligro de un campamento nacional, defines qué recibe la cocina sobre la salud de los participantes. ¿Qué propuesta se ajusta a la lección?",
+            "text": "Como responsable A Salvo del Peligro de un campamento nacional, antes de abrirlo defines quién ve qué de la salud de los participantes. ¿Qué propuesta se ajusta a la lección?",
             "options": [
-              "Las alergias y dietas de cada participante, sin el resto de la ficha médica.",
-              "Las alergias y dietas, y los diagnósticos de quien toma medicación, por si hay una reacción.",
-              "Las fichas médicas completas, para que no tenga que preguntarle a nadie."
+              "Que la cocina tenga las alergias y dietas de cada participante, y los jefes de contingente, las fichas.",
+              "Que la cocina tenga alergias, dietas y medicación de cada participante, y los jefes de contingente, las fichas.",
+              "Que la cocina tenga las alergias y dietas de cada participante, y el puesto de salud, las fichas."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Que la cocina tenga las alergias y dietas de cada participante, que el puesto de salud tenga las fichas, y que nadie más necesite la lista."
           },
           {
-            "text": "A mitad de un evento nacional, al pasar la herramienta de monitoreo, ves que en un subcampo el QR del reporte quedó tapado por una carpa. ¿Qué te propone la lección?",
+            "text": "La Dirección de un encuentro regional te pide, como responsable A Salvo del Peligro, que diseñes desde cero la herramienta para monitorear el plan durante el evento. ¿Qué te propone la lección?",
             "options": [
-              "Pedirle a quien coordina el subcampo que lo reubique: estar a la vista es parte del plan.",
-              "Reportarlo hoy por el botón: un plan que no se cumple es un incidente de protección.",
-              "Anotarlo para la evaluación del cierre: lo que importa es que el QR existe."
+              "Que la diseña y entrega la Comisión Nacional de Gestión del Riesgo, y a ti te toca usarla en cada subcampo y turno.",
+              "Que la diseña y entrega la Comisión Nacional de A Salvo del Peligro, y a ti te toca usarla en cada subcampo y turno.",
+              "Que la diseña y entrega la Comisión Nacional de Gestión del Riesgo, y a ti te toca usarla al cierre de cada jornada."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "En los eventos nacionales y regionales, las herramientas para monitorear el plan las diseña y las entrega la Comisión Nacional de A Salvo del Peligro (p. 33)."
           }
         ]
       },
@@ -382,22 +388,24 @@
         "nextLabel": "Continuar: después del evento 🔁",
         "questions": [
           {
-            "text": "Eres la responsable ASP de un evento nacional. Un dinamizador de ¡Óyeme! te busca: una scout contó que un dirigente de otro contingente le escribe mensajes que la incomodan. ¿Qué haces?",
+            "text": "Eres la responsable ASP de un evento nacional. Un dinamizador de ¡Óyeme! te busca: una scout contó que un dirigente de otro contingente le escribe mensajes que la incomodan. Ya evaluaron juntos qué necesita ella. ¿Qué sigue?",
             "options": [
-              "Evaluar con el dinamizador qué necesita ella, y ponerlo hoy en conocimiento del Comité.",
-              "Evaluar con el dinamizador qué necesita ella, y pedirle a él que le saque más detalles.",
-              "Evaluar con el dinamizador qué necesita ella, y reportarlo al Comité al cerrar el evento."
+              "Ponerlo hoy en conocimiento de la Comisión Nacional de A Salvo del Peligro, con toda la información recibida.",
+              "Ponerlo hoy en conocimiento del Comité de Gestión de Incidentes, con toda la información recibida.",
+              "Ponerlo al cierre en conocimiento de la Comisión Nacional de A Salvo del Peligro, con toda la información recibida."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "los roles de la Política, al conocer por cualquier medio algo contrario a ella, «deberán poner en conocimiento» del Comité de Gestión de Incidentes toda la información recibida (p. 40)."
           },
           {
-            "text": "Un dinamizador de ¡Óyeme! te cuenta que un lobato pasó por el espacio porque extrañaba a su familia; habló un rato y volvió a su carpa. ¿Qué te propone la lección?",
+            "text": "En un evento nacional, un dinamizador de ¡Óyeme! te enlaza a un rover con una señal de daño que necesita atención en salud ya; el plan del evento tiene identificada la ruta de salud del municipio. ¿Qué te propone la lección?",
             "options": [
-              "Nada que activar: escuchar era lo que hacía falta, y la escucha ya se hizo.",
-              "Ponerlo en conocimiento del Comité, para que quede constancia de la escucha.",
-              "Pedirle al dinamizador el nombre del lobato, para avisar esa noche a su familia."
+              "Que la actives tú de inmediato, como líder ASP del evento, y lo pongas hoy en conocimiento del Comité.",
+              "Que la active de inmediato el Comité de Gestión de Incidentes, en cuanto lo pongas hoy en su conocimiento.",
+              "Que la active de inmediato la Dirección del Evento, y tú lo pongas hoy en conocimiento del Comité."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Aquí la Política le da al líder A Salvo del Peligro del evento algo más: si el caso lo pide, activar de inmediato las rutas que el plan ya identificó"
           }
         ]
       },
@@ -462,22 +470,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Terminó un encuentro regional sin incidentes reportados. La Dirección propone una encuesta corta a los asistentes antes de cerrar el informe. Alguien del equipo dice que sobra: «si nada se reportó, el plan funcionó». ¿Qué te propone la lección?",
+            "text": "Terminó un encuentro regional sin incidentes reportados. Alguien del equipo dice que evaluar el plan sobra: «si nada se reportó, el plan funcionó». ¿Qué te propone la lección?",
             "options": [
-              "Que la Dirección tiene razón: un evento sin reportes no prueba que no hubo incidentes.",
-              "Que el del equipo tiene razón: sin reportes, basta con documentar lo que funcionó.",
-              "Que la encuesta va, pero al equipo de servicio, que vio el evento de principio a fin."
+              "Que se evalúe igual, preguntándole al equipo de servicio si el plan se cumplió en cada subcampo.",
+              "Que se evalúe igual, preguntándole al equipo de servicio si sabían cómo reportar y si se sintieron seguros.",
+              "Que se evalúe igual, preguntándoles a los asistentes si sabían cómo reportar y si se sintieron seguros."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La trazabilidad de las acciones, la documentación de buenas prácticas y la retroalimentación de los asistentes son elementos clave para fortalecer y garantizar entornos seguros"
           },
           {
-            "text": "Al redactar el informe de cierre del plan, la Dirección del Evento propone incluir el relato del caso que se puso en conocimiento del Comité, «para que quede trazabilidad». ¿Qué te propone la lección?",
+            "text": "Al redactar el informe de cierre del plan, la Dirección del Evento propone incluir el relato del caso que se puso en conocimiento, «para que quede trazabilidad». ¿Qué te propone la lección?",
             "options": [
-              "Que el informe diga qué se activó y que se avisó al Comité, sin el relato.",
-              "Que el relato va: sin él, la trazabilidad del plan queda incompleta.",
-              "Que el informe dé solo cuántos casos hubo, sin decir qué rutas se activaron."
+              "Que el informe diga qué se activó, sin el relato: los detalles del caso son de la Comisión Nacional de A Salvo del Peligro.",
+              "Que el informe diga qué se activó, sin el relato: los detalles del caso son de la persona responsable ASP del evento.",
+              "Que el informe diga qué se activó, sin el relato: los detalles del caso son del Comité de Gestión de Incidentes."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Que quede registro de lo que se hizo: quién se formó en sitio, qué se monitoreó, qué se activó. No los detalles de un caso —eso es del Comité—, sino que el plan se cumplió y dónde no."
           }
         ]
       },

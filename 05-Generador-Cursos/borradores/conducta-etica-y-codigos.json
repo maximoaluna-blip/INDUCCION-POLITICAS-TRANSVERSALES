@@ -3,7 +3,7 @@
   "title": "Conducta, ética y códigos",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "En la actividad, lo que hace un adulto enseña tanto como lo que dice. Aquí conoces el Código de Honor, Disciplinario y de Conducta de la Asociación y su relación con el código de la Organización Mundial; cómo mirarte cuando dudas de una conducta; qué conductas en una actividad son faltas y qué las agrava; por qué callar también es falta, y a dónde va una queja.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-12-06",
   "icon": "⚖️",
   "duration": "30 minutos",
   "status": "active",
@@ -138,22 +138,24 @@
         "nextLabel": "Continuar: cuando dudas 🤔",
         "questions": [
           {
-            "text": "Una exjefa de Tropa dejó su cargo hace un año y ahora ayuda como voluntaria en las salidas del grupo. Ella misma dice que el Código de Honor le sigue aplicando. ¿Qué te propone la lección?",
+            "text": "Una dirigente propone que su grupo se guíe por el código de conducta de la OMMS de 2019, porque «es el mundial y alcanza a todos los dirigentes». Un compañero le responde con lo que dice la lección sobre el alcance de ese código. ¿Qué le responde?",
             "options": [
-              "Que está en lo cierto, porque el Código cubre a quien tuvo cargo y a quien ayuda como voluntario.",
-              "Que ya no le aplica, porque el Código es para quien tiene un cargo hoy y no para quien lo tuvo.",
-              "Que le aplica por lo que hizo en su cargo, y lo de ahora lo regulan las normas del grupo."
+              "Que el de la OMMS alcanza a las asociaciones que la Organización Mundial reconoce y a sus dirigentes, y aquí obliga el Código de Honor.",
+              "Que el de la OMMS alcanza a quienes la Organización Mundial nombra o elige y a su Oficina, y aquí obliga el Código de Honor.",
+              "Que el de la OMMS alcanza a quienes van a eventos de la Organización Mundial y a su personal, y aquí obliga el Código de Honor."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Su alcance es el «Equipo de la OMMS»: quienes la Organización Mundial nombra o elige, y el personal de la Oficina Scout Mundial (p. 4)."
           },
           {
-            "text": "Una dirigente dice que su grupo se rige por el código de la OMMS, porque «es el mundial y está por encima». Un consejero le dice que el que obliga en la Asociación es el Código de Honor. ¿Qué te propone la lección?",
+            "text": "Una exjefa de Tropa dejó el cargo que ocupó tres años y hoy acompaña las salidas del grupo como voluntaria. Pregunta si el Código de Honor le aplica y por qué. ¿Qué te propone la lección?",
             "options": [
-              "Que el consejero tiene razón, porque el de la OMMS es para el equipo de la Organización Mundial.",
-              "Que la dirigente tiene razón, porque un código mundial está por encima del de cada asociación.",
-              "Que el de la OMMS rige en los eventos internacionales y el Código de Honor en los del país."
+              "Que no le aplica, porque el Código cubre solo a quien ejerce un cargo hoy, y ella ya dejó el suyo.",
+              "Que le aplica, porque el Código cubre a quien fue dirigente al menos un año, tenga o no un cargo hoy.",
+              "Que le aplica, porque el Código cubre a quien tuvo un cargo y a voluntarios, tenga o no un cargo hoy."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Se aplica a quienes tienen o tuvieron cargos, a voluntarios y empleados y a los dirigentes de todo nivel (p. 2)."
           }
         ]
       },
@@ -201,22 +203,24 @@
         "nextLabel": "Continuar: en la actividad 🏕️",
         "questions": [
           {
-            "text": "Una dirigente quiere subir a sus redes un video gracioso de un scout que se cayó al barro en el campamento. Un dirigente le sugiere pasarlo antes por las preguntas del Código. ¿Qué te propone la lección?",
+            "text": "Una dirigente quiere subir a sus redes un video gracioso de un scout que se cayó al barro en el campamento. Antes de subirlo, se hace una de las cuatro preguntas que trae el Código, la de los valores. ¿Cómo la formula el Código?",
             "options": [
-              "Que la pregunta del titular ya avisa, porque en los medios ese video dejaría mal al scout.",
-              "Que lo suba, porque es gracioso y el scout no salió herido ni se ha quejado de nada en el grupo.",
-              "Que le pida permiso al scout y, si él dice que sí, lo suba sin hacerse más preguntas."
+              "¿Se identifica con mis valores y con los de la Asociación?",
+              "¿Se identifica con mis valores y con los del Movimiento Scout?",
+              "¿Se identifica con mis valores y con los de la Ley Scout?"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "¿Se identifica con mis valores y con los de la Asociación?"
           },
           {
             "text": "Un dirigente pasó por las cuatro preguntas el chiste que piensa hacer en el fuego de la Manada, y con una de ellas le queda la duda. ¿Qué te propone la lección?",
             "options": [
-              "Que pida orientación y, si la duda sigue, no lo haga, como recomienda el Código.",
-              "Que lo haga, porque pasó tres de las cuatro preguntas y con la mayoría ya basta.",
-              "Que se arriesgue y, si a un lobato le molesta, le pida disculpas delante de la Manada."
+              "Que pida orientación y, si aun así le queda la duda, se abstenga de hacer el chiste.",
+              "Que se abstenga de hacer el chiste y, si después ya no le queda duda, lo haga en otro fuego.",
+              "Que se abstenga de hacer el chiste y pida orientación solo si alguien de la Manada se molesta."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "pedir orientación cuando tengan dudas sobre cierta conducta o situación. Si existe alguna duda sobre dicha conducta o situación, entonces lo recomendado, es que se abstenga de participar en dicha situación."
           }
         ]
       },
@@ -298,22 +302,24 @@
         "nextLabel": "Continuar: callar también es falta 📢",
         "questions": [
           {
-            "text": "En la reunión de dirigentes, un dirigente propone dejar de llamar «el gordo» a un scout de la Tropa, aunque el chico se ría con el apodo. La jefa de Tropa responde que, si él no se queja, no pasa nada. ¿Qué te propone la lección?",
+            "text": "Un dirigente se mira con la tabla de faltas del Código: en una salida, le insistió a otro dirigente, que no quería, hasta que aceptó tomarse unas cervezas con él. ¿Dónde pone la tabla esa insistencia?",
             "options": [
-              "Que el dirigente tiene razón, porque el Código pide no usar lenguaje degradante, aunque se ría.",
-              "Que la jefa de Tropa tiene razón, porque si el scout se ríe y no se queja, el apodo no le molesta.",
-              "Que le pregunten al scout delante de su patrulla si le molesta, y que se haga lo que él diga."
+              "Que la tabla la pone entre las faltas leves, junto al mal ejemplo para los jóvenes.",
+              "Que la tabla la pone entre las faltas graves, junto a abusar del alcohol en una actividad.",
+              "Que la tabla la pone entre las faltas muy graves, junto a usar las redes contra el buen nombre."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Usar las redes sociales contra el buen nombre de la Asociación o de un miembro (literal d). Inducir a otros a consumir alcohol o sustancias (literal k)."
           },
           {
-            "text": "En dos ocasiones, un dirigente insulta a otro adulto del grupo. La primera, en la sede, sin jóvenes y de civil. La segunda, en un parque, delante de la Manada y con el uniforme. ¿Qué te propone la lección?",
+            "text": "Un dirigente insulta al jefe de su grupo en un parque, con el uniforme puesto y delante de la Manada. Al revisar después el Código, quiere saber qué circunstancias de ese momento agravan la falta. ¿Qué te propone la lección?",
             "options": [
-              "Que la segunda es más grave, por el sitio público, los menores delante y el uniforme.",
-              "Que pesan lo mismo, porque el Código mira la agresión y no el lugar ni quién la vio.",
-              "Que la de la sede no es falta, porque sin jóvenes ni uniforme queda entre adultos."
+              "Que la agravan el uniforme puesto, el sitio público y los menores delante.",
+              "Que la agravan el cargo del ofendido, el uniforme puesto y los menores delante.",
+              "Que la agravan el sitio público, el cargo del ofendido y los menores delante."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Una agresión verbal o física es más grave si ocurre en un sitio público, delante de jóvenes o menores de edad, o con el uniforme puesto (art. 5, literal h)."
           }
         ]
       },
@@ -370,22 +376,24 @@
         "nextLabel": "Continuar: quién juzga ⚖️",
         "questions": [
           {
-            "text": "En otra actividad, un dirigente que vio a un compañero llegar alterado dice al día siguiente: «El Código pide que, si tengo dudas, me abstenga. Así que no digo nada». ¿Qué te propone la lección?",
+            "text": "Un dirigente vio que un compañero publicó en sus redes un comentario contra el buen nombre de otro dirigente. Al día siguiente dice: «El Código pide que, si tengo dudas, me abstenga. Así que no digo nada». ¿Qué te propone la lección?",
             "options": [
-              "Que abstenerse es para su propia conducta, y ante lo que vio le toca pedir orientación e informar.",
-              "Que hace bien, porque si no está seguro de que fuera una falta, informarlo sería juzgar al compañero.",
-              "Que antes de decir algo confirme con los demás si alguien más lo vio, para no informar algo dudoso."
+              "Que abstenerse es para su propia conducta; lo que vio, como falta de un adulto, lo conoce el Jefe Scout Regional.",
+              "Que abstenerse es para su propia conducta; lo que vio, como falta de un adulto, lo conoce la Corte de Honor Nacional.",
+              "Que abstenerse es para su propia conducta; lo que vio, como falta de un adulto, lo conoce el consejo de su grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La conoce la Corte de Honor Nacional. Ni el consejo de grupo ni la Región sancionan a un adulto: la Comisión Disciplinaria Ad-hoc del grupo es para niños, niñas y jóvenes"
           },
           {
-            "text": "En una reunión, un dirigente le grita e insulta a un lobato delante de la Manada. Un consejero propone llevarlo a la Corte de Honor Nacional. Una dirigente dice que, como se dañó a un niño, va primero por el botón. ¿Qué te propone la lección?",
+            "text": "En una reunión, un dirigente le grita e insulta a un lobato delante de la Manada. Los demás dirigentes ven que toca la protección del niño y que además es una falta de un adulto. ¿Qué te propone la lección?",
             "options": [
-              "Que la dirigente tiene razón, porque si se dañó a un niño toca la protección y va primero por el botón.",
-              "Que el consejero tiene razón, porque el botón es para lo que pasa entre jóvenes, y esto lo hizo un adulto.",
-              "Que lo hablen con el jefe de Manada, que responde por la unidad y sabrá a dónde mandarlo."
+              "Que vayan solo a la Corte de Honor Nacional, porque la falta es de un adulto y el botón es para otros casos.",
+              "Que vayan primero a la Corte de Honor Nacional y, mientras ella estudia la falta, por el botón.",
+              "Que vayan primero por el botón y, después, a la Corte de Honor Nacional por la falta del adulto."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si es las dos cosas —protección y falta de un adulto—, primero el botón."
           }
         ]
       },
@@ -440,22 +448,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Una jefa de grupo les cuenta a sus dirigentes que la Corte de Honor Nacional suspendió a un compañero como medida preventiva mientras investiga, y les pide que no lo traten como a alguien ya sancionado. ¿Qué te propone la lección?",
+            "text": "Una jefa de grupo les cuenta a sus dirigentes que la Corte suspendió de forma provisional a un compañero mientras estudia su caso. Un dirigente pregunta en qué casos se puede tomar esa medida. ¿Qué te propone la lección?",
             "options": [
-              "Que tiene razón, porque esa suspensión es una medida preventiva y el caso no está decidido.",
-              "Que esa suspensión ya es la sanción, y lo que falta por decidir es cuánto tiempo va a durar.",
-              "Que la jefa de grupo la puede levantar cuando el compañero presente sus descargos ante ella."
+              "Que se toma cuando puede interferir en el proceso o la falta es muy grave, como medida preventiva y no como sanción.",
+              "Que se toma cuando puede interferir en el proceso o seguir causando daño, como medida preventiva y no como sanción.",
+              "Que se toma cuando la falta es muy grave o puede seguir causando daño, como medida preventiva y no como sanción."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La Corte puede además suspender de forma provisional a un investigado, como medida preventiva, si puede interferir en la investigación o seguir causando daño."
           },
           {
-            "text": "Un dirigente investigado por la Corte de Honor Nacional decide nombrar un defensor y se lo pide a una compañera. Un consejero le advierte a ella que, si lo defiende, queda en falta por encubrirlo. ¿Qué te propone la lección?",
+            "text": "A un dirigente la Corte le abrió un proceso, y él le pide a una compañera que sea su defensora. Un consejero le advierte a ella que, si acepta, queda en falta por encubrirlo. ¿Qué te propone la lección?",
             "options": [
-              "Que puede aceptar, porque el investigado tiene derecho a defensor y defenderlo no es encubrir.",
-              "Que el consejero tiene razón, porque defender a un investigado es pedir que su falta no se informe.",
-              "Que lo defienda mejor ante el consejo de grupo, que es donde conocen bien al compañero."
+              "Que puede aceptar: quien está en proceso tiene derecho a presentar descargos, tener defensor y ser oído en su grupo.",
+              "Que puede aceptar: quien está en proceso tiene derecho a pedir pruebas, tener defensor y ser oído en su grupo.",
+              "Que puede aceptar: quien está en proceso tiene derecho a presentar descargos, pedir pruebas y tener defensor."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Y quien es investigado tiene derecho a presentar descargos, pedir pruebas y tener defensor (art. 27)."
           }
         ]
       },

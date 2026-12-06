@@ -3,7 +3,7 @@
   "title": "Bienvenida a las Políticas Transversales",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Hay tres cosas que la Asociación le pide a todo adulto antes de pedirle cualquier otra: cuidar, incluir y sostener. Aquí vas a saber cuáles son las tres políticas que lo sostienen, dónde las puso la ASC dentro de tu propia inducción, y —sobre todo— qué te exige la Asociación por fuera de esta plataforma, que no es lo mismo y son nueve pasos, no los seis del correo.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-12-06",
   "icon": "🛡️",
   "duration": "35 minutos",
   "level": 1,
@@ -155,22 +155,24 @@
         "nextLabel": "Continuar a la estación ⛺",
         "questions": [
           {
-            "text": "Un compañero afirma, citando una circular del grupo, cómo se llama la política de Diversidad e Inclusión que adoptó la ASC. ¿Qué haces?",
+            "text": "Una voluntaria nueva quiere descargar la Cartilla Metodológica y te pregunta en qué área de la biblioteca virtual de scout.org.co debe buscarla. ¿Qué le dices?",
             "options": [
-              "Repetirlo: si viene en una circular del grupo, es la fuente más cercana que tienes a mano.",
-              "Decirle que ese título no se puede probar todavía, y en la Lección 4 vas a ver por qué.",
-              "Buscarlo en la Cartilla Metodológica, que es donde se describen los módulos de inducción."
+              "En el área de Programa de Jóvenes, buscándola por su título exacto, porque la biblioteca no numera sus documentos.",
+              "En el área de Adultos en el Movimiento, buscándola por su título exacto, porque la biblioteca no numera sus documentos.",
+              "En el área de Desarrollo Institucional, buscándola por su título exacto, porque la biblioteca no numera sus documentos."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "la Cartilla Metodológica, la Política de Adultos y la cartilla de Gestión para la Motivación en la de Adultos en el Movimiento"
           },
           {
-            "text": "En el consejo de grupo alguien propone escribir «unas reglas de cuidado propias del grupo». ¿Qué respondes?",
+            "text": "En una reunión, un compañero dice que A Salvo del Peligro es la más reciente de las tres políticas de esta línea. ¿Qué precisas?",
             "options": [
-              "Que eso ya está escrito y es nacional: la Política A Salvo del Peligro, de 2025.",
-              "Que está bien mientras queden en acta, porque cada grupo se organiza como quiera.",
-              "Que hay que esperar a que la Región publique su propio protocolo de cuidado."
+              "Que sí lo es: es de diciembre de 2025, la única de las tres que un Acuerdo del Consejo Scout Nacional aprobó ese año.",
+              "Que sí lo es: es de marzo de 2025, la única de las tres que un Acuerdo del Consejo Scout Nacional aprobó ese año.",
+              "Que sí lo es: es de marzo de 2020, la única de las tres que un Acuerdo del Consejo Scout Nacional aprobó ese año."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Política Nacional A Salvo del Peligro, de diciembre de 2025, aprobada por el Acuerdo C.S.N. 657. Es la más reciente de las tres"
           }
         ]
       },
@@ -267,22 +269,24 @@
         "nextLabel": "Continuar a A Salvo del Peligro 🏕️",
         "questions": [
           {
-            "text": "Un adulto nuevo te pregunta en qué parte del módulo de inducción se tratan la protección y los derechos. ¿Qué le dices?",
+            "text": "Preparas una charla y quieres decir cuántas de las tres políticas de esta línea encuentra un adulto nuevo en la Zona de Cascada del módulo de inducción. ¿Qué dices?",
             "options": [
-              "En la Zona de Maderos, que es donde se le explica su rol y lo que se espera de su cargo.",
-              "En la Zona de Cascada, la cuarta de las seis estaciones del recorrido de inducción.",
-              "En la Certificación, al final, porque es el único paso que deja constancia escrita."
+              "Dos, A Salvo del Peligro y Gestión para la Motivación; la tercera, Inclusión y Diversidad, vive en otro apartado de la Cartilla.",
+              "Dos, A Salvo del Peligro e Inclusión y Diversidad; la tercera, Gestión para la Motivación, vive en otro apartado de la Cartilla.",
+              "Dos, Inclusión y Diversidad y Gestión para la Motivación; la tercera, A Salvo del Peligro, vive en otro apartado de la Cartilla."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Gestión para la Motivación vive en otro apartado de la misma Cartilla, el §2.9, lejos de la estación de la protección"
           },
           {
-            "text": "Un dirigente te dice que Gestión para la Motivación es «lo mismo que las otras dos, pero para adultos». ¿Qué le falta ver?",
+            "text": "Un voluntario te pide el curso de la línea que trata el Código de Conducta de la OMMS, uno de los temas de la Zona de Cascada. ¿Cuál le indicas?",
             "options": [
-              "Que las tres están juntas en la Zona de Cascada, protegiendo cada una a alguien distinto.",
-              "Que no protege derechos: sostiene a quien los protege, y por eso vive en otro apartado.",
-              "Que es la única de las tres que no tiene un documento rector propio que la respalde."
+              "El Curso 22, porque es el que trata ese código en la línea.",
+              "El Curso 12, porque es el que trata ese código en la línea.",
+              "El Curso 17, porque es el que trata ese código en la línea."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "pero es materia del Curso 22, en el último nivel"
           }
         ]
       },
@@ -344,22 +348,24 @@
         "nextLabel": "Continuar a Diversidad e Inclusión 🌈",
         "questions": [
           {
-            "text": "El contador de tu grupo, que nunca va a campamentos, te dice: «A Salvo del Peligro no es cosa mía, yo no trato con los chicos». ¿Qué le respondes?",
+            "text": "El contador de tu grupo, que nunca va a campamentos, dice que A Salvo del Peligro «no es cosa suya». Quieres citarle la página donde la política lo incluye. ¿Cuál le indicas?",
             "options": [
-              "Que tiene razón mientras no acompañe actividades: la política se activa con el contacto directo.",
-              "Que la política obliga a toda la membresía, tenga o no contacto con los chicos.",
-              "Que le conviene hacerla igual, porque el grupo la necesita para su autoevaluación anual."
+              "Que sí es cosa suya: la Política Nacional A Salvo del Peligro (DNDI, dic-2025), p. 30 del PDF, la llama compromiso de toda la membresía.",
+              "Que sí es cosa suya: la Política Nacional A Salvo del Peligro (DNDI, dic-2025), p. 33 del PDF, la llama compromiso de toda la membresía.",
+              "Que sí es cosa suya: la Política Nacional A Salvo del Peligro (DNDI, dic-2025), p. 11 del PDF, la llama compromiso de toda la membresía."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "A Salvo del Peligro es un compromiso y una responsabilidad de toda la membresía"
           },
           {
-            "text": "«Esto es para proteger a los niños de los adultos malos.» ¿Por qué está incompleto?",
+            "text": "En tu grupo, a una dirigente se le cargan todas las salidas del año, y a otro dirigente nadie le ha dicho nunca que importa. ¿De qué política es materia cada caso?",
             "options": [
-              "Porque la política también protege al adulto frente a riesgo, maltrato y acoso.",
-              "Porque no menciona a los jóvenes mayores, que también son sujetos de protección.",
-              "Porque la protección solo aplica durante las actividades, no en el día a día del grupo."
+              "El de ella, de Gestión para la Motivación; el de él, también de Gestión para la Motivación.",
+              "El de ella, de A Salvo del Peligro; el de él, de Gestión para la Motivación.",
+              "El de ella, de Gestión para la Motivación; el de él, de A Salvo del Peligro."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "se le sobrecarga hasta hacerle daño es materia de esta política. Un adulto al que simplemente nadie le ha dicho nunca que importa es materia de la tercera, Gestión para la Motivación"
           }
         ]
       },
@@ -410,20 +416,22 @@
           {
             "text": "Un dirigente va a citar en una capacitación «la política de inclusión de la ASC», con nombre y todo, sacado de una presentación que le pasaron. ¿Qué le sugieres?",
             "options": [
-              "Que la cite: si circula en una presentación de la ASC, ya es fuente suficiente para un grupo.",
-              "Que diga que la ASC la adoptó pero que el título no consta, porque el acuerdo no está publicado.",
-              "Que la cite solo si aclara que se trata de la guía del Movimiento Scout Mundial."
+              "Que diga que la ASC la adoptó por el Acuerdo C.S.N. 657, pero que el título no consta porque ese texto no está publicado.",
+              "Que diga que la ASC la adoptó por el Acuerdo C.S.N. 558, pero que el título no consta porque ese texto no está publicado.",
+              "Que diga que la ASC la adoptó por el Acuerdo C.S.N. 405, pero que el título no consta porque ese texto no está publicado."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "El instrumento que la adopta es el Acuerdo C.S.N. 405, su texto no está publicado en la biblioteca virtual"
           },
           {
-            "text": "¿Qué tiene que ver la inclusión con la seguridad?",
+            "text": "Un grupo no deja subir al campamento a un chico con discapacidad porque «allá no es seguro para él». ¿Cómo lo lees con lo aprendido?",
             "options": [
-              "Son planos distintos: una cuida el trato y la otra cuida la integridad física.",
-              "Un entorno que no es seguro para todos no es un entorno seguro, es uno parcial.",
-              "La inclusión es un requisito posterior: primero se asegura y después se incluye."
+              "Es un grupo que primero cuida y después incluye: son dos pasos de un mismo trabajo, uno tras otro.",
+              "Es un grupo que cuida bien, pero la inclusión es un trabajo aparte que le toca a otra política.",
+              "Es un grupo seguro solo para los que subieron: cuidar e incluir hacen el mismo trabajo desde dos lados."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "las pone juntas porque hacen el mismo trabajo desde dos lados"
           }
         ]
       },
@@ -525,22 +533,24 @@
         "nextLabel": "Continuar a tu compromiso 🧭",
         "questions": [
           {
-            "text": "Terminas este curso y crees que ya cumpliste lo que la ASC te exige. ¿Qué te falta?",
+            "text": "Tu jefe de grupo te mandó seis casillas, y la guía oficial de marzo de 2025 trae más. ¿Cuáles son los tres pasos que no te mandó?",
             "options": [
-              "Que te faltan los otros cinco cursos de este mismo Nivel 1, y con eso ya está cumplido.",
-              "Los nueve pasos de la fase de inducción, con sus certificados al jefe inmediato.",
-              "Firmar el compromiso de acuerdo mutuo, que es el único paso que la ASC exige."
+              "Pedir tu asesor personal, hacer tu valoración inicial por competencias y dejarte acompañar los tres primeros meses.",
+              "Registrar tu hoja de vida en Talento 360°, inscribirte en SISCOUT y leer el Manual de Cargos, Perfiles y Funciones.",
+              "Hacer el curso de inducción general, hacer los cuatro módulos de A Salvo del Peligro y entregar los certificados."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Los tres últimos te acompañan — una persona asignada, una foto de tus competencias y tres meses de seguimiento con retroalimentación al final"
           },
           {
-            "text": "La Guía de inducción dice «los 4 cursos habilitados de A salvo del peligro». ¿Qué significa ahí «habilitados»?",
+            "text": "Una voluntaria hizo SfH 1, SfH 2b y SfH 3, y dice que ya cumplió ese paso de su inducción. ¿Qué le dices?",
             "options": [
-              "Que hay que aprobarlos antes de poder tomar cualquier otro curso de la ASC.",
-              "Que están disponibles y publicados: son los cuatro que hay que hacer.",
-              "Que habilitan al adulto para ocupar cargos que impliquen contacto con menores."
+              "Que le falta el complementario de la Asociación, que se hace en learn.scout.org como los otros tres, y entregar los certificados a su jefe inmediato.",
+              "Que le falta el complementario de la Asociación, que se hace en otra plataforma, enlazada en la Guía, y entregar los certificados a su jefe inmediato.",
+              "Que le falta el complementario de la Asociación, que se hace en learn.scout.org como los otros tres, y enviar los certificados a la Comisión Nacional."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Tres están en learn.scout.org y el cuarto en otra plataforma: los tienes enlazados justo debajo de esta lista. No des por terminado con tres. Descargar los certificados y entregarlos a tu jefe inmediato."
           }
         ]
       },
@@ -610,22 +620,24 @@
         "nextLabel": "Finalizar el curso ⭐",
         "questions": [
           {
-            "text": "Un dirigente de tu grupo cumple ocho años de servicio. Nadie lo maltrata y nadie lo ha sobrecargado: simplemente nunca le han dicho por qué importa lo que hace, ni le han preguntado qué le gustaría hacer ahora. Está pensando en no renovar. ¿Cuál de las tres políticas trabaja eso?",
+            "text": "Un dirigente de tu grupo cumple ocho años de servicio. Nadie lo maltrata ni lo ha sobrecargado: nunca le han dicho por qué importa lo que hace y piensa en no renovar. ¿Qué curso de la línea le recomiendas?",
             "options": [
-              "A Salvo del Peligro, porque el desgaste de un adulto es una situación de riesgo.",
-              "Gestión para la Motivación, que pregunta qué hace que un adulto se quede.",
-              "Diversidad e Inclusión, porque nadie debería quedar fuera del cuidado del grupo."
+              "El Curso 05, para que mire su caso antes que cualquier otro curso de la línea.",
+              "El Curso 03, para que mire su caso antes que cualquier otro curso de la línea.",
+              "El Curso 04, para que mire su caso antes que cualquier otro curso de la línea."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Cambia de objeto: del cuidado de los jóvenes al cuidado de los adultos que cuidan"
           },
           {
-            "text": "Tu asesor te va a preguntar en tres semanas si lo cumpliste. ¿Cuál de estos compromisos NO va a poder responderte con un sí o un no?",
+            "text": "Al final del curso escribes tu primer compromiso en el cuadro «Compromiso Personal». ¿Qué pasa con lo que escribes ahí?",
             "options": [
-              "«De aquí a fin de año voy a interiorizar mejor el valor del entorno seguro.»",
-              "«El 30 le llevo al consejo los nueve pasos y pregunto cuáles me faltan a mí.»",
-              "«Este mes le escribo al jefe de grupo para saber por dónde entra un reporte.»"
+              "Se guarda en tu hoja de Talento 360°, y el Curso 06 te lo devuelve para que veas qué cumpliste.",
+              "Se guarda en tu hoja de Talento 360°, y tu jefe inmediato lo revisa contigo al cumplir tres meses.",
+              "Se queda solo en tu navegador, y el Curso 06 te lo devuelve para que veas qué cumpliste."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "que se queda solo en tu navegador — y el Curso 06 te lo va a devolver para que veas qué cumpliste"
           }
         ]
       },

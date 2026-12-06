@@ -3,7 +3,7 @@
   "title": "Reconocer señales: maltrato, negligencia y violencia intrafamiliar",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Una señal no es una prueba: es una razón para reportar. En este curso vas a reconocer lo que se puede ver desde la unidad —en el maltrato, la negligencia, la violencia en casa y la violencia sexual—, a no confundir pobreza con descuido, a saber qué no se hace nunca ante una sospecha, y a reportar a tiempo. Sin imágenes y sin detalles: aquí se aprende a mirar, no a diagnosticar.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-12-06",
   "icon": "🔎",
   "duration": "45 minutos",
   "status": "active",
@@ -165,22 +165,24 @@
         "nextLabel": "Continuar: el maltrato 🩹",
         "questions": [
           {
-            "text": "El sábado pasado notaste que un scout llegó callado, se apartó y se sobresaltó cuando alguien gritó; pensaste que era un mal día. Hoy está igual. Vas a llenar el formulario del botón. ¿Qué escribes?",
+            "text": "Una dirigente vio una señal en un scout, pero no la reporta porque no está segura de que sea maltrato y teme equivocarse con la familia. ¿Qué le dices, según la lección?",
             "options": [
-              "Lo que viste y cuándo: que llega callado, se aparta y se sobresalta, el sábado pasado y hoy.",
-              "Lo que crees que le pasa: que puede haber maltrato en casa, para que vean la gravedad.",
-              "Lo que te contó su patrulla: se lo preguntaste a ellos, para saber qué le pasaba."
+              "Que no necesita estar segura para reportar: lo valora el Comité de Gestión de Incidentes de la Asociación, y lo investiga la autoridad.",
+              "Que no necesita estar segura para reportar: lo valora la autoridad, y lo investiga el Comité de Gestión de Incidentes de la Asociación.",
+              "Que no necesita estar segura para reportar: lo valora el Comité de Gestión de Incidentes de la Asociación, y lo investiga ese mismo Comité."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "No necesitas estar seguro para reportar, y no te toca confirmar nada: quien valora es el Comité de Gestión de Incidentes de la Asociación, y quien investiga, la autoridad."
           },
           {
-            "text": "En la reunión de dirigentes alguien propone vigilar más a los chicos que viven con padrastros o en familias de pocos recursos, «porque ahí hay más riesgo». ¿Qué responde este curso?",
+            "text": "En la reunión de dirigentes alguien propone mirar con más atención a los chicos que viven con padrastros, en familias de pocos recursos o con un hermano con discapacidad. ¿Cómo lo ubica este curso?",
             "options": [
-              "Que eso es estigma: se observa lo que le pasa al chico, no su tipo de familia.",
-              "Que es razonable: siempre que nadie fuera de la jefatura se entere de quiénes están.",
-              "Que tiene sentido: la Guía sí trae esos factores entre los de mayor riesgo."
+              "Como factores de riesgo, no señales: usarlos de pista es el estigma que enseña a reconocer el Curso 07; aquí se trabaja la conducta y el cuidado del chico.",
+              "Como factores de riesgo, no señales: usarlos de pista es el estigma que enseña a reconocer el Curso 03; aquí se trabaja la conducta y el cuidado del chico.",
+              "Como factores de riesgo, no señales: usarlos de pista es el estigma que enseña a reconocer el Curso 04; aquí se trabaja la conducta y el cuidado del chico."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "que es justo el estigma que el Curso 04 enseña a reconocer. Aquí solo trabajamos señales que se observan en la conducta y en el cuidado del chico."
           }
         ]
       },
@@ -256,22 +258,24 @@
         "nextLabel": "Continuar: negligencia y abandono 🍽️",
         "questions": [
           {
-            "text": "En la reunión, un lobato se raspa la rodilla jugando fútbol; tú lo viste caer. Un dirigente nuevo propone reportarlo «por si acaso». ¿Qué le dices, con esta lección?",
+            "text": "Un scout de 12 años se muestra muy complaciente y pasivo: hace todo lo que le piden los adultos, sin protestar, y casi no se mueve de su sitio. En la reunión de dirigentes alguien pregunta en cuál de las familias de señales de la lección cabe. ¿En cuál?",
             "options": [
-              "Que no es una señal: lo viste pasar, fue el juego; nadie le hizo nada ni dejó de cuidarlo.",
-              "Que se reporta igual: aquí no hace falta estar seguro, y si no era nada, lo dirá el Comité.",
-              "Que primero le preguntes a la familia: si no lo explican bien, entonces reportas."
+              "En el Miedo: es una de las señales de conducta que la lección enumera, y no te toca saber qué la causa.",
+              "En los Extremos: es una de las señales de conducta que la lección enumera, y no te toca saber qué la causa.",
+              "En los Cambios: es una de las señales de conducta que la lección enumera, y no te toca saber qué la causa."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Excesivamente complaciente y pasivo, o agresivo y rabioso. Actúa como papá o mamá de los demás, o como mucho más pequeño de lo que es."
           },
           {
-            "text": "En una salida, un caminante dice en voz baja que «a veces sería mejor no despertar». ¿Qué te pide la lección?",
+            "text": "Durante una salida, un caminante te dice en voz baja que ya no quiere vivir y que esta noche podría hacerse daño: crees que el riesgo es de ahora. Hay otro adulto cerca. ¿Cómo sigue la lección?",
             "options": [
-              "Que no se deja pasar: no lo dejas solo, y lo reportas ya, sin esperar a otra señal.",
-              "Que es una frase típica de adolescente: conviene ver si la repite otro sábado.",
-              "Que le pides que te explique a fondo por qué lo dijo, y decides después si reportar."
+              "Te quedas con él junto con el otro adulto, sin prometer secreto: el primer aviso va por el botón, y además avisas de palabra a la Policía o al centro de salud más cercano.",
+              "Te quedas con él junto con el otro adulto, sin prometer secreto: el primer aviso va por el botón, y además esperas a que el Comité avise a la Policía.",
+              "Te quedas con él junto con el otro adulto, sin prometer secreto: el primer aviso va de palabra a la Policía o al centro de salud más cercano, y además, el botón."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si crees que el riesgo es de ahora, se aplica la misma regla que la Guía da para el riesgo inmediato: el primer aviso va de palabra a la Policía o al centro de salud más cercano (Curso 07). Y además, el botón."
           }
         ]
       },
@@ -331,22 +335,24 @@
         "nextLabel": "Continuar: violencia en casa 🏠",
         "questions": [
           {
-            "text": "Un scout llega casi siempre con la misma ropa gastada y sin merienda. Sabes que en su casa los ingresos no alcanzan, y su mamá viene a todas las reuniones. ¿Cómo lo lees, según esta lección?",
+            "text": "Un lobato se queda casi siempre largos ratos esperando después de la reunión porque nadie lo recoge, y cuenta que en su casa no tiene quién lo cuide. No hay riesgo inmediato. Según lo que la Guía manda hacer, ¿a quién pones la situación en conocimiento, además del botón?",
             "options": [
-              "Que la pobreza no es la señal: negligencia es no darle lo que sí se le puede dar.",
-              "Que no lo reportas aún, pero lo vigilas de cerca: la pobreza es uno de los factores de riesgo.",
-              "Que es negligencia, porque al chico le faltan cosas básicas sábado tras sábado."
+              "A la Policía, al centro de salud más cercano o a la Comisaría de Familia.",
+              "A la Policía, a la Defensoría de Familia o a la Comisaría de Familia.",
+              "A la Policía, al centro de salud más cercano o al colegio del chico."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el adulto que conoce la situación la pone en conocimiento de la Policía, la Defensoría de Familia o la Comisaría de Familia (p. 25)"
           },
           {
-            "text": "Una scout se queda casi todos los sábados una hora esperando a que la recojan. Hoy ya se hizo de noche y sigue ahí. ¿Qué haces?",
+            "text": "Completa la definición de la Guía que trae la lección: la negligencia es la privación de las necesidades biológicas, afectivas, intelectuales, sociales, morales, éticas, de valores y espirituales de un chico...",
             "options": [
-              "Esperas con ella junto con otro adulto, y además reportas: lo de cada sábado es una señal.",
-              "La llevas tú a su casa para que no espere más, y si sigue pasando, hablas con la familia.",
-              "Esperas con ella junto con otro adulto, y lo hablas con la familia: si mejora, no se reporta."
+              "...cuando se les deben brindar.",
+              "...cuando se les quieren brindar.",
+              "...cuando se les pueden brindar."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Las últimas cinco palabras son las que más importan: «cuando se les pueden brindar»"
           }
         ]
       },
@@ -429,22 +435,24 @@
         "nextLabel": "Continuar: violencia sexual 🛑",
         "questions": [
           {
-            "text": "En la reunión, un dirigente dice: «aunque al niño nunca le han hecho nada, que vea al papá golpear a la mamá ya lo daña». Otro responde: «eso no es asunto nuestro». ¿Quién tiene razón, según la Guía?",
+            "text": "Un niño del grupo te cuenta por su cuenta que su papá le pega a su mamá. Hoy no hay riesgo inmediato. La lección dice que la puerta del Estado para la violencia en casa se trabaja en otro curso. ¿En cuál?",
             "options": [
-              "El primero: verlo ya lo daña aunque no vaya contra él, y por eso es asunto del grupo: se reporta.",
-              "El segundo: mientras el niño no muestre marcas, lo de la pareja es un asunto privado.",
-              "Ninguno del todo: lo daña, pero se reporta cuando el niño mismo muestre temor por su papá."
+              "En el Curso 03, donde se ven las puertas del Estado: la Comisaría de Familia, la Policía y el centro de salud.",
+              "En el Curso 04, donde se ven las puertas del Estado: la Comisaría de Familia, la Policía y el centro de salud.",
+              "En el Curso 07, donde se ven las puertas del Estado: la Comisaría de Familia, la Policía y el centro de salud."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si no, la puerta del Estado para la violencia en casa es la Comisaría de Familia (Curso 07)"
           },
           {
-            "text": "Una scout te pide que no le cuentes a su papá que se le perdió la pañoleta, «porque se pone muy bravo». Lo ha dicho otras veces, con miedo. ¿Qué haces con eso?",
+            "text": "Una scout te pide que no le cuentes a su papá que se le perdió la pañoleta, «porque se pone muy bravo». Lo ha dicho otras veces, con miedo. Un dirigente propone preguntarle con calma qué pasa en su casa cuando su papá se pone bravo. ¿Qué dice la lección?",
             "options": [
-              "Lo reportas tal como lo oíste, sin ponerle nombre a lo que pasa en su casa.",
-              "Lo reportas como maltrato físico, para que vean que el papá la castiga.",
-              "Le preguntas a solas, con calma, qué pasa cuando su papá se pone bravo."
+              "Que se le puede preguntar con otro adulto cerca; lo que cuente se reporta, sin ponerle nombre a lo que pasa en su casa.",
+              "Que se le puede preguntar a ella, con calma y una sola vez; lo que cuente se reporta, sin ponerle nombre a lo que pasa.",
+              "Que no se le pregunta: estas señales no se buscan preguntando; lo que cuente por su cuenta se reporta, sin ponerle nombre a lo que pasa."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "se ven, o se oyen cuando alguien las cuenta por su cuenta — no se buscan preguntando"
           }
         ]
       },
@@ -528,22 +536,24 @@
         "nextLabel": "Continuar: diversidad y el plazo 🌈",
         "questions": [
           {
-            "text": "Un dirigente sospecha que algo pasó entre un chico y otro adulto del grupo. Para no acusar en falso, propone sentarlos juntos y escuchar a los dos. ¿Qué dice la Guía?",
+            "text": "Un compañero que hizo el Curso 03 dice que, de las cuatro cosas que la Guía prohíbe ante una sospecha de violencia sexual, dos ya las vio allá. ¿Cuáles son las dos nuevas de esta lección?",
             "options": [
-              "Que eso es lo primero que no se hace: reunirlos para corroborar es otro daño.",
-              "Que es lo más justo: con un tercer adulto presente, nadie queda acusado sin ser oído.",
-              "Que conviene hacerlo antes del botón: así se corrobora la información."
+              "Confrontarlo con el posible agresor, y alarmarte delante de él.",
+              "Culparlo o no creerle, y tratarlo distinto al resto del grupo.",
+              "Confrontarlo con el posible agresor, y culparlo o no creerle."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Dos de estas ya las viste en el Curso 03 —creerle y seguir siendo su dirigente—; las nuevas son la primera y la tercera."
           },
           {
-            "text": "Una scout cuenta algo de su casa que podría ser violencia sexual. Tú dudas: «¿y si lo inventó?». ¿Qué dice la Guía sobre eso?",
+            "text": "Una lobata te cuenta algo grave y, sin querer, se te nota en la cara el susto. ¿Cuál de las reacciones que la Guía prohíbe es esa, y qué riesgo trae?",
             "options": [
-              "Que se le cree: es improbable que invente historias así, con esos detalles.",
-              "Que se le cree si hay un signo físico: la Guía trae una lista de signos para eso.",
-              "Que conviene esperar a que lo repita: si lo cuenta igual dos veces, es más creíble."
+              "Culparla o no creerle: puede hacerle sentir que contar fue un error, o que el problema lo causó ella.",
+              "Alarmarte delante de ella: puede hacerle sentir que contar fue un error, o que el problema lo causó ella.",
+              "Tratarla distinto al resto: puede hacerle sentir que contar fue un error, o que el problema lo causó ella."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Expresar angustia o alarma delante del chico puede hacerle sentir que contar fue un error, o que el problema lo causó él."
           }
         ]
       },
@@ -617,22 +627,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Dos scouts se burlan semana tras semana de un compañero por su orientación sexual. El jefe de tropa lo trabaja con la Corte de Honor y dice: «ya está manejado en la unidad». ¿Qué le respondes, según el curso?",
+            "text": "Dos scouts se burlan semana tras semana de un compañero por su orientación sexual, sin tocarlo. El jefe de tropa dice que lo trabajará en la unidad. ¿Qué le respondes?",
             "options": [
-              "Que hizo bien en trabajarlo en la tropa, y que además hay que reportarlo.",
-              "Que tiene razón: entre protagonistas y sin daño al cuerpo, la Guía lo deja a la unidad.",
-              "Que lo saque de la Corte de Honor: si se reporta, la unidad ya no debe trabajarlo."
+              "Que se trabaja en la unidad con sus órganos y herramientas de programa, y se reporta solo si las burlas no paran.",
+              "Que se trabaja en la unidad con sus órganos y herramientas de programa y, además, se reporta, aunque no haya daño al cuerpo.",
+              "Que se trabaja en la unidad con las familias de los dos chicos y se reporta solo si llega a haber daño al cuerpo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Burlas o agresiones entre protagonistas por ser quien es, aunque no haya daño al cuerpo: se trabajan en la unidad"
           },
           {
-            "text": "Un viernes a las ocho de la noche, al final de la reunión, una lobata vuelve a decir que le da miedo volver a su casa. No cuenta nada sexual ni nada que haga pensar en un peligro para esta noche, y la recoge su abuela, como siempre. Según la regla de este curso, ¿cuándo va el reporte por el botón?",
+            "text": "Un dirigente recuerda que la Guía pone un plazo de 24 horas para reportar. Según la lección, ¿en qué casos lo fija?",
             "options": [
-              "En menos de 24 horas, ojalá esta noche: no te toca decidir si es grave, así que no esperas.",
-              "El lunes a primera hora: sin las 24 horas de la Guía, el reporte oportuno lo permite.",
-              "Cuando hables con su familia el sábado, para contar en el reporte qué explicación dieron."
+              "En la violencia sexual, la de género y la discriminación que daña o viene de un adulto.",
+              "En la violencia sexual, la negligencia y el maltrato que daña o viene de un adulto.",
+              "En la violencia sexual, la negligencia y el maltrato entre protagonistas, aunque no dañe."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Guía pone 24 horas para la violencia sexual, la de género y la discriminación que daña o viene de un adulto."
           }
         ]
       },

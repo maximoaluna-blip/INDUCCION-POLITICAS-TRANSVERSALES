@@ -3,7 +3,7 @@
   "title": "Coordinador Regional de A Salvo del Peligro",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El cargo de Coordinador Regional de A Salvo del Peligro está en el Manual de Cargos de 2020, y la Política de 2025 le cambió una parte. Aquí aprendes qué sigue siendo tuyo —el plan operativo regional, las actividades seguras, la formación y la difusión— y qué ya no —recibir casos, coordinar su atención, activar un comité de crisis—, con quién trabajas y cómo se nota que tu región avanza.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-12-06",
   "icon": "🗺️",
   "duration": "30 minutos",
   "status": "active",
@@ -134,22 +134,24 @@
         "nextLabel": "Continuar: lo que ya no te toca ✂️",
         "questions": [
           {
-            "text": "Según su ficha, ¿quién nombra al Coordinador Regional de A Salvo del Peligro?",
+            "text": "La Región ya tiene candidato para Coordinador Regional de A Salvo del Peligro. Según la ficha del cargo, ¿cómo se hace el nombramiento?",
             "options": [
-              "El Jefe Scout Regional, previo aval de la Comisión Nacional de Gestión del Riesgo.",
-              "El Jefe Scout Regional, previo aval de la Comisión Nacional de A Salvo del Peligro.",
-              "El Jefe Scout Regional, previo aval del Consejo Scout Regional."
+              "Lo nombra el Jefe Scout Regional, previo aval del Comisionado Nacional de A Salvo del Peligro.",
+              "Lo nombra el Jefe Scout Regional, previo aval de la Comisión Nacional de Gestión del Riesgo.",
+              "Lo nombra el Jefe Scout Regional, previo aval de la Comisión Nacional de A Salvo del Peligro."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El Jefe Scout Regional, previo aval de la Comisión Nacional de Gestión del Riesgo."
           },
           {
-            "text": "El nuevo coordinador le dice a la jefatura que, como la Política de 2025 no nombra su cargo, va a esperar a que actualicen el Manual de Cargos para empezar. Un comisionado regional le dice que no hace falta esperar. ¿Qué te propone la lección?",
+            "text": "El nuevo coordinador lee su ficha de 2020 y ve que la Política de 2025 no nombra su cargo. Pregunta cómo trabajar mientras tanto. ¿Qué te propone la lección?",
             "options": [
-              "El comisionado: el cargo está vigente, y donde la ficha choque con la Política, manda la Política.",
-              "El coordinador: sin el Manual actualizado no puede saber qué tareas de su ficha le quedan.",
-              "A medias: puede empezar con la prevención y dejar en pausa las tareas sobre casos."
+              "Empezar ya, leyendo la Política a la luz de la ficha mientras la Asociación actualiza el Manual de Cargos.",
+              "Empezar ya, leyendo la Política a la luz de la ficha mientras la Región actualiza su propio manual de cargos.",
+              "Empezar ya, leyendo la ficha a la luz de la Política mientras la Asociación actualiza el Manual de Cargos."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La Política de 2025 no lo nombra entre sus roles, pero tampoco lo deroga: ordena actualizar el Manual de Cargos. Mientras eso no pase, lees la ficha a la luz de la Política."
           }
         ]
       },
@@ -210,22 +212,24 @@
         "nextLabel": "Continuar: lo que sigue siendo tuyo 🗺️",
         "questions": [
           {
-            "text": "El Jefe Scout Regional le pide al coordinador que, desde ahora, los grupos le manden a él los casos, para tener un consolidado regional. ¿Qué te propone la lección?",
+            "text": "El Jefe Scout Regional le pide al coordinador que, desde ahora, los grupos le manden a él los casos para tener un consolidado regional. ¿Qué te propone la lección?",
             "options": [
-              "Decirle que no: van por el botón al Comité, y un canal regional de casos no está permitido.",
-              "Recibirlos para el consolidado, sin gestionarlos, y reenviarlos al Comité ese mismo día.",
-              "Aceptar: responde al Jefe Scout Regional, y su ficha lo define como el referente regional."
+              "Decirle que no y que los grupos usen el botón: recibir reportes es solo de integrantes designados de la Comisión Nacional de A Salvo del Peligro.",
+              "Decirle que no y que los grupos usen el botón: recibir reportes es solo de integrantes designados de la Comisión Nacional de Gestión del Riesgo.",
+              "Decirle que no y que los grupos los manden a la Comisión Nacional de Gestión del Riesgo: recibir reportes es solo de sus integrantes designados."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "no se autoriza a miembros de la Asociación Scout de Colombia distintos a los integrantes de la Comisión Nacional de A Salvo del Peligro designados para ello, recibir y gestionar reportes a nombre de la ASC"
           },
           {
-            "text": "En un taller, un jefe de grupo le pregunta al coordinador cuál es la ruta oficial si un scout revela algo, y él se la explica: el botón y, si puede ser un delito, las autoridades. Un comisionado le dice después que eso ya no le toca. ¿Qué te propone la lección?",
+            "text": "Un jefe de grupo llama al coordinador: un scout le reveló algo que puede ser un delito, y le pide que le diga qué hacer. ¿Qué te propone la lección?",
             "options": [
-              "El coordinador hizo bien: explicar la ruta oficial es difusión, y sigue siendo suya.",
-              "El comisionado tiene razón: desde 2025 las consultas sobre rutas las responde el Comité.",
-              "A medias: podía nombrar el botón, pero mencionar a las autoridades le toca al Comité."
+              "Indicarle el botón y las autoridades, y decidir con el Comité de Gestión de Incidentes qué rutas se activan y qué medidas se toman.",
+              "Indicarle el botón y las autoridades, y activar el comité de crisis regional para que decida qué rutas se activan y qué medidas se toman.",
+              "Indicarle el botón y las autoridades, y dejar al Comité de Gestión de Incidentes decidir qué rutas se activan y qué medidas se toman."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Decidir qué se hace en un caso —qué rutas se activan, qué medidas se toman— ya no es tuyo: eso lo hace el Comité de Gestión de Incidentes (p. 39)."
           }
         ]
       },
@@ -286,22 +290,24 @@
         "nextLabel": "Continuar: con quién trabajas 🤝",
         "questions": [
           {
-            "text": "La Región empieza a formular su plan operativo del año. ¿Qué le toca al coordinador, según la lección?",
+            "text": "La Región incluye en su plan operativo el campamento regional del año, y el coordinador participa en su planeación. ¿Qué te propone la lección sobre el plan A Salvo del Peligro del campamento?",
             "options": [
-              "Acompañar su formulación para que A Salvo del Peligro quede dentro del plan, con seguimiento.",
-              "Redactar él un plan de A Salvo del Peligro aparte, para que el tema no se diluya en el plan general.",
-              "Proponer que incluya los talleres y dejar el seguimiento a la Comisión Nacional, que es la que evalúa."
+              "Aportar el conocimiento de la región; el plan A Salvo del Peligro del evento lo arma el coordinador con la jefatura regional.",
+              "Aportar el conocimiento de la región; el plan A Salvo del Peligro del evento lo arma la Comisión Nacional de A Salvo del Peligro.",
+              "Aportar el conocimiento de la región; el plan A Salvo del Peligro del evento lo arma el Jefe Scout Regional con su equipo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El plan A Salvo del Peligro de un evento regional lo arma la Comisión Nacional de A Salvo del Peligro (p. 33, Curso 17)."
           },
           {
-            "text": "En una actividad regional, el coordinador ve que un dirigente se lleva solo a un lobato hacia una carpa apartada. ¿Qué te propone la lección?",
+            "text": "En una actividad regional, el coordinador ve que un dirigente se aparta con un lobato, sin otro adulto, hacia una carpa alejada. ¿Qué te propone la lección?",
             "options": [
-              "Intervenir en ese momento y, después, reportar por el botón lo que vio en la actividad.",
-              "Intervenir en ese momento y preguntarle al dirigente qué pasaba antes de reportar por el botón.",
-              "No intervenir y avisarle esa noche al Jefe Scout Regional, para no gestionar él la situación."
+              "Intervenir para cortarlo en ese momento y, luego, reportar lo que vio por el botón, como cualquier adulto.",
+              "Intervenir para cortarlo en ese momento y, luego, oír la versión del dirigente antes de reportar por el botón.",
+              "No intervenir él, para no gestionar el caso, y reportar de inmediato lo que vio por el botón."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Y si en una actividad ves un riesgo, intervenir para cortarlo no es gestionar el caso: lo cortas, y luego lo reportas por el botón."
           }
         ]
       },
@@ -348,22 +354,24 @@
         "nextLabel": "Continuar: cómo se nota el avance 📈",
         "questions": [
           {
-            "text": "La Referente Regional de Promoción va a lanzar la campaña nacional en la Región el mismo mes en que el coordinador planeaba su propia campaña. ¿Qué te propone la lección?",
+            "text": "El mismo mes coinciden la campaña nacional de prevención y la campaña que el coordinador planeaba para su región. La Referente Regional de Promoción le propone coordinarlas. ¿Qué te propone la lección?",
             "options": [
-              "Que la planeen juntos como una sola acción, la campaña nacional con lo que la región le añada.",
-              "Que lancen las dos el mismo mes, cada una con su material, para que el mensaje llegue dos veces.",
-              "Que el coordinador suspenda la suya, porque la promoción le corresponde a la Referente."
+              "Una sola acción planeada juntos: la campaña nacional la garantiza el coordinador, y la Referente le suma lo de la región.",
+              "Una sola acción planeada juntos: la campaña nacional la garantiza el Comisionado Nacional, y los dos le suman lo de la región.",
+              "Una sola acción planeada juntos: la campaña nacional la garantiza la Referente, y el coordinador le suma lo de la región."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Integran la Coordinación Nacional de Promoción de Entornos Seguros, garantizan las campañas nacionales en la región y le transmiten sus necesidades"
           },
           {
-            "text": "Según la Política de 2025, ¿quién da hoy los lineamientos sobre prevención del abuso a todos los niveles?",
+            "text": "La ficha dice que el coordinador aplica los lineamientos de la Comisión Nacional de Gestión del Riesgo. En lo que es de A Salvo del Peligro, ¿de quién vienen hoy los lineamientos, según la lección?",
             "options": [
-              "El Comisionado Nacional de A Salvo del Peligro.",
-              "La Comisión Nacional de Gestión del Riesgo.",
-              "El Coordinador Nacional de Gestión de Incidentes."
+              "De la Comisión Nacional de Gestión del Riesgo, como dice la ficha del cargo.",
+              "Del Comisionado Nacional de A Salvo del Peligro, que lidera esa Comisión.",
+              "Del Comité de Gestión de Incidentes, dentro de la Comisión Nacional."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Hoy, los de A Salvo del Peligro los da el Comisionado Nacional de A Salvo del Peligro, que lidera esa Comisión (p. 39)."
           }
         ]
       },
@@ -418,22 +426,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "La Región cerró el año con dos reportes por el botón, frente a nueve del año anterior. Un comisionado propone presentarlo como el logro del año en A Salvo del Peligro, y el Jefe Scout Regional duda. ¿Qué te propone la lección?",
+            "text": "La Región cerró el año con dos reportes por el botón, frente a nueve del año anterior. La jefatura prepara el informe de avance en A Salvo del Peligro. ¿Qué te propone la lección?",
             "options": [
-              "El Jefe Scout Regional hace bien, porque el logro son los talleres y los adultos formados.",
-              "El comisionado tiene razón si la cifra va junto a los adultos formados en el año.",
-              "Presentarla, y que el coordinador explique la baja con lo que sabe de los casos."
+              "No presentar la baja como logro, y mostrar el plan operativo, los distritos acompañados y la evaluación regional.",
+              "No presentar la baja como logro, y mostrar el plan operativo, los casos cerrados por el Comité y la evaluación regional.",
+              "Presentar la baja junto al plan operativo, los casos cerrados por el Comité y la evaluación regional del año."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Política dice dónde mirar: en los planes operativos, en el acompañamiento a los distritos y en los mecanismos de evaluación regional (p. 42)."
           },
           {
-            "text": "Tras un caso que se conoció en la Región, un comisionado de programa le pide al coordinador no hablar de A Salvo del Peligro en los grupos por un tiempo, «para no alimentar rumores». ¿Qué te propone la lección?",
+            "text": "Para alinear el informe regional, la jefatura le pregunta al coordinador cómo pide la Política que la Asociación desagregue sus indicadores de cumplimiento. ¿Qué responde, según la lección?",
             "options": [
-              "Seguir difundiendo la ruta y el botón en los grupos, sin mencionar el caso ni opinar sobre él.",
-              "Pausar los talleres hasta que el Comité cierre el caso y, mientras, recordar el botón por mensaje.",
-              "Seguir con los talleres y usar ese caso, sin nombres, como ejemplo para que se entienda la ruta."
+              "Por grupo, por distrito y por tipo de actividad.",
+              "Por grupo, por nivel y por tipo de actividad.",
+              "Por rol, por nivel y por tipo de actividad."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Y pide a la Asociación indicadores de cumplimiento por rol, nivel y tipo de actividad (p. 43)."
           }
         ]
       },

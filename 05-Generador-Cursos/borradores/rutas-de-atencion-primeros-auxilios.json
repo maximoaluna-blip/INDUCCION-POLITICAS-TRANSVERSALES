@@ -3,7 +3,7 @@
   "title": "Rutas de atención y primeros auxilios psicológicos",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El Curso 03 te enseñó los dos primeros minutos. Este es para lo que viene después: a qué puerta del Estado tocar —y cuál está abierta a las once de la noche—, por qué el botón y la autoridad se suman, qué son de verdad los primeros auxilios psicológicos y qué no son, hasta dónde llega tu papel, y qué pasa dentro de la Asociación cuando llenas el formulario.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-12-06",
   "icon": "🧭",
   "duration": "50 minutos",
   "status": "active",
@@ -150,22 +150,24 @@
         "nextLabel": "Continuar: quién hace qué 🏛️",
         "questions": [
           {
-            "text": "En una salida, una protagonista te cuenta algo que podría ser un delito. Esa misma noche llenas el formulario del botón y lo dejas ahí. ¿Cumpliste con lo que pide la Política?",
+            "text": "Ya reportaste por el botón un posible delito contra un chico. Un compañero del equipo te dice que no hace falta avisar también al Estado: «eso lo hace el Comité». ¿Qué le responde la lección?",
             "options": [
-              "Solo en parte: aunque el Comité también pueda avisar al Estado, la Política te pone a ti esa obligación.",
-              "Del todo: con el reporte, la Política le encarga al Comité activar las rutas externas y llevar el caso al Estado.",
-              "Por ahora sí: si el Comité valora que el caso amerita ir a la autoridad, te lo indica cuando te llame."
+              "Que igual avisas tú: el Comité solo activa rutas internas de la Asociación, y eso no hace tu aviso por ti.",
+              "Que igual avisas tú: el Comité puede activar rutas externas hacia el Estado, y eso no hace tu aviso por ti.",
+              "Que igual avisas tú: el Comité activa rutas externas solo si la familia lo pide, y eso no hace tu aviso por ti."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el Comité de la Asociación también puede llevar el caso al Estado —la Política le encarga activar rutas externas—, pero eso no hace tu aviso por ti"
           },
           {
-            "text": "La Policía llegó al campamento esa misma noche, recibió la denuncia y se hizo cargo. A la mañana siguiente, el jefe de campo dice que ya no hace falta el formulario del botón. ¿Qué le respondes?",
+            "text": "De noche, en el campamento, un chico revela una violencia sexual reciente y queda en riesgo inmediato. Aún no has llenado el botón. Según lo que la lección toma de la Guía, ¿qué va primero?",
             "options": [
-              "Que sí hace falta: la Política pide avisar al Estado y reportar a la Asociación; una no reemplaza a la otra.",
-              "Que hace falta más adelante, cuando la Policía cierre su parte, para no entorpecer su trabajo.",
-              "Que sí hace falta, pero solo como constancia: el caso ya es de la Policía y el Comité no actúa en él."
+              "Avisar de palabra a la URI de la Fiscalía y llevarlo, con otro adulto, a Medicina Legal; el botón se llena después.",
+              "Llenar primero el botón y esperar a que el Comité avise a la Policía; luego llevarlo, con otro adulto, al hospital.",
+              "Avisar de palabra a la Policía y llevarlo, con otro adulto, al hospital; el botón se llena después."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "el primer aviso va de palabra a la Policía, y según el caso al centro de salud o al hospital más cercano —en violencia sexual, la Guía pide además acompañarlo al hospital—"
           }
         ]
       },
@@ -265,22 +267,24 @@
         "nextLabel": "Continuar: primeros auxilios psicológicos 🩹",
         "questions": [
           {
-            "text": "Sábado, once de la noche, campamento a las afueras de la ciudad. Lo que te contaron puede ser un abuso sexual y no quieres esperar al lunes. Según la Guía, ¿a qué puerta puedes llegar esa noche?",
+            "text": "Sábado, once de la noche, en el campamento. Lo que te contaron puede ser un abuso sexual y no quieres esperar al lunes. Según la Guía, ¿qué puertas del Estado puedes tocar esa noche?",
             "options": [
-              "A la URI de la Fiscalía más cercana al campamento.",
-              "Al Centro de Atención a Víctimas de Delitos Sexuales.",
-              "A Medicina Legal, con el chico, para que lo valoren."
+              "Con la URI de la Fiscalía y la estación de Policía: las dos reciben la denuncia y la pasan a quien corresponde.",
+              "Con el Centro de Atención Integral de la Fiscalía y la Comisaría de Familia: las dos reciben la denuncia y la pasan.",
+              "Con el Centro de Atención Integral de la Fiscalía y la estación de Policía: las dos reciben la denuncia y la pasan."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "El sábado a las once de la noche, la puerta que la Guía te asegura abierta es la URI, y la estación de Policía también recibe la denuncia."
           },
           {
-            "text": "Es domingo de madrugada y lo que tienes cerca es una estación de Policía, no una URI. Lo que te contaron puede ser un abuso sexual. ¿Qué dice la Guía de esa puerta?",
+            "text": "Pusiste la denuncia en la estación de Policía. Un compañero propone que ustedes lleven al chico a Medicina Legal, para adelantar la valoración. Según la Guía, ¿qué le respondes?",
             "options": [
-              "Que sirve: puedes denunciar ahí mismo, y desde ahí el caso sigue hacia quien corresponde.",
-              "Que recibe la denuncia y la remite a la Fiscalía, pero a Medicina Legal tienes que llevar tú al chico.",
-              "Que recibe la denuncia y la deja en espera hasta que llegue un familiar del chico o la chica."
+              "Que no hace falta que lo lleven: a Medicina Legal lo remite el Centro Zonal del ICBF, cuando recibe el caso.",
+              "Que no hace falta que lo lleven: a Medicina Legal lo remite el hospital, si le encuentra lesiones.",
+              "Que no hace falta que lo lleven: a Medicina Legal lo remite la Policía, que recibió la denuncia."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Las estaciones de Policía y la Policía Judicial también reciben la denuncia. Ellas remiten el caso a la Fiscalía y a la víctima a Medicina Legal."
           }
         ]
       },
@@ -361,22 +365,24 @@
         "nextLabel": "Continuar: principios y límites ⚖️",
         "questions": [
           {
-            "text": "Después de una revelación, un dirigente le pide al chico que le cuente todo desde el principio, «para que se desahogue». ¿Qué le dirías, con la Guía en la mano?",
+            "text": "Después de una revelación, un dirigente le pide al chico que le cuente todo desde el principio, «para que lo saque». ¿Qué le propones en su lugar, con la lección en la mano?",
             "options": [
-              "Que eso no son PAP: pedirle que reconstruya lo que pasó no se recomienda.",
-              "Que sirve, si lo deja ir a su ritmo y sin presionarlo para que hable.",
-              "Que conviene que lo haga un adulto de confianza, para que no tenga que repetirlo."
+              "Que no lo haga así: mejor pedirle que cuente lo que sintió y pensó, sin entrar en los hechos de lo que pasó.",
+              "Que no lo haga así: mejor estar cerca sin invadir, cubrir lo básico y conectarlo con la ayuda.",
+              "Que no lo haga así: mejor invitarlo a escribir lo que pasó, a su ritmo, para entregarlo al Comité."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "En corto: estar cerca sin invadir, cubrir lo básico y conectar con la ayuda. Lo demás de esta lección es lo que no son"
           },
           {
-            "text": "Una dirigente dice que no se atreve a acercarse a un chico angustiado porque «eso es para psicólogos». ¿Qué le responde la Guía?",
+            "text": "Esa noche el chico no ha comido y está angustiado. Según la lista de la Guía, ¿qué ejemplos da de las necesidades básicas que los PAP ayudan a atender?",
             "options": [
-              "Que puede, sin hacer de psicóloga: estar cerca, cubrir lo básico y conectar con la ayuda.",
-              "Que puede acercarse, pero solo para decirle que ya viene alguien que sabe de esto.",
-              "Que puede, y que lo primero es preguntarle qué pasó, para saber cómo ayudarlo bien."
+              "Comida y agua, e información: lo que la persona necesita saber también cuenta como básico.",
+              "Comida y agua, y desahogarse: contar lo que pasó, desde el principio, también cuenta como básico.",
+              "Comida y agua, y ordenar lo vivido: reconstruir con él lo que pasó también cuenta como básico."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "ayudar a las personas a atender sus necesidades básicas (por ejemplo, comida y agua, información)"
           }
         ]
       },
@@ -456,22 +462,24 @@
         "nextLabel": "Continuar: las horas siguientes 🕯️",
         "questions": [
           {
-            "text": "Para que el chico no se sienta señalado, un dirigente propone que esa noche duerma donde siempre, en la carpa de su patrulla, aunque lo que contó involucra a alguien de esa carpa. ¿Qué principio de los PAP decide el caso?",
+            "text": "En el campamento, el jefe de campo propone que esa noche todo siga igual, con el chico en su carpa de siempre, para no exponerlo ante el grupo. ¿Qué principio de los PAP rige con quién queda y quién lo acompaña?",
             "options": [
-              "Seguridad: dónde duerme se decide pensando en él, no en que nadie lo note.",
-              "Dignidad: cambiarlo de carpa lo señala ante el grupo, así que debe quedarse.",
-              "Derechos: tratarlo distinto de los demás chicos sería discriminarlo esa noche."
+              "Dignidad: esas decisiones se toman pensando en él, y no en la calma del grupo ni en el programa.",
+              "Derechos: esas decisiones se toman pensando en él, y no en la calma del grupo ni en el programa.",
+              "Seguridad: esas decisiones se toman pensando en él, y no en la calma del grupo ni en el programa."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Las decisiones prácticas de esa noche —con quién queda, quién lo acompaña— son decisiones de seguridad, y se toman pensando en él, no en el plan."
           },
           {
-            "text": "Semanas después, el chico te sigue buscando cada sábado para hablar de lo que pasó, y tú sientes que ya no sabes cómo ayudarlo. ¿Qué te toca ahora?",
+            "text": "Semanas después, el chico te busca cada sábado para hablar de lo que pasó. Una compañera te recuerda la Política 2025: sin funciones investigativas ni de atención en salud mental. ¿Cómo lee la lección ese límite?",
             "options": [
-              "Reconocer tu límite: que llegue a ayuda profesional, sin dejar de ser su dirigente.",
-              "Seguir siendo quien lo atiende: ya te tiene confianza, y eso nadie más lo reemplaza.",
-              "Acompañarlo tú con los PAP cada sábado hasta que lo supere: caben en tu papel."
+              "Que los PAP de esa noche ya eran atención en salud mental, y solo cabían por la emergencia; acompañar un proceso no cabe: tu ayuda es que llegue el profesional.",
+              "Que los PAP de esa noche no eran atención en salud mental, y por eso cabían en tu papel; acompañar un proceso no cabe: tu ayuda es que llegue el profesional.",
+              "Que los PAP de esa noche ya eran atención en salud mental, y le tocaban a un profesional; acompañar un proceso no cabe: tu ayuda es que llegue el profesional."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Los PAP no son atención en salud mental —la Guía lo dijo: no son asesoramiento profesional—, y por eso caben dentro de tu papel."
           }
         ]
       },
@@ -534,22 +542,24 @@
         "nextLabel": "Continuar: lo que pasa adentro 🔒",
         "questions": [
           {
-            "text": "Mientras esperan, para que el chico no se sienta solo, se te ocurre contarle de otro caso que conociste y que terminó bien. ¿Qué dice la Guía?",
+            "text": "Mientras esperan, una dirigente quiere contarle al chico que a ella le pasó algo parecido de joven, para que no se sienta solo. ¿Qué le dices, con la lección en la mano?",
             "options": [
-              "Que lo guardes: aunque no des nombres, es la historia de otra persona.",
-              "Que lo cuentes sin nombres ni lugares: así ya no es la historia de otra persona.",
-              "Que vale la pena si terminó bien: le da esperanza sin asustarlo."
+              "Que mejor no: la Guía pide no hablarle de los propios problemas, y eso incluye lo que a ella le pasó.",
+              "Que mejor sin detalles: la Guía pide no contar la historia de otra persona, pero la propia sí lo acerca.",
+              "Que mejor si él pregunta: la Guía pide no forzar la ayuda, y compartir lo propio acerca si él lo busca."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "«No cuente la historia de otra persona», «No le hable de sus propios problemas» y no hable de nadie en términos negativos."
           },
           {
-            "text": "Ya hiciste tus dos avisos. Llega la mamá, muy angustiada, y te pregunta qué puede hacer ella ahora. ¿Qué te pide la Guía con ella?",
+            "text": "El daño no viene de la casa: fue alguien de fuera. Ya tocaste las dos puertas. Según la lección, ¿qué te puede tocar a ti con la familia del chico?",
             "options": [
-              "Escucharla, contarle qué puertas hay y dejar que ella escoja la suya.",
-              "Orientarla con lo práctico: decidir tú a qué puerta van y hacerle las llamadas.",
-              "Pedirle que se calme primero y que piense con cabeza fría qué es lo mejor."
+              "Orientarla sobre las puertas; llamarla para que venga y contarle cómo sigue el caso, no: eso lo coordina quien recibe el reporte.",
+              "Orientarla sobre las puertas y contarle cómo sigue el caso; llamarla para que venga, no: eso lo coordina quien recibe el reporte.",
+              "Orientarla sobre las puertas y llamarla para que venga; contarle cómo sigue el caso, no: eso lo coordina quien recibe el reporte."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Llamar a la familia para que venga sí puede tocarte. Contarle los detalles de lo que reportaste y cómo sigue el caso, no: eso lo coordina quien recibe el reporte."
           }
         ]
       },
@@ -616,22 +626,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Dos días después de reportar por el botón, te llama la Coordinación Nacional de Gestión de Incidentes para hablar del caso. ¿Qué significa esa llamada?",
+            "text": "Un mes después del reporte, el chico vuelve a la tropa como si nada. Según la lección, ¿hasta dónde llega ahora tu parte?",
             "options": [
-              "Que es parte del procedimiento: la Coordinación Nacional contacta a quien reporta.",
-              "Que tu reporte quedó incompleto o mal hecho, y te llaman para que lo corrijas.",
-              "Que el caso ya se cerró, y te llaman para comunicarte la decisión que se tomó."
+              "Tu parte del caso terminó al tocar las dos puertas sin dejarlo solo; como su dirigente, le preguntas de vez en cuando cómo sigue.",
+              "Tu parte del caso terminó al tocar las dos puertas sin dejarlo solo; como su dirigente, lo tratas como antes, sin volver a preguntar.",
+              "Tu parte del caso termina cuando el Comité lo cierre y te avise; como su dirigente, le preguntas de vez en cuando cómo sigue."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Tu parte del caso termina cuando tocaste las dos puertas y la persona no quedó sola. Tu parte como su dirigente, no: seguir tratándolo como antes, sin volver a preguntar."
           },
           {
-            "text": "En tu grupo proponen que un equipo de tres dirigentes reciba los casos antes del botón, «para filtrar lo que no es grave». ¿Qué dice la Política?",
+            "text": "En tu grupo, tres dirigentes empezaron a recibir los casos antes del botón, «para filtrar lo que no es grave». ¿Qué dice la Política?",
             "options": [
-              "Que no: aunque sea para filtrar, solo los designados de la Comisión Nacional reciben casos.",
-              "Que no hace falta un equipo entero: basta con que el jefe de grupo revise antes cada caso.",
-              "Que sí, siempre que ese equipo guarde la confidencialidad y después lo pase todo al botón."
+              "Que no se autoriza: solo reciben reportes los designados de la Comisión Nacional, y quien lo haga responde legalmente.",
+              "Que no se autoriza: solo reciben reportes los designados del Consejo de Grupo, y quien lo haga responde legalmente.",
+              "Que no se autoriza: solo reciben reportes los designados de cada Región, y quien lo haga responde legalmente."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "no se autoriza a miembros de la Asociación Scout de Colombia distintos a los integrantes de la Comisión Nacional de A Salvo del Peligro designados para ello, recibir y gestionar reportes a nombre de la ASC."
           }
         ]
       },

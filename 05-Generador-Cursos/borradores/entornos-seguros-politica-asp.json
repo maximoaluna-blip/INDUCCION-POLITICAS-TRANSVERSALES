@@ -3,7 +3,7 @@
   "title": "Entornos Seguros: la Política A Salvo del Peligro",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Cuatro palabras que usamos como sinónimos y no lo son: peligro, riesgo, abuso, violencia. Aquí vas a saber qué entiende la ASC por «entorno seguro», qué dice exactamente la política que se aprobó en diciembre de 2025, y por qué te protege a ti también. Sin esto, el Curso 03 se lee como una lista de prohibiciones.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-12-06",
   "icon": "🏕️",
   "duration": "30 minutos",
   "status": "active",
@@ -111,22 +111,24 @@
         "nextLabel": "Continuar: qué es A Salvo del Peligro 🏕️",
         "questions": [
           {
-            "text": "Un dirigente dice en consejo: «esto de A Salvo del Peligro es una moda que llegó de afuera; en mi grupo llevamos treinta años sin problemas». De estas tres, ¿cuál se lo responde con una <strong>norma</strong>, no con una intuición?",
+            "text": "En consejo, un dirigente dice: «esta política se la inventó la Asociación; detrás no hay ninguna ley». ¿Qué le muestra la lección sobre las leyes colombianas que la Política nombra?",
             "options": [
-              "Que la protección integral la exige la ley colombiana desde 2006, con o sin política scout.",
-              "Que la OMMS puede retirarle el reconocimiento internacional al grupo que decida no aplicarla.",
-              "Que treinta años sin casos conocidos no es lo mismo que treinta años sin casos."
+              "Que nombra doce leyes, y aun así dice «entre otras»: todas ya existían antes de la política.",
+              "Que nombra dieciséis leyes, y aun así dice «entre otras»: todas ya existían antes de la política.",
+              "Que nombra veinte leyes, y aun así dice «entre otras»: todas ya existían antes de la política."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Política nombra doce leyes colombianas —y aun así dice «entre otras»—: prevención del abuso sexual infantil, violencia basada en género, derechos de las personas con discapacidad, convivencia escolar…"
           },
           {
-            "text": "Un dirigente dice que le molesta que la política «le imponga» compromisos nuevos. ¿Qué le muestra el nombre mismo de la política?",
+            "text": "Un dirigente dice que la política le impone compromisos nuevos. Le muestras que el nombre mismo de la política sale de una frase de su Promesa Scout. ¿En qué parte de la Promesa está «hacer todo cuanto de mí dependa»?",
             "options": [
-              "Que el compromiso no es nuevo: esa frase ya la dijo él al hacer su Promesa.",
-              "Que el nombre viene del lema «Siempre Listos», reformulado para la niñez.",
-              "Que el nombre es simbólico, y lo que obliga de verdad es la ley colombiana."
+              "En el inicio: la Promesa abre con esa frase, y el título la pone en primera persona del futuro.",
+              "En el cierre: la Promesa termina con esa frase, y el título la pone en primera persona del futuro.",
+              "En el medio: está dentro del cuerpo de la Promesa, y el título la pone en primera persona del futuro."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La Promesa no empieza «Haré todo cuanto…». El título de la política toma esa frase del cuerpo de la Promesa y la pone en primera persona del futuro."
           }
         ]
       },
@@ -215,22 +217,24 @@
         "nextLabel": "Continuar: cuatro palabras 🔤",
         "questions": [
           {
-            "text": "Tu grupo tiene el protocolo impreso, los antecedentes al día y un responsable de gestión del riesgo. ¿Con eso está «a salvo del peligro»?",
+            "text": "En tu unidad, solo el jefe sabe cómo se hace un reporte; los scouts y los demás dirigentes no lo saben. ¿Cuál de las finalidades de la definición oficial queda sin cumplir?",
             "options": [
-              "No: la política pide una cultura de toda la membresía, no un área que se encargue.",
-              "Sí, siempre que el protocolo lo firme el consejo de grupo y se actualice.",
-              "No, porque falta que la región valide ese protocolo y lo registre en la plataforma."
+              "«Socializar y promover el uso de las rutas de atención»: hoy solo el jefe sabe cómo se reporta.",
+              "«Divulgar y orientar en el acceso a las rutas»: hoy solo el jefe sabe cómo se reporta.",
+              "«Difundir y facilitar el conocimiento de las rutas»: hoy solo el jefe sabe cómo se reporta."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Que cualquiera de tu unidad sepa cómo se reporta. No solo tú: cualquiera. Una ruta que solo conoce el dirigente no está divulgada."
           },
           {
-            "text": "Una de las tres finalidades es «divulgar y orientar en el acceso a las rutas». En tu unidad, ¿cómo se ve eso cumplido?",
+            "text": "Un dirigente dice: «a mí me trataron mal en un consejo, pero esa política es para proteger a los jóvenes, no a nosotros». ¿Qué le muestra la política en su página 30?",
             "options": [
-              "Cuando cualquiera de tu unidad sabría por dónde reportar, no solo tú.",
-              "Cuando tienes la ruta impresa y guardada en la carpeta del dirigente.",
-              "Cuando el jefe de grupo conoce la ruta y sabe a quién llamar si pasa."
+              "Que promueve un cuidado horizontal entre pares, también de los adultos, frente a riesgo, discriminación, violencia o acoso.",
+              "Que promueve un cuidado horizontal entre pares, también de los adultos, frente a riesgo, maltrato, abuso de poder o acoso.",
+              "Que promueve un cuidado horizontal entre pares, también de los adultos, frente a maltrato, discriminación, violencia o acoso."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "la política no solo protege a jóvenes, sino también a los adultos frente a situaciones de riesgo, maltrato, abuso de poder o acoso"
           }
         ]
       },
@@ -311,22 +315,24 @@
         "nextLabel": "Continuar: qué es un entorno seguro 🧱",
         "questions": [
           {
-            "text": "Vas a hacer una fogata en un campamento de manada. ¿Cuál de estas frases usa bien las palabras de la Política?",
+            "text": "El campamento queda junto a un río. Con las palabras de la Política, ¿cuál es el peligro y cuál el riesgo?",
             "options": [
-              "La fogata es el peligro; que los lobatos se sienten sin un círculo marcado es el riesgo.",
-              "La fogata es el riesgo; el peligro aparece solamente si alguien llega a quemarse esa noche.",
-              "La fogata es un riesgo, y se convierte en peligro cuando no hay un adulto supervisando."
+              "Peligro: que un lobato se ahogue; riesgo: que los lobatos jueguen en la orilla sin supervisión.",
+              "Peligro: que un lobato se ahogue; riesgo: el río, que casi nunca se elimina del campamento.",
+              "Peligro: el río junto al campamento; riesgo: que los lobatos jueguen en la orilla sin supervisión."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "«La posibilidad de que un peligro afecte negativamente la integridad» de los miembros (p. 14). Ejemplo: que los lobatos jueguen en la orilla sin supervisión."
           },
           {
-            "text": "Un dirigente no revisa si el conductor del bus tiene los papeles al día. No pasa nada ese día. Según la Política, ¿qué hubo?",
+            "text": "En una salida, sus compañeros de patrulla dejan fuera otra vez a un chico con discapacidad porque nadie adaptó el juego; nadie quería hacerle daño. Al rato, otro scout lo imita para que los demás se rían. Según la lección, ¿en qué definición encaja cada hecho?",
             "options": [
-              "Hubo negligencia: es una omisión de un deber de cuidado, y no depende de que pase algo.",
-              "Hubo suerte y nada más: mientras no haya daño no hay ninguna falta que reportar.",
-              "Hubo un riesgo asumido, que es lo que la Política llama «gestión del riesgo en campo»."
+              "Lo primero, en la de riesgo, porque hubo omisión; lo segundo, en la de violencia, porque alguien lo decidió.",
+              "Lo primero, en la de abuso, porque hubo omisión; lo segundo, en la de violencia, porque alguien lo decidió.",
+              "Lo primero, en la de riesgo, porque hubo omisión; lo segundo, en la de abuso, porque alguien lo decidió."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Que a un chico con discapacidad se le quede fuera una y otra vez porque nadie adaptó nada encaja en la definición de abuso"
           }
         ]
       }
@@ -395,22 +401,24 @@
         "nextLabel": "Continuar: la Declaración ✋",
         "questions": [
           {
-            "text": "Un grupo tiene protocolos, supervisión y cero incidentes en cinco años. En sus reuniones se hacen bromas sobre el peso de un chico y todos se ríen, incluido él. Según la Política, ¿qué es ese entorno?",
+            "text": "En el consejo de grupo alguien dice: «un entorno seguro es uno donde no ha pasado nada». Según la Política (p. 14), ¿qué es un espacio seguro?",
             "options": [
-              "Es inseguro: normalizar una conducta violenta es una de las formas que la Política nombra.",
-              "Es seguro: no hay incidentes reportados y los protocolos están al día, firmados y vigentes.",
-              "Es seguro con reservas, que se corrigen el día en que el afectado diga que le molesta."
+              "Uno que no se limita a la ausencia de violencia: un entorno estructurado, previsible y confiable.",
+              "Uno que no se limita a la ausencia de violencia: un entorno acogedor, supervisado y protegido.",
+              "Uno que no se limita a la ausencia de violencia: un entorno acogedor, supervisado y confiable."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "un espacio seguro «no se limita a la ausencia de violencia o discriminación», sino que es «un entorno estructurado, previsible y confiable"
           },
           {
-            "text": "¿Por qué la Política define «entorno seguro» y también «entorno inseguro»?",
+            "text": "En un campamento, dos dirigentes ven que unos scouts mayores le quitan la comida a otro. Se miran y deciden hacer como si no lo hubieran visto. Nunca había pasado en el grupo. Según la Política, ¿cuál de las maneras de llegar a un entorno inseguro es esta?",
             "options": [
-              "Porque a un entorno inseguro se puede llegar sin que nadie agreda a nadie.",
-              "Porque el entorno inseguro es el que ya tuvo un caso y hay que reportarlo.",
-              "Porque el entorno inseguro es el que se reporta, y el seguro es el que se audita."
+              "La normalización de conductas violentas, una de las cuatro maneras que nombra la Política.",
+              "La ausencia de supervisión en el campamento, una de las cuatro maneras que nombra la Política.",
+              "La invisibilización de situaciones de vulneración, una de las cuatro maneras que nombra la Política."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Invisibilización de situaciones de vulneración. Se ve, y se decide no verlo."
           }
         ]
       }
@@ -481,22 +489,24 @@
         "nextLabel": "Continuar: dónde aplica 🗺️",
         "questions": [
           {
-            "text": "Un dirigente te cuenta algo de un chico de su unidad y remata: «pero esto que quede entre nosotros». Según la Declaración, ¿qué pasa con esa frase?",
+            "text": "Un dirigente se entera de un posible delito contra un chico y te pide que «quede entre nosotros». Según la Declaración, ¿a cuáles Sistemas estatales se informa, deriva o reporta, además de a los órganos de la ASC?",
             "options": [
-              "No cabe: la Política dice que no se puede guardar secreto en esas circunstancias.",
-              "No cabe, salvo que él ya haya reportado: entonces deja de ser propiamente un secreto.",
-              "No cabe con cualquiera, pero sí entre los adultos del mismo consejo de grupo."
+              "A los de Salud, Protección y/o Justicia, según sea el incidente: no cabe guardar ningún secreto.",
+              "A los de Protección, Educación y/o Justicia, según sea el incidente: no cabe guardar ningún secreto.",
+              "A los de Salud, Protección y/o Educación, según sea el incidente: no cabe guardar ningún secreto."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "a los Sistemas estatales de Salud, Protección y/o Justicia, así como a los órganos disciplinarios y de protección de Scouts de Colombia"
           },
           {
-            "text": "Un dirigente reporta un incidente al consejo de grupo y da el tema por cerrado: «ya lo escalé por el conducto interno». ¿Qué le falta?",
+            "text": "Un scout de 15 años de tu tropa, que ya hizo su Promesa, se entera de un posible delito contra una compañera. Según la Declaración, ¿le corresponde la obligación de informar, derivar o reportar?",
             "options": [
-              "Le falta el Estado: el conducto interno no reemplaza a Salud ni a Justicia.",
-              "Nada: reportar dentro de la Asociación es el paso que la Declaración pide.",
-              "Le falta esperar: el consejo decide si el caso sale, y él ya cumplió avisando."
+              "Le corresponde: la Declaración se la da a toda persona de la Asociación que ya hizo su Promesa.",
+              "Le corresponde: la Declaración se la da a toda persona de la Asociación que se entere en una actividad scout.",
+              "Le corresponde: la Declaración se la da a todas las personas en Scouts de Colombia, sin más."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "todas las personas en Scouts de Colombia tienen así la obligación de informar, derivar o reportar según sea el incidente"
           }
         ]
       }
@@ -560,22 +570,24 @@
         "nextLabel": "Ver mi certificado 🏆",
         "questions": [
           {
-            "text": "Dos dirigentes discuten fuerte por WhatsApp un domingo, sin actividad de por medio y sin representar a nadie. Uno le dice al otro cosas que lo humillan. ¿Aplica la Política?",
+            "text": "Dos miembros de la Asociación, de grupos distintos, discuten por un chat privado un domingo, sin actividad de por medio, y uno humilla al otro. ¿Aplica aquí la Política?",
             "options": [
-              "Sí: cubre lo que pasa entre miembros aunque no representen a la Asociación.",
-              "No: sin actividad scout de por medio es un asunto personal entre los dos.",
-              "Sí, pero solo si uno de los dos lo reporta y el consejo decide abrir el caso."
+              "No: solo aplica en actividades scouts o cuando alguien actúa en representación de la Asociación.",
+              "Sí: aplica también cuando, sin representar a la Asociación, sus miembros interactúan entre sí.",
+              "Solo si uno de los dos es menor de edad; entre adultos fuera de actividad no aplica."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La Política aplica también cuando —textualmente— «sin representar a Scouts de Colombia, su membresía interactúe entre sí» (p. 24)."
           },
           {
-            "text": "El grupo contrata un bus y el conductor trata mal a los chicos durante el viaje. No es miembro de la ASC. ¿Lo alcanza la Política?",
+            "text": "Quieres saber quiénes orientan y hacen seguimiento a que la política se cumpla en todos los niveles. Según la lección, ¿cuáles son esos entes?",
             "options": [
-              "Sí: el alcance se amplía a proveedores y colaboradores externos.",
-              "No: la Política obliga solo a las personas afiliadas a la Asociación.",
-              "Sí, pero solo durante el viaje que el grupo le contrató para ese día."
+              "La Comisión Nacional A Salvo del Peligro y la Dirección Nacional de Desarrollo Institucional.",
+              "La Comisión Nacional A Salvo del Peligro y el Consejo Scout Nacional, cada uno en su nivel.",
+              "El Consejo Scout Nacional y la Dirección Nacional de Desarrollo Institucional, cada uno en su nivel."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Los entes que orientan y hacen seguimiento son la Comisión Nacional A Salvo del Peligro y la Dirección Nacional de Desarrollo Institucional"
           }
         ]
       }

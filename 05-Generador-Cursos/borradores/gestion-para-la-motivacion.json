@@ -3,7 +3,7 @@
   "title": "Gestión para la Motivación: motivar es dar",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Motivar no es dar ánimo: es dar algo, y distinto a cada uno. Aquí vas a saber qué separa un motivo de una motivación, las veintiséis maneras concretas de dar que propone la ASC, en cuáles tres conviene detenerse porque no cuestan nada, cuándo hacerlo y —lo que casi nadie se plantea— de dónde sacas la tuya. Es el curso de cuidar a los adultos que cuidan.",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-12-06",
   "icon": "💪",
   "duration": "35 minutos",
   "status": "active",
@@ -168,22 +168,24 @@
         "nextLabel": "Continuar: tres palabras 🔤",
         "questions": [
           {
-            "text": "Un jefe de grupo te dice que no tiene tiempo para «andar motivando». Las cuatro razones de la cartilla son buenas, pero solo una responde a una objeción de tiempo. ¿Cuál?",
+            "text": "Un jefe de grupo te dice: «bastante tengo con sacar las reuniones adelante como para andar motivando». De las cuatro razones de la cartilla, ¿cuál responde a esa objeción de tiempo?",
             "options": [
-              "Que quien está motivado saca la misma tarea en menos tiempo.",
-              "Que la gente motivada contagia esa forma de trabajar al resto.",
-              "Que nos deben interesar las personas que trabajan con nosotros."
+              "Motivar no resta tiempo: quien está motivado hace la misma tarea mejor, más rápida y con más eficacia.",
+              "Motivar no resta tiempo: quien está motivado contagia su forma de trabajar y el equipo avanza más rápido.",
+              "Motivar no resta tiempo: un equipo que se da lo que pide a los jóvenes pierde menos reuniones."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Es la razón que responde a quien dice que no tiene tiempo: motivar no es tiempo que se resta al trabajo, es tiempo que se le devuelve."
           },
           {
-            "text": "La tercera razón de la cartilla es «de coherencia educativa». ¿Qué le exige eso a un equipo de adultos?",
+            "text": "Vas a citar en un acta el numeral de la Política Nacional de Adultos en el Movimiento que explica por qué este curso está en la ruta. ¿Cómo lo citas?",
             "options": [
-              "Darse entre adultos lo mismo que les pide a los jóvenes.",
-              "Dejar que el equipo de adultos se motive por su cuenta.",
-              "Dar a los jóvenes más vivencias de las que se dan los adultos."
+              "Política Nacional de Adultos en el Movimiento, numeral 6 «Gestión para la Motivación», folio 19.",
+              "Política Nacional de Adultos en el Movimiento, numeral 6 «Gestión de la Motivación», folio 19.",
+              "Política Nacional de Adultos en el Movimiento, numeral 6 «Gestión para la Motivación», folio 25."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Ojo al detalle: la Política titula ese numeral «Gestión de la Motivación» y la cartilla se llama «Gestión para la Motivación»."
           }
         ]
       },
@@ -252,22 +254,24 @@
         "nextLabel": "Continuar: qué dar 🎁",
         "questions": [
           {
-            "text": "En la reunión de dirigentes alguien propone una idea, nadie la recoge y se pasa al siguiente punto. Según la cartilla, ¿qué ocurrió ahí?",
+            "text": "El equipo de dirigentes de tu grupo lleva meses plano, sin ganas. Vas a proponer por dónde empezar. Según la lección, ¿cuál es la primera pregunta?",
             "options": [
-              "Se quitaron motivos: eso es desmotivar, no dejar de motivar.",
-              "Se perdió una idea, pero la motivación del grupo sigue igual.",
-              "No hubo pelea ni malos modos, así que no se quitó nada."
+              "Preguntarnos primero qué les estamos quitando, y después qué más darles.",
+              "Preguntarnos primero qué más darles, y después qué les estamos quitando.",
+              "Preguntarnos a la vez qué les estamos quitando y qué más darles."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Si tu equipo está plano, la primera pregunta no es «¿qué les doy?». Es «¿qué les estoy quitando?»."
           },
           {
-            "text": "¿Por qué dice la cartilla que «motivar» pide un comportamiento activo?",
+            "text": "Un compañero dice que una de las tres palabras de la cartilla viene del latín «moveré», mover. ¿Cuál es, según la cartilla?",
             "options": [
-              "Porque no se completa si no hay algo que se dé a alguien.",
-              "Porque exige repetir el mensaje hasta que el equipo lo crea.",
-              "Porque el ánimo se contagia cuando alguien lo transmite bien."
+              "«Motivo», del latín «moveré»: el impulso que lleva a la persona a actuar.",
+              "«Motivar», del latín «moveré»: un comportamiento activo, dar algo a otro.",
+              "«Motivación», del latín «moveré»: un impulso que mantiene la acción en el tiempo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Del latín «moveré», mover. «Un impulso que nos permite mantener una cierta continuidad en la acción» hacia un objetivo."
           }
         ]
       },
@@ -358,22 +362,24 @@
         "nextLabel": "Continuar: las tres que se fallan 🔧",
         "questions": [
           {
-            "text": "Un compañero afirma: «la cartilla clasifica las veintiséis maneras de dar en cuatro familias». ¿Qué tiene de falso?",
+            "text": "Un compañero afirma: «la cartilla clasifica las veintiséis maneras de dar en cuatro familias». ¿Cómo lo corriges?",
             "options": [
-              "Las familias agrupan veinticinco: «dar formación» va aparte.",
-              "Las familias agrupan veintiséis, pero en dos grupos, no en cuatro.",
-              "Las familias agrupan veinticinco, y la que falta es «dar retos»."
+              "Las familias clasifican veinticinco; «dar formación» se desarrolla, pero no está en ninguna familia.",
+              "Las familias clasifican veinticinco; «dar información» se desarrolla, pero no está en ninguna familia.",
+              "Las familias clasifican veinticinco; «dar sentido» se desarrolla, pero no está en ninguna familia."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La que sobra tiene nombre: «dar formación», que se desarrolla y no aparece clasificada en ninguna familia."
           },
           {
-            "text": "A ti lo que te levanta el sábado es que te feliciten delante del grupo. Tu tesorera lleva tres meses pidiendo por WhatsApp que le pasen las facturas a tiempo y nadie contesta. En la próxima reunión, ¿qué le das?",
+            "text": "Quieres darle a un dirigente nuevo algo de la familia intrínseca, la que la cartilla identifica con «el gusto por hacer un buen trabajo». ¿Cuál es de esa familia?",
             "options": [
-              "Las facturas al día, que es lo que ella lleva meses pidiendo.",
-              "Un reconocimiento público, que es lo que a ti te levantaría.",
-              "Una charla sobre lo importante que es el trabajo que hace."
+              "Dar ilusión y pasión: que el campamento le haga ilusión desde que se planifica.",
+              "Dar orgullo de pertenencia: que sienta suyo el grupo desde la primera reunión.",
+              "Dar responsabilidad: que lleve él la intendencia del campamento de principio a fin."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La que la cartilla identifica con «el gusto por hacer un buen trabajo». Son nueve, y las tres grandes son confianza, autonomía y responsabilidad"
           }
         ]
       },
@@ -450,22 +456,24 @@
         "nextLabel": "Continuar: cuándo ⏰",
         "questions": [
           {
-            "text": "Un dirigente sacó adelante el campamento y nadie le dijo nada. Tres meses después sigue sin oír una palabra. De las tres, ¿cuál le falló?",
+            "text": "Quieres agradecerle a una dirigente algo que hizo hace tres meses y dudas si ya pasó el momento. ¿Qué dice la cartilla del «momento oportuno» para reconocer?",
             "options": [
-              "Reconocimiento, y el momento oportuno es el que ya se pasó.",
-              "Información, porque nadie le contó cómo salió la evaluación.",
-              "Confianza, porque le encargaron el campamento y lo dejaron solo."
+              "Que es «ese que perdimos»: no suele llegar con antelación, así que agradécele ya con un gesto.",
+              "Que es «ese en que uno se decide»: si es sincero no llega tarde, así que agradécele ya con un gesto.",
+              "Que es «ese que se prepara»: llega en la próxima reunión, así que agradécele allí con un gesto."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "¿Cuál es el momento oportuno? Ese que perdimos. El momento oportuno no suele llegar con antelación"
           },
           {
-            "text": "La cartilla insiste en que la confianza no es confianza ciega. ¿Cómo se ve eso en la práctica?",
+            "text": "Le encargas la logística del campamento a una dirigente y confías en ella, sin que sea una confianza ciega. Según la cartilla, ¿qué haces mientras ella la lleva?",
             "options": [
-              "Preguntar cómo va la tarea es parte de confiar, no lo contrario.",
-              "Delegar la tarea traslada también la responsabilidad del resultado.",
-              "Encargar algo y no volver a mencionarlo hasta la evaluación final."
+              "Le das medios e información y no le preguntas cómo va, para no restarle confianza; la responsabilidad pasa a ser de ella.",
+              "Le das medios e información y le preguntas de vez en cuando cómo va, porque el interés la refuerza; la responsabilidad sigue siendo tuya.",
+              "Le das medios e información y no le preguntas cómo va, para no restarle confianza; la responsabilidad sigue siendo tuya."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "preguntar cómo va la tarea no contradice la confianza — el interés refuerza a quien la lleva, si se hace bien."
           }
         ]
       },
@@ -522,22 +530,24 @@
         "nextLabel": "Continuar: tu propia gasolina ⛽",
         "questions": [
           {
-            "text": "Tu ciclo de programa empieza en dos semanas y ya sabes qué fin de semana va a costar. ¿Qué propone la cartilla?",
+            "text": "Cuando planificas el ciclo y marcas los días en que ya sabes que va a costar, ¿cuál de los cuatro momentos para motivar de la cartilla estás aplicando?",
             "options": [
-              "Preverlo al planificar y programar algo que levante el ánimo.",
-              "Reforzar el arranque del ciclo, que es cuando se decide todo.",
-              "Esperar a la evaluación de ese mes para corregir lo que pasó."
+              "El primero de los cuatro.",
+              "El cuarto de los cuatro.",
+              "El tercero de los cuatro."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Los tres primeros son reacción; el cuarto es previsión, y es el que convierte «motivar» en algo que se planea junto con el resto del ciclo de programa."
           },
           {
-            "text": "El campamento terminó bien y el equipo de dirigentes lo da por cerrado. ¿Qué se está perdiendo, según la cartilla?",
+            "text": "El campamento terminó bien y el equipo de dirigentes quiere cerrarlo. Según la cartilla, ¿cómo conviene cerrarlo?",
             "options": [
-              "Que el final también motiva si prepara lo que viene después.",
-              "Que el final conviene cerrarlo del todo para descansar bien.",
-              "Que el final es para evaluar, y motivar toca al arrancar."
+              "Recordando los éxitos y el trabajo duro, celebrándolos y dando el ciclo por cerrado con un «colorín colorado».",
+              "Recordando los éxitos y el trabajo duro, celebrándolos y dejando anotado lo que falló para corregirlo luego.",
+              "Recordando los éxitos y el trabajo duro, celebrándolos y dejando preparado algo que motive a seguir."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "toca recordar los éxitos, el trabajo duro, celebrarlos — y dejar preparado algo que motive a seguir."
           }
         ]
       },
@@ -605,22 +615,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "La cartilla dice «nadie es responsable de tu motivación» y en la misma frase añade «los demás pueden ayudar». ¿Qué te deja eso?",
+            "text": "Un dirigente con ocho años en el grupo dice que ya no siente lo que sentía al entrar y que motivarlo le toca al equipo. Según la cartilla, ¿qué le respondes?",
             "options": [
-              "Que eliges tú, y que pedir ayuda sigue siendo legítimo.",
-              "Que cada quien se las arregla solo con lo que le toca vivir.",
-              "Que tu motivación depende sobre todo de lo que te den los demás."
+              "Que su equipo es responsable de su motivación y él puede ayudar; y que sus motivos cambiaron, así que toca actualizarlos.",
+              "Que nadie es responsable de su motivación, aunque los demás pueden ayudar; y que sus motivos cambiaron, así que toca actualizarlos.",
+              "Que su equipo es responsable de su motivación y él puede ayudar; y que sus motivos se enfriaron, así que toca reavivarlos."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Nadie es responsable de tu motivación. Los demás pueden ayudar, pero tú eliges lo que haces, cuanto lo haces y por qué lo haces"
           },
           {
-            "text": "Aplicas el propósito con que cierra la cartilla: una persona al día. El lunes te toca la jefa de manada, que lleva un mes enterándose de todo tarde. ¿Qué le das?",
+            "text": "Tu equipo quiere adoptar el propósito con que cierra la cartilla (§9, folio 57). ¿Cómo lo formula?",
             "options": [
-              "Lo que le falta: que le llegue lo que se decidió en la reunión.",
-              "Lo que más se agradece: un mensaje diciéndole que lo hace bien.",
-              "Lo que te sirvió a ti: contarle por qué entraste al Movimiento."
+              "Cada semana, escoger a una persona y darle motivos para seguir haciendo su tarea, dentro y fuera del Escultismo.",
+              "Cada semana, escoger a una persona del equipo y darle motivos para seguir haciendo su tarea, dentro del grupo.",
+              "Cada día, escoger a una persona y darle motivos para seguir haciendo su tarea, dentro y fuera del Escultismo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Cada día escoger a una persona y darle motivos para seguir haciendo su tarea. Dentro y fuera del Escultismo"
           }
         ]
       },

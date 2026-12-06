@@ -3,7 +3,7 @@
   "title": "Autoevaluación institucional de A Salvo del Peligro",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "¿Cómo sabe la Asociación si su Política de A Salvo del Peligro está funcionando? Aquí aprendes el ciclo de vida de la Política, los tres instrumentos con que se mira —el semáforo del grupo, la herramienta de autoevaluación de la Oficina Scout Mundial y el GSAT— y para qué nivel es cada uno, cómo se lee una escala que no es un puntaje, y qué le toca a tu grupo para que la evaluación de arriba tenga con qué hacerse.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-12-06",
   "icon": "🔎",
   "duration": "30 minutos",
   "status": "active",
@@ -164,20 +164,22 @@
           {
             "text": "En la asamblea, un consejero dice: «Si este semestre bajaron los reportes, la Política está funcionando». ¿Qué te propone la lección?",
             "options": [
-              "Que los incidentes son uno de cinco insumos, y se miran junto con los demás.",
-              "Que tiene razón, porque el informe de incidentes es el que mide la Política.",
-              "Que eso se sabrá en la revisión de cada cuatro años, y antes no se puede medir."
+              "Que el informe de incidentes es un insumo entre cinco, y se mira junto con la herramienta mundial de 2019 y el GSAT.",
+              "Que el informe de incidentes es un insumo entre cinco, y se mira junto con el Plan Operativo de la Asociación y el GSAT.",
+              "Que el informe de incidentes es un insumo entre cinco, y se mira junto con el Informe Periódico de Actividades Seguras y el GSAT."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Para saber si la Política funciona se miran junto con lo que hizo la Comisión, lo que se planeó y lo que dice el GSAT."
           },
           {
-            "text": "En el consejo regional, una consejera propone llevar a la próxima revisión de la Política lo que aprendieron los grupos de la región. Otro consejero dice que eso es asunto de la Nación. ¿Qué te propone la lección?",
+            "text": "Un equipo regional quiere preparar sus propuestas de ajuste para la próxima revisión de la Política y pregunta con qué ritmo se revisa. ¿Qué le respondes con la lección?",
             "options": [
-              "Que la consejera tiene razón, porque la Política pide que participen las regiones.",
-              "Que el consejero tiene razón, porque las regiones no participan en la revisión.",
-              "Que la Región ajuste su propia versión de la Política, sin esperar la revisión."
+              "Que se revisa cada año, y que las estructuras regionales y locales participan en la validación y el ajuste.",
+              "Que se revisa cada dos años, y que las estructuras regionales y locales participan en la validación y el ajuste.",
+              "Que se revisa cada cuatro años, y que las estructuras regionales y locales participan en la validación y el ajuste."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Tiene un ciclo de vida: se revisa cada cuatro años, y para saber cómo va se usan cinco insumos."
           }
         ]
       },
@@ -238,22 +240,24 @@
         "nextLabel": "Continuar: los colores 🎨",
         "questions": [
           {
-            "text": "Un jefe de grupo quiere calificar a su grupo con la herramienta de la Oficina Scout Mundial y mandar el resultado a la Región. ¿Qué te propone la lección?",
+            "text": "Un jefe de grupo quiere que su grupo se evalúe en protección y mandarle el resultado a la Región. ¿Cuál de los tres instrumentos le corresponde a su grupo?",
             "options": [
-              "Que use el semáforo de grupo, porque la herramienta mira a la organización nacional.",
-              "Que la aplique, porque sus 42 criterios sirven igual para un grupo que para la Nación.",
-              "Que espere a que la Región aplique el GSAT y mire su grupo con ese resultado."
+              "El formato de 17 preguntas, porque es el instrumento que la lección asigna al grupo.",
+              "La herramienta de 42 criterios, porque es el instrumento que la lección asigna al grupo.",
+              "El estándar de diez dimensiones, porque es el instrumento que la lección asigna al grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "17 preguntas para que un grupo se mire a sí mismo."
           },
           {
-            "text": "En una reunión regional alguien afirma: «La Asociación ya se evaluó con la herramienta de 2019 y salió bien en protección». ¿Qué te propone la lección?",
+            "text": "Una comisión regional quiere ver, en el GSAT, cómo se está formando a los jóvenes para mantenerse a salvo. ¿Qué dimensión revisa?",
             "options": [
-              "Que pregunte de dónde sale, porque la Política nombra el GSAT y no esa herramienta de 2019.",
-              "Que lo dé por cierto, porque esa herramienta está entre los recursos del Manual Operativo.",
-              "Que aclare que en la Política de 2025 la herramienta de 2019 quedó reemplazada por el GSAT."
+              "La dimensión 4, que es donde la lección ubica las competencias de los jóvenes para mantenerse a salvo.",
+              "La dimensión 6, que es donde la lección ubica las competencias de los jóvenes para mantenerse a salvo.",
+              "La dimensión 8, que es donde la lección ubica las competencias de los jóvenes para mantenerse a salvo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "la Política de A Salvo del Peligro está en su dimensión 4 (gestión de la integridad), los procesos para los adultos en la 6 y las competencias de los jóvenes para mantenerse a salvo en la 8"
           }
         ]
       },
@@ -337,22 +341,24 @@
         "nextLabel": "Continuar: la evidencia viene de abajo 🔎",
         "questions": [
           {
-            "text": "Aplicando la herramienta, el equipo duda entre amarillo y verde claro en un criterio. La responsable propone revisar primero qué se puede mostrar. ¿Qué te propone la lección?",
+            "text": "Aplicando la herramienta, el equipo está seguro de que el grupo sí cumple un criterio, pero nadie encuentra nada que se pueda mostrar. ¿En qué color va y qué sigue?",
             "options": [
-              "Que tiene razón, porque el color sale de lo que se puede mostrar.",
-              "Que mejor lo voten, porque así el color lo decide todo el equipo.",
-              "Que lo marquen no aplicable, porque así la duda no pesa en el resultado."
+              "Va en amarillo, y sigue planear de inmediato los pasos para cumplir.",
+              "Va en rojo, y sigue planear de inmediato los pasos para cumplir.",
+              "Va en amarillo, y sigue mirar si el plan de acción es factible."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "No hay evidencia de que se haya hecho algo."
           },
           {
             "text": "En el criterio de la formación de adultos, A Salvo del Peligro está en casi todos los cursos introductorios, se actualizó el año pasado y se dicta; lo que no hay es una fecha para volver a evaluarlo. ¿En qué color va y qué sigue?",
             "options": [
-              "Verde claro, y sigue una revisión de mitad de período.",
-              "Verde oscuro, y sigue compartirlo como buena práctica.",
-              "Amarillo, y sigue mirar si el plan de acción es factible."
+              "Va en verde claro, y sigue una revisión de mitad de período.",
+              "Va en verde oscuro, y sigue una revisión de mitad de período.",
+              "Va en verde oscuro, y sigue compartirlo como buena práctica."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Se tiene la mayoría, actualizado y aplicado. Lo que sigue: una revisión de mitad de período y los ajustes."
           }
         ]
       },
@@ -419,22 +425,24 @@
         "nextLabel": "Continuar: lo que le toca al grupo 📝",
         "questions": [
           {
-            "text": "Para el criterio 29 (un sistema para reportar), la Región pregunta qué aporta tu grupo como evidencia. ¿Qué aporta más?",
+            "text": "La Región prepara su parte de la autoevaluación y le pide a tu grupo evidencia para el criterio 29 de la herramienta. ¿Qué le aporta el grupo?",
             "options": [
-              "Que sus adultos saben dónde está el botón y quién recibe lo que se reporta.",
-              "Que el grupo tiene su propio buzón de quejas y lo revisa el consejo cada mes.",
-              "Que el consejo de grupo marque el criterio en verde en su acta del año."
+              "Que sus adultos conocen las pautas para comunicar las normas a las familias.",
+              "Que sus adultos hicieron los módulos oficiales de A Salvo del Peligro.",
+              "Que sus adultos saben dónde está el botón de reporte y lo usan cuando toca."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Desde tu grupo: que los adultos sepan dónde está el botón y lo usen cuando toca."
           },
           {
             "text": "Leyendo el criterio 26, un jefe de grupo propone que el grupo no lleve archivo propio de los reportes. ¿Qué te propone la lección?",
             "options": [
-              "Que tiene razón, porque el registro de cada caso lo lleva la Comisión Nacional.",
-              "Que guarde una copia bajo llave, por si la Región se la pide como evidencia.",
-              "Que lo lleve el Coordinador Regional, que gestiona los casos de su propia región."
+              "Que tiene razón: el grupo reporta, y el registro de cada reporte lo lleva la Región.",
+              "Que tiene razón: el grupo reporta, y el registro de cada reporte lo lleva la Comisión Nacional.",
+              "Que tiene razón: el grupo reporta, y el registro de cada reporte lo lleva el Consejo Scout Nacional."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El registro de cada reporte lo lleva la Comisión Nacional, que gestiona los casos con su Comité"
           }
         ]
       },
@@ -495,22 +503,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "El consejo de grupo arma su informe de gestión del año. ¿Cuál de estas entradas está escrita como lo pide la Política, con sus principios (p. 42)?",
+            "text": "Este año el grupo hizo un taller de sensibilización, reportó por el botón cuando tocó y tomó una medida de mitigación. ¿Dónde pide la Política que deje registro de esas acciones?",
             "options": [
-              "«En mayo hicimos un taller de sensibilización con las familias de la Manada».",
-              "«Hubo un caso en la Tropa este año; ya se reportó y el joven está mejor».",
-              "«El consejo de grupo considera que el grupo cumple bien con toda la Política»."
+              "En sus informes de gestión, sin nombres ni detalles de los casos.",
+              "En el acta de cada consejo, sin nombres ni detalles de los casos.",
+              "En su semáforo de grupo, sin nombres ni detalles de los casos."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Realizar un registro de acciones de sensibilización, reporte y mitigación en informes de gestión y socializar aprendizajes y buenas prácticas con sus regiones."
           },
           {
-            "text": "Un consejo de grupo terminó su semáforo. La jefa de grupo propone contarle a la Región lo que aprendieron y qué van a cambiar. ¿Qué te propone la lección?",
+            "text": "Un consejo de grupo terminó su semáforo y aprendió algo que vale la pena contar, sin nombres ni casos. ¿A quién pide la Política que el grupo le comparta lo aprendido y sus buenas prácticas?",
             "options": [
-              "Que lo haga, porque compartir lo aprendido con la Región es parte de lo que le toca.",
-              "Que mande el color que sacaron, para que la Región pueda comparar a los grupos.",
-              "Que lo haga, y que agregue el detalle de los casos del año para que la Región vea el contexto."
+              "A la Comisión Nacional, que es la instancia a la que la Política manda los aprendizajes del grupo.",
+              "A su Región, que es la instancia a la que la Política manda los aprendizajes del grupo.",
+              "Al Consejo Scout Nacional, que es la instancia a la que la Política manda los aprendizajes del grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Lo aprendido y las buenas prácticas van a la Región (p. 42)."
           }
         ]
       },

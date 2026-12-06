@@ -3,7 +3,7 @@
   "title": "Cuidar a los que cuidan: protección entre adultos y salud mental",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "La Política de 2025 dice que el bienestar de quienes educan es responsabilidad de todos. Aquí vas a ver qué es la salud mental sin convertirte en terapeuta, cómo escuchar a un compañero que no está bien, cómo cuidar tu propio balde, qué son de verdad los espacios ¡Óyeme! —y qué no son—, y qué hacer cuando el daño viene de otro adulto del Movimiento.",
-  "contentVersion": "2026-10-03",
+  "contentVersion": "2026-12-06",
   "icon": "🫂",
   "duration": "30 minutos",
   "status": "active",
@@ -152,22 +152,24 @@
         "nextLabel": "Continuar: salud mental 🧠",
         "questions": [
           {
-            "text": "Un grupo quiere cuidar mejor a sus dirigentes y tiene tres ideas. ¿Cuál es la que pide la página 30 de la Política, según la lección?",
+            "text": "Una dirigente que siempre resuelve todo llega agotada a cada reunión, y nadie le dice nada. Según el cuidado que la lección lee en la página 30 de la Política, ¿quién debería preguntarle cómo va?",
             "options": [
-              "Que un compañero note que otro está cargado y haga algo, sin esperar al jefe.",
-              "Que el jefe de grupo revise cada mes, uno por uno, cómo está cada dirigente.",
-              "Que el consejo nombre a un responsable fijo del bienestar de los adultos."
+              "Lo hace cualquier compañero que lo note, sin esperar a que el jefe de grupo se dé cuenta primero.",
+              "Lo hace el jefe de grupo, que responde por el bienestar de su equipo, en cuanto él se dé cuenta.",
+              "Lo hace un dirigente que el equipo nombre para el bienestar de los adultos, en la reunión del mes."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "No espera a que el jefe se dé cuenta: lo hace el compañero."
           },
           {
-            "text": "Para cuidar a una dirigente agotada, el equipo propone cancelar la salida de la tropa del sábado «porque primero está ella». ¿Qué responde la lección a esa lógica?",
+            "text": "En una reunión de dirigentes alguien dice que el bienestar de los adultos «se ve si sobra tiempo, después de los chicos». ¿Qué le responde la página 30 de la Política, según la lección?",
             "options": [
-              "Que no hay un «primero»: el equipo la cubre a ella sin dejar a los chicos sin salida.",
-              "Que no hay un «primero»: que ella decida si se cancela o no la salida del sábado.",
-              "Que se cancela, pero se repone otro sábado: así nadie se queda sin salida."
+              "Que el bienestar emocional, físico y espiritual de quienes educan es responsabilidad colectiva y pesa igual que el de quienes aprenden.",
+              "Que el bienestar emocional, físico y relacional de quienes educan es responsabilidad colectiva y pesa igual que el de quienes aprenden.",
+              "Que el bienestar emocional, mental y físico de quienes educan es responsabilidad colectiva y pesa igual que el de quienes aprenden."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el bienestar emocional, físico y relacional de quienes educan y acompañan, también es una responsabilidad colectiva"
           }
         ]
       },
@@ -222,22 +224,24 @@
         "nextLabel": "Continuar: escuchar a un compañero 👂",
         "questions": [
           {
-            "text": "Después de un campamento que salió mal, una dirigente dice que lleva unos días desanimada. ¿Qué es lo coherente con la regla del toolkit?",
+            "text": "Una compañera te dice que no sabe si su desánimo de estos días ya es para buscar ayuda. ¿Qué regla del toolkit le compartes, según la lección?",
             "options": [
-              "Que unos días así pueden ser normales: escúchala y fíjate si se alarga o le pesa más.",
-              "Que le propongas tomarse unas semanas fuera del grupo, hasta que se sienta mejor.",
-              "Que le preguntes cómo duerme y cómo come, para ver si tiene síntomas de ansiedad."
+              "Que hace falta buscar ayuda solo si el ánimo bajo dura más de un año, y además ya afecta la vida diaria.",
+              "Que hace falta buscar ayuda solo cuando el ánimo bajo ya le impida trabajar o cumplir con el grupo.",
+              "Que hace falta buscar ayuda si el ánimo bajo se alarga por semanas o meses, o si empieza a afectar la vida diaria."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Pero si el ánimo bajo dura semanas o meses, o empieza a afectar la vida diaria, hace falta buscar ayuda"
           },
           {
-            "text": "Una compañera te cuenta que lleva dos meses durmiendo mal y sin ganas de nada, y que ya le está costando su trabajo. ¿Qué te pide el curso?",
+            "text": "Una compañera te cuenta que lleva dos meses sin ganas de nada y que ya le afecta el trabajo. Según la lección, ¿cuál es tu parte?",
             "options": [
-              "Que le digas que eso ya merece ayuda profesional, y la acompañes a buscarla.",
-              "Que identifiques si es depresión o ansiedad, para orientarla mejor a buscar ayuda.",
-              "Que le propongas descansar del grupo un tiempo, y ver si con eso se le pasa."
+              "Decirle que ya merece ayuda profesional y orientarla tú sobre qué tratamiento probar, sin diagnosticar.",
+              "Decirle que ya merece ayuda profesional y ayudar a que llegue a ella, sin diagnosticar ni tratar.",
+              "Decirle que ya merece ayuda profesional y acompañarla tú con charlas semanales, sin diagnosticar."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Reconocerla y tratarla es trabajo de profesionales, no de un compañero de grupo."
           }
         ]
       },
@@ -304,22 +308,24 @@
         "nextLabel": "Continuar: tu propio balde 🪣",
         "questions": [
           {
-            "text": "Un compañero te cuenta que está agotado con la tropa y tú le respondes: «bueno, tampoco es para tanto, ¿no?». ¿Qué pauta de la lección te saltaste?",
+            "text": "Un compañero te dice que siente que en el grupo nadie valora su trabajo, aunque tú ves que sí lo valoran. ¿Qué te pide la lección?",
             "options": [
-              "No discutirle cómo se siente.",
-              "No volverlo todo positivo.",
-              "No contarle tu propia historia."
+              "Preguntarle cómo se siente y aceptar lo que dice como su verdad, aunque tú lo veas de otra manera.",
+              "Preguntarle qué pasó exactamente y aceptar lo que dice como su verdad, aunque tú lo veas de otra manera.",
+              "Preguntarle qué pasó exactamente y mostrarle con ejemplos que sí lo valoran, aunque él lo vea de otra manera."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "allí alguien te revela un daño y no te toca investigar; aquí preguntas cómo se siente, no qué pasó ni quién fue."
           },
           {
-            "text": "Una dirigente te dice: «ya no doy más con la tropa». ¿Cuál de estas respuestas sigue las pautas de la lección?",
+            "text": "Una compañera te dice, entre lágrimas, que esta noche piensa hacerse daño. ¿Qué te pide la lección?",
             "options": [
-              "«Suena a mucho peso. Cuéntame, te escucho.»",
-              "«Descansa: este fin de semana te reemplazo yo.»",
-              "«Te entiendo: a mí me pasó igual el año pasado.»"
+              "Acompañarla esa noche y, en la próxima reunión, contarle al Consejero de Grupo lo que te dijo para que él decida.",
+              "Guardar en confidencia lo que te contó y, al día siguiente, buscarla para hablar con calma de lo que siente.",
+              "No esperar ni dejarla sola, y avisar de palabra a la Policía y, según el caso, al centro de salud o al hospital más cercano."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Y si temes un riesgo inmediato para su vida o su integridad, no esperes ni lo dejes solo: avisa de palabra a la Policía y, según el caso, al centro de salud o al hospital más cercano."
           }
         ]
       },
@@ -403,22 +409,24 @@
         "nextLabel": "Continuar: ¡Óyeme! 🎧",
         "questions": [
           {
-            "text": "Para tener más tiempo para el grupo, una jefa de manada dejó de salir a correr y de ver a sus amigos. Dice que así va a estar menos cargada. ¿Qué le muestra el balde del estrés?",
+            "text": "Para tener más tiempo para el grupo, una jefa de manada dejó de salir a correr y de ver a sus amigos. ¿Qué le muestra el balde del estrés?",
             "options": [
-              "Que está quitando justo lo que vacía el balde, y se le va a llenar más rápido.",
-              "Que el balde se le va a vaciar, porque tendrá menos actividades en la semana.",
-              "Que da lo mismo mientras duerma bien: dormir es lo que más vacía el balde."
+              "Que quitó lo que llena el balde: salir a correr y ver amigos eran vasos de agua que ya no suma a su balde.",
+              "Que no cambia nada: ninguna cosa sola rebosa el balde, y esas actividades eran pocas en su semana normal.",
+              "Que quitó lo que vacía el balde: correr y ver amigos le sacaban agua, y ahora se llenará más rápido."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "hacer ejercicio, estar con gente que quieres, hablar con alguien de confianza o con un profesional. Cada cosa que te hace bien saca un vaso."
           },
           {
-            "text": "Antes de una reunión difícil, un jefe de tropa no para de imaginar lo peor. Ya se detuvo y respiró despacio. ¿Qué le propone el paso siguiente de STOPP?",
+            "text": "Un jefe de tropa quiere usar el balde del estrés con su tropa el próximo sábado. ¿Qué recomienda el toolkit a los dirigentes, según la lección?",
             "options": [
-              "Preguntarse a qué está reaccionando y si está a salvo ahora mismo.",
-              "Preguntarse si esto es importante y si hay otra forma de verlo.",
-              "Preguntarse qué le ayuda normalmente cuando se siente de esta manera."
+              "Que antes de llevarla a los chicos la pruebe primero con su propio equipo de dirigentes.",
+              "Que antes de llevarla a los chicos la ensaye primero con los scouts mayores del grupo.",
+              "Que antes de llevarla a los chicos la presente primero a las familias en una reunión."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "recomienda a los dirigentes que prueben sus actividades primero con su propio equipo antes de llevarlas a los chicos"
           }
         ]
       },
@@ -479,22 +487,24 @@
         "nextLabel": "Continuar: entre adultos ⚖️",
         "questions": [
           {
-            "text": "En un evento nacional, una dirigente pasa por el espacio ¡Óyeme! porque se siente desbordada. ¿Qué describe mejor lo que recibió allí?",
+            "text": "En un evento nacional, una dirigente cuenta en el espacio ¡Óyeme! que otro adulto la acosa. Según la lección, ¿quién la escucha allí y con quién enlaza?",
             "options": [
-              "Una escucha de dinamizadores formados, que no es atención en salud mental.",
-              "Una primera atención breve del psicólogo del evento, sin necesidad de cita.",
-              "Una orientación de los líderes del evento, que abren de una vez un reporte."
+              "La escucha el psicólogo del evento, que enlaza con los coordinadores de ¡Óyeme! o los líderes de A Salvo del Peligro del evento.",
+              "La escuchan dinamizadores certificados, que enlazan con los coordinadores de ¡Óyeme! o los líderes de A Salvo del Peligro del evento.",
+              "La escucha el psicólogo del evento, que enlaza con el jefe de grupo de ella o con el equipo de dirección general del evento."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Enlaza con los coordinadores de ¡Óyeme! o los líderes de A Salvo del Peligro del evento"
           },
           {
-            "text": "En un evento nacional, un dirigente está preocupado por un compañero de su contingente que no quiere hablar con nadie. ¿Puede ir él al espacio ¡Óyeme! a pedir orientación?",
+            "text": "Un grupo nombra a una dirigente como persona de escucha para sus scouts, siguiendo el «Listening Ear» del toolkit de la OMMS. ¿Es eso un espacio ¡Óyeme!?",
             "options": [
-              "Sí: el espacio recibe también a quien busca ayuda para otra persona.",
-              "Sí, pero debe ir con su compañero: la escucha es para quien la necesita.",
-              "No directamente: primero debe hablarlo con el líder A Salvo del Peligro del evento."
+              "Sí: ¡Óyeme! es el nombre en la ASC de ese «Listening Ear», y también puede funcionar dentro de un grupo.",
+              "Sí, siempre que el grupo la certifique como dinamizadora y la Región lo apruebe por escrito.",
+              "No: ¡Óyeme! es el espacio de los eventos regionales y nacionales; lo del grupo es otra cosa."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "En la ASC, ¡Óyeme! es el espacio de los eventos, con dinamizadores certificados que actúan a solicitud de la Coordinación Nacional de Espacios ¡Óyeme!"
           }
         ]
       },
@@ -553,22 +563,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Una dirigente recibe mensajes de acoso sexual de otro adulto del grupo y no sabe si puede ir a la Policía o si eso le toca a la Asociación. ¿Qué le dice la lección?",
+            "text": "Una dirigente recibe mensajes de acoso sexual de otro adulto del grupo y no sabe a quién acudir. ¿Qué le dice la lección, con la Guía de Prevención?",
             "options": [
-              "Que puede ir directamente a la Policía, y que eso no le quita el botón.",
-              "Que use primero el botón, y vaya a la Policía solo si la Asociación no responde.",
-              "Que la Policía es para casos con menores; entre adultos, el camino es el botón."
+              "Que puede acudir directamente a la Policía o al centro de salud, y que eso se suma al reporte por el botón.",
+              "Que puede acudir directamente a la Comisaría de Familia, y que eso se suma al reporte por el botón.",
+              "Que puede acudir directamente a la Comisaría de Familia, y que eso reemplaza el reporte por el botón."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Si lo que te pasó es violencia sexual o de género, la Guía de Prevención (2021) dice que puedes acudir directamente a la Policía o al centro de salud"
           },
           {
             "text": "Un compañero duda de reportar a otro adulto porque «no quiere que lo echen, solo que deje de hacerlo». ¿Qué le puedes decir con la Política?",
             "options": [
-              "Que reporte: la Política también prevé acompañamiento para quien hizo daño.",
-              "Que reporte: el Comité le pedirá a él que medie primero entre los dos adultos.",
-              "Que reporte: el caso lo llevará el consejo de su grupo, que conoce a los dos."
+              "Que reporte: si la persona que reporta lo pide, el Equipo Nacional de Sensibilización lo acompaña con justicia restaurativa.",
+              "Que reporte: si el Comité de Gestión de Incidentes lo pide, el Equipo Nacional de Sensibilización lo acompaña con justicia restaurativa.",
+              "Que reporte: si la persona que reporta lo pide, el jefe de su grupo scout lo acompaña con prácticas de justicia restaurativa."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "La Política tiene un Equipo Nacional de Sensibilización que hace acompañamiento y «prácticas de justicia restaurativa» con quienes contravienen la política, cuando el Comité de Gestión de Incidentes lo pide"
           }
         ]
       },

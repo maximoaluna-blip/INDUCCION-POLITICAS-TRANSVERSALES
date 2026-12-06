@@ -3,7 +3,7 @@
   "title": "Gestión del cambio en el grupo",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Un grupo decide cambiar algo y, tres meses después, todo sigue igual. Aquí aprendes las herramientas que propone la cartilla Gestión para la Motivación para que un cambio sí ocurra: leer un entorno que cambia rápido, entender la curva por la que pasa todo cambio, el ciclo corto que propone, las cuatro claves que lo sostienen, y qué parte de un cambio se puede probar.",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-12-06",
   "icon": "🌀",
   "duration": "30 minutos",
   "status": "active",
@@ -148,22 +148,24 @@
         "nextLabel": "Continuar: la curva 📉",
         "questions": [
           {
-            "text": "En el consejo, la jefa de grupo dice: «Este año llegaron menos jóvenes a la Tropa. Hagamos lo de siempre, pero con más fuerza: más publicidad en el colegio y la misma propuesta». ¿Qué te propone la lección?",
+            "text": "En el consejo notan que faltan adultos para la Manada, y puede ser por cansancio, por desmotivación o por falta de tiempo. ¿Con qué letra del VICA ilustra la lección esa situación del grupo?",
             "options": [
-              "Que primero miren qué les ocupa hoy el sábado a esos jóvenes, porque lo de siempre puede no servir.",
-              "Que tiene razón, porque si la propuesta funcionó antes, el problema es que no se difundió lo suficiente.",
-              "Que cambien ya toda la propuesta de la Tropa, porque si el entorno cambia lo viejo ya no sirve."
+              "Con la C de Complejidad, la que la lección ilustra con ese caso del grupo.",
+              "Con la A de Ambigüedad, la que la lección ilustra con ese caso del grupo.",
+              "Con la I de Incertidumbre, la que la lección ilustra con ese caso del grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Una misma situación se lee de varias formas. En un grupo: que falten adultos puede ser cansancio, desmotivación o falta de tiempo."
           },
           {
-            "text": "Un dirigente dice: «La cartilla habla de empresas y de competencia; eso no aplica a un grupo scout, que no vende nada». ¿Qué le respondes con la lección?",
+            "text": "Un dirigente dice: «La cartilla habla del aumento de la competencia; eso es de empresas, un grupo scout no compite con nadie». ¿Cómo traduce la lección esa competencia para un grupo?",
             "options": [
-              "Que el grupo también compite, por el sábado de los jóvenes y por el tiempo de los adultos.",
-              "Que tiene razón, y lo del entorno VICA es para empresas que compiten, no para un grupo scout.",
-              "Que eso le aplica a la Asociación nacional, que compite con otras organizaciones, no a cada grupo."
+              "Como todo lo que le disputa al grupo el sábado de un joven y el tiempo de un adulto voluntario.",
+              "Como todo lo que le disputa al grupo la cuota de una familia y el tiempo de un adulto voluntario.",
+              "Como todo lo que le disputa al grupo la cuota de una familia y el préstamo de la sede los sábados."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "en este curso la traducimos así: todo lo que le disputa al grupo el sábado de un joven y el tiempo de un adulto voluntario."
           }
         ]
       },
@@ -247,22 +249,24 @@
         "nextLabel": "Continuar: el ciclo 🔁",
         "questions": [
           {
-            "text": "Un mes después de cambiar la forma de planear las reuniones, el equipo de dirigentes se queja y todo parece peor que antes. El jefe de grupo propone no volver atrás todavía, preguntarle al equipo qué le falta y revisarlo en un mes. ¿Qué te propone la lección?",
+            "text": "El consejo mandó por el chat a las familias la ruta del botón, la dio por «quedó informado» y pasó al siguiente tema. Según la curva de la lección, ¿en qué etapa se quedó ese cambio?",
             "options": [
-              "Que tiene razón, porque bajar al principio es parte de la curva y lo que falta se puede trabajar.",
-              "Que vuelvan a lo de antes, porque si el desempeño baja es la señal de que el cambio no sirve al grupo.",
-              "Que impongan el cambio sin más consultas, porque las quejas son resistencia y eso es lo normal."
+              "En la resistencia: el silencio de las ramas es la forma callada de decir «siempre lo hemos hecho así».",
+              "En el viejo statu quo: ese cambio ni siquiera alcanzó a llegar a la etapa de la resistencia.",
+              "En el caos: la forma vieja de reportar ya no sirve y la forma nueva todavía no existe en las ramas."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "El grupo del principio ni siquiera llegó a la resistencia: con el «quedó informado» se quedó en el viejo statu quo."
           },
           {
-            "text": "Dos grupos hicieron el mismo cambio y en los dos el equipo se quejó al principio. Uno siguió y el otro volvió atrás. Según la curva, ¿qué es lo más probable que los distinga?",
+            "text": "Dos grupos hicieron el mismo cambio y en los dos el equipo se quejó al principio. Uno cruzó la curva y el otro volvió atrás. Según la cita de la cartilla en la lección, ¿qué tenía el que cruzó?",
             "options": [
-              "Que en el que siguió, el equipo quería de verdad lo que el cambio iba a lograr.",
-              "Que en el que siguió, la jefatura tuvo autoridad para imponerlo sin consultar al equipo.",
-              "Que en el que siguió, le dieron más tiempo a la resistencia para que pasara sola."
+              "Un equipo que quería lo suficiente el resultado que el cambio prometía lograr.",
+              "Un equipo que entendía lo suficiente los pasos que el cambio pedía recorrer.",
+              "Un equipo que confiaba lo suficiente en quien estaba liderando el cambio."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Las personas encuentran una forma de luchar a través de la curva del cambio cuando quieren suficientemente el resultado."
           }
         ]
       },
@@ -315,22 +319,24 @@
         "nextLabel": "Continuar: las claves 🤝",
         "questions": [
           {
-            "text": "El equipo quiere una forma nueva de acompañar a los adultos nuevos en sus primeros meses, además de su asesor personal. Un dirigente propone empezar con los dos que llegaron este mes, «y ya veremos cómo sale». Según el ciclo, ¿qué le falta?",
+            "text": "Tras conversar con el equipo, el consejo tiene tres ideas para acompañar mejor a los adultos nuevos y debe elegir cuál probar primero. Según el ciclo de la lección, ¿cómo las prioriza?",
             "options": [
-              "Acordar cuándo y con quién revisan la prueba, porque sin revisión no se aprende de ella.",
-              "Ampliarlo de una vez a todos los adultos nuevos, porque dos casos son muy poca muestra.",
-              "Nada, porque lo importante del ciclo es empezar a probar cuanto antes y sin trabas."
+              "Por el valor que aportan, el apoyo que reúnen y cuánto alteran el día a día del grupo.",
+              "Por lo que cuestan, el apoyo que reúnen en el equipo y el valor que aportan.",
+              "Por lo que cuestan, el valor que aportan y cuánto alteran el día a día del grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Con el problema claro, se buscan alternativas y se priorizan por lo que cuestan, el valor que aportan y cuánto alteran (p. 14)."
           },
           {
-            "text": "El equipo de dirigentes quiere que sus reuniones empiecen a tiempo. ¿Cuál de estas es un cambio mínimo viable?",
+            "text": "El equipo ya conversó con los adultos nuevos, eligió una forma de acompañarlos y definió quién acompaña a cada uno. Un dirigente propone empezar con los dos que llegaron este mes «y ya veremos cómo sale». Según el ciclo, ¿qué le falta?",
             "options": [
-              "Durante un mes, abrir cada reunión con el punto más útil y ver si con eso llegan antes.",
-              "Cambiar a la vez la hora, el lugar y el orden del día, y revisar en un mes si funcionó.",
-              "Escribir una norma de puntualidad con sanciones y aplicarla desde la próxima semana."
+              "Le falta el paso de descubrimientos: hacer antes una encuesta a los adultos nuevos.",
+              "Le falta la fase de introducir: sumar desde ya a todos los adultos nuevos del año.",
+              "Le falta la fase de revisar: acordar cuándo y con quién miran si funcionó."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "En el ciclo, la revisión no es un trámite: es donde se aprende si el cambio funcionó y qué ajustar para el siguiente experimento (p. 14)."
           }
         ]
       },
@@ -393,22 +399,24 @@
         "nextLabel": "Continuar: lo que se prueba y lo que se cumple 🧪",
         "questions": [
           {
-            "text": "Un dirigente de la Tropa propone que, antes de cambiar el día de la reunión del equipo, se haga una encuesta corta y una conversación con todos. La jefa de grupo responde: «Es un día nada más; lo cambio y aviso». ¿Qué te propone la lección?",
+            "text": "Un cambio bien pensado fracasó en el grupo y, al revisarlo, nadie supo explicar por qué. De las cuatro claves de la lección, ¿cuál advierte justo ese tipo de fracaso?",
             "options": [
-              "Hacer la encuesta y la conversación, porque con los horarios reales del equipo el cambio dura más.",
-              "Cambiarlo y avisar, porque un cambio tan pequeño no necesita la opinión del equipo de dirigentes.",
-              "Dejar la reunión como está hasta encontrar un día en el que puedan todos, sin excepción."
+              "La de cultura: el cambio tiene que ir con la forma de ser del grupo.",
+              "La de liderazgo: quien lidera tiene que crear el ambiente del cambio.",
+              "La de comunicación: el cambio tiene que llegar bien a quien lo vive."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "El cambio tiene que ir con la forma de ser del grupo; si no, fracasa sin que se sepa por qué (p. 15)."
           },
           {
-            "text": "Entre todos, el equipo de dirigentes diseñó con entusiasmo un cambio en las normas de funcionamiento del grupo. Un dirigente propone aplicarlo desde el sábado. ¿Qué te propone la lección?",
+            "text": "Entre todos, el equipo de dirigentes diseñó con entusiasmo un cambio en las normas de funcionamiento del grupo. ¿Qué te propone la lección antes de aplicarlo?",
             "options": [
-              "Que lo lleven primero a la Asamblea de Grupo, porque co-crear no le quita esa decisión.",
-              "Que lo apliquen, porque lo que el equipo diseñó entre todos ya tiene el respaldo de los afectados.",
-              "Que lo prueben con una rama durante un trimestre, porque así funciona el cambio mínimo viable."
+              "Llevarlo al Consejo de Grupo, que es quien fija esas normas dentro de las de la Asociación.",
+              "Llevarlo al Equipo de Jefatura, que es quien fija esas normas dentro de las de la Asociación.",
+              "Llevarlo a la Asamblea de Grupo, que es quien fija esas normas dentro de las de la Asociación."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "las normas de funcionamiento del grupo las fija su Asamblea, dentro de las normas de la Asociación y de la Región (Reglamento de Grupos, 4.3.12)."
           }
         ]
       },
@@ -463,22 +471,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Para «probar en pequeño», el jefe de grupo propone que este trimestre las charlas de seguimiento con cada joven se hagan a solas, y revisar después si hacía falta alguien más. ¿Qué te propone la lección?",
+            "text": "El consejo quiere probar este trimestre, en una rama, una forma nueva de preparar los campamentos para cumplir lo que pide la Política A Salvo del Peligro. Un consejero objeta. ¿Qué te dice la lección?",
             "options": [
-              "Que eso no se prueba, porque nunca un adulto a solas con un joven, como pide la práctica 2+1.",
-              "Que lo prueben con los jóvenes de la Comunidad, que por su edad ya tienen más criterio.",
-              "Que primero lo consulten con las familias y, si están de acuerdo, lo prueben ese trimestre."
+              "Que no se prueba: lo que toca la Política se cumple, y preparar el campamento ya es cumplirla.",
+              "Que sí se prueba: cómo se prepara el campamento para cumplir la Política está entre lo que se prueba.",
+              "Que sí se prueba, pero en todas las ramas a la vez, porque cumplir la Política es de todas."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Cómo llevar la ruta del botón a las familias, cómo acompañar a un adulto nuevo, qué día se reúne el equipo, cómo se prepara un campamento para cumplir lo que pide la Política."
           },
           {
-            "text": "Un consejo quiere cumplir su compromiso de que todos los adultos hagan los módulos oficiales. Un consejero propone probar primero con los dirigentes de la Manada un sábado en la sede, con computador, para hacerlos juntos en la plataforma, y revisar cómo les fue. ¿Qué te propone la lección?",
+            "text": "Un jefe de grupo dice: «Hacer cumplir la Política A Salvo del Peligro le toca a la Región; al grupo le basta con cumplirla». ¿Qué le citas de la Política, tal como la trae la lección?",
             "options": [
-              "Que lo hagan, porque se prueba la forma de cumplir y la meta sigue siendo que todos los hagan.",
-              "Que no, porque lo que exige la Política se cumple de una vez y al tiempo para todos los adultos.",
-              "Que primero esperen a ver cómo le va a la Manada y, según eso, decidan si los demás los hacen."
+              "Que la Región y la Nación son corresponsables de hacerla cumplir, y los grupos lo son solo de cumplirla en sus actividades.",
+              "Que todas las estructuras, desde la Asamblea Scout Nacional hasta los grupos, son corresponsables de cumplirla y hacerla cumplir.",
+              "Que hacerla cumplir le toca a la Comisión Nacional de A Salvo del Peligro, y a los grupos, solo cumplirla en sus actividades."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Todas las estructuras, desde la Asamblea Scout Nacional hasta los grupos Scouts, son corresponsables de cumplir y hacer cumplir la presente política"
           }
         ]
       },

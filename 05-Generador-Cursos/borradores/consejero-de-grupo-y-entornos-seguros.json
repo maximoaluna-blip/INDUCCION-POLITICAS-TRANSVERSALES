@@ -3,7 +3,7 @@
   "title": "El Consejero de Grupo y los entornos seguros",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "En el Consejo de Grupo se aprueban presupuestos, se eligen candidatos y se rinde cuentas a la Asamblea. También se vela por que el grupo sea un lugar seguro. Aquí aprendes qué le toca al consejo en A Salvo del Peligro y qué no: vigilar sin conducir el programa, cuidar que nadie empiece antes de tiempo, frenar una actividad insegura, actuar ante un caso sin investigarlo ni juzgarlo, y rendir cuentas sin exponer a nadie.",
-  "contentVersion": "2026-10-05",
+  "contentVersion": "2026-12-06",
   "icon": "🏛️",
   "duration": "30 minutos",
   "status": "active",
@@ -138,22 +138,24 @@
         "nextLabel": "Continuar: los adultos que entran 🚪",
         "questions": [
           {
-            "text": "En el consejo, un consejero dice que A Salvo del Peligro «es cosa de los dirigentes, que para eso hicieron el módulo». ¿Qué te propone la lección?",
+            "text": "El consejo quiere seguir más de cerca la prevención en el grupo, y una consejera propone crear un comité del consejo para eso, como permite el Reglamento. Según la propuesta del curso, ¿qué le encargaría el consejo a ese comité?",
             "options": [
-              "Que no: la Política es parte obligatoria de la gestión del grupo, y el consejo vela por ella.",
-              "Que tiene razón: al consejo le toca lo administrativo y financiero, y a los dirigentes el resto.",
-              "Que tiene razón en parte: al consejo le toca cuando ya llegó un caso al grupo."
+              "Recibir los reportes de las familias del grupo e informar al consejo en cada reunión.",
+              "Seguir las acciones de prevención del grupo e informar al consejo en cada reunión.",
+              "Aprobar la planeación semanal de cada unidad e informar al consejo en cada reunión."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "si el grupo lo necesita, un comité del consejo que siga las acciones de prevención del grupo (el Reglamento permite crearlos, art. 5.18). Los casos, nunca"
           },
           {
-            "text": "Un consejero propone pedirle al Jefe de Grupo que el Equipo de Jefatura incluya en el programa reuniones de autocuidado para la Manada, y que informe al consejo cómo van. La vicepresidenta prefiere que el consejo las diseñe y las dirija él mismo. ¿Qué te propone la lección?",
+            "text": "En el consejo se propone que la Manada tenga este semestre reuniones de autocuidado, y que el consejo pueda ver cómo van. ¿Cómo lo encauza el consejo, según la lección?",
             "options": [
-              "Lo del consejero: el consejo pide y hace seguimiento, y la Jefatura conduce el programa.",
-              "Lo de la vicepresidenta: si el tema es protección, el consejo debe llevarlo de principio a fin.",
-              "Ninguna: las reuniones de cada unidad no son asunto del consejo, ni siquiera para preguntar."
+              "Se lo pide al jefe de Manada, y el Equipo de Jefatura diseña y conduce esas reuniones.",
+              "Se lo pide al jefe de Manada, y un comité del consejo diseña y conduce esas reuniones.",
+              "Se lo pide al Jefe de Grupo, y el Equipo de Jefatura diseña y conduce esas reuniones."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Conducir el programa ni planear las reuniones de las unidades: eso es del Equipo de Jefatura, y en el programa el Jefe de Grupo tiene autoridad sobre el consejo"
           }
         ]
       },
@@ -212,22 +214,24 @@
         "nextLabel": "Continuar: las actividades 🏕️",
         "questions": [
           {
-            "text": "Una consejera recién elegida dice que el requisito sobre el registro de agresores sexuales es para quienes trabajan con los jóvenes, no para quienes se sientan en el consejo. ¿Qué dice su ficha?",
+            "text": "El Jefe de Grupo termina su periodo y hay que reemplazarlo. ¿Qué le toca hacer al consejo, según la lección?",
             "options": [
-              "Que también la cubre: el requisito está en la ficha de su cargo, aunque no vea a los jóvenes.",
-              "Que depende: la cubre desde el día en que acompañe una salida de alguna de las unidades.",
-              "Que tiene razón: el consejo no comparte reuniones con los jóvenes del grupo, solo con adultos."
+              "Consultar al Equipo de Jefatura y presentar hasta tres candidatos con sus documentos a la Asamblea de Grupo, que es quien nombra.",
+              "Consultar al Equipo de Jefatura y presentar hasta tres candidatos con sus documentos al Jefe Regional, que es quien nombra.",
+              "Consultar al Jefe Regional y presentar hasta tres candidatos con sus documentos a la Asamblea de Grupo, que es quien nombra."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "selecciona, consultando al Equipo de Jefatura, hasta tres candidatos que cumplan las calidades, y los presenta al Jefe Regional (o al Nacional, según el caso), que es quien nombra"
           },
           {
-            "text": "Un dirigente nuevo quiere empezar el sábado con la Tropa, que está corta de adultos; sus certificados de antecedentes llegan en dos semanas. El Jefe de Grupo propone que empiece ya, siempre acompañado. ¿Qué te propone la lección?",
+            "text": "Un dirigente nuevo quiere empezar el sábado con la Tropa, que está corta de adultos; sus certificados de antecedentes llegan en dos semanas. Todo el consejo está de acuerdo en que espere. ¿Qué sigue, según la lección?",
             "options": [
-              "Que espere: solo se le nombra y empieza con la Tropa cuando complete los procedimientos.",
-              "Que empiece acompañado: la medida 2+1 cubre el riesgo mientras llegan los papeles.",
-              "Que empiece ya y se le nombre al llegar los papeles: lo prohibido es nombrar antes."
+              "Que el Jefe de Grupo confirme en el consejo que tiene documentos y módulos, y luego lo nombre él.",
+              "Que el Jefe de Grupo confirme en el consejo que tiene documentos y módulos, y luego lo nombre el consejo.",
+              "Que el secretario confirme en el consejo que tiene documentos y módulos, y luego lo nombre el consejo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "en el grupo quien verifica que un adulto esté al día es el Jefe de Grupo, que además nombra a los dirigentes de rama"
           }
         ]
       },
@@ -284,22 +288,24 @@
         "nextLabel": "Continuar: cuando hay un caso 🔴",
         "questions": [
           {
-            "text": "El jueves te enteras de que el sábado la Tropa sale a un río, y el plan no tiene las autorizaciones de las familias ni la lista de chequeo del bus. ¿Qué te propone la lección?",
+            "text": "El jueves ves que la salida de la Tropa al río no tiene autorizaciones ni lista de chequeo del bus. Se lo planteas al Jefe de Grupo por el conducto regular y no se ponen de acuerdo. ¿Qué te propone la lección?",
             "options": [
-              "Pedirle al Jefe de Grupo que se complete antes del sábado; si no alcanza, que no salga así.",
-              "Suspenderla desde el consejo y citar al jefe de Tropa a explicar por qué faltaba lo básico.",
-              "Pedirle al Jefe de Grupo que la Tropa salga igual y que las autorizaciones se recojan en el bus."
+              "Que el desacuerdo se lleve a la Asamblea de Grupo, sin que el consejo imponga su posición.",
+              "Que el desacuerdo se lleve al Comité de Gestión de Incidentes, sin que el consejo imponga su posición.",
+              "Que el desacuerdo se lleve al nivel regional, sin que el consejo imponga su posición."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si no hay acuerdo, no se impone: se lleva al nivel regional (Reglamento de Grupos, art. 12.5)."
           },
           {
-            "text": "El presidente propone que el consejo apruebe por escrito, cada semana, las reuniones de todas las unidades. Un consejero dice que eso no le toca al consejo. ¿Qué te propone la lección?",
+            "text": "El presidente propone que el consejo apruebe por escrito, cada semana, las reuniones de todas las unidades. Un consejero le recuerda cómo se relaciona el consejo con el programa. ¿Qué le dice, según la lección?",
             "options": [
-              "Lo del consejero: el consejo vela por las normas, no aprueba cada reunión de las unidades.",
-              "Lo del presidente: velar por A Salvo del Peligro es revisar todo lo que hacen las unidades.",
-              "Que basta con que las unidades informen al consejo una vez al año, en la Asamblea."
+              "Que el consejo lo fomenta según los proyectos que le presenta cada jefe de unidad, y frena lo que ponga en riesgo a los jóvenes.",
+              "Que el consejo lo fomenta según los proyectos que le presenta el Jefe de Grupo, y frena lo que ponga en riesgo a los jóvenes.",
+              "Que el consejo lo fomenta según los proyectos que le presenta su comité de programa, y frena lo que ponga en riesgo a los jóvenes."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el consejo fomenta el programa según los proyectos que presenta el Jefe de Grupo (Reglamento de Grupos, arts. 5.6.15 y 12.5.2). Velar no es aprobar cada sábado."
           }
         ]
       },
@@ -354,22 +360,24 @@
         "nextLabel": "Continuar: rendir cuentas 📊",
         "questions": [
           {
-            "text": "Una mamá le cuenta a un consejero que un dirigente le escribe a su hija por redes, de noche, mensajes que la incomodan. ¿Qué le toca al consejero?",
+            "text": "Una mamá le cuenta a un consejero que un dirigente le escribe a su hija por redes, de noche, mensajes que la incomodan. ¿Quién reporta, según la lección?",
             "options": [
-              "Reportar él mismo por el botón y, como puede ser un delito, también ante las autoridades.",
-              "Convocar al consejo para escuchar al dirigente antes de decidir si hace falta reportarlo.",
-              "Contárselo al Jefe de Grupo para que él reporte por el botón y, si es delito, ante las autoridades."
+              "El Jefe de Grupo, por el botón «Me Pongo A Salvo del Peligro» y, como puede ser delito, ante las autoridades.",
+              "El presidente del consejo, por el botón «Me Pongo A Salvo del Peligro» y, como puede ser delito, ante las autoridades.",
+              "El propio consejero, por el botón «Me Pongo A Salvo del Peligro» y, como puede ser delito, ante las autoridades."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Lo reportas tú: el conducto regular es para el programa, no para un caso; pasárselo al Jefe de Grupo para que él reporte no cumple"
           },
           {
-            "text": "Ya se reportó la conducta de un dirigente del grupo. El presidente propone citarlo al consejo para decidir una sanción. ¿Qué te propone la lección?",
+            "text": "Ya se reportó por el botón la conducta de un Rover de 19 años que apoya a la Manada. En el consejo, el presidente pregunta quién conoce esa falta. ¿Qué responde la lección?",
             "options": [
-              "Que no: la falta de un adulto la conoce la Corte de Honor Nacional, no el consejo.",
-              "Que sí: para eso el Reglamento le da al consejo una Comisión Disciplinaria Ad-hoc.",
-              "Que espere: el Comité de Gestión de Incidentes le pasará el caso al consejo."
+              "La Corte de Honor Nacional, porque el Rover ya es mayor de edad.",
+              "La Comisión Disciplinaria Ad-hoc, porque el Rover es joven del grupo.",
+              "El Comité de Gestión de Incidentes, porque el caso entró por el botón."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La falta de un adulto —también la de un Rover mayor de edad— la conoce la Corte de Honor Nacional (Estatuto, art. 62)."
           }
         ]
       },
@@ -426,22 +434,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Para el informe a la Asamblea, la secretaria propone escribir: «Este año se atendió un caso en la Tropa». El presidente propone: «Hicimos dos talleres con familias y reportamos por el canal oficial lo que correspondía». ¿Qué te propone la lección?",
+            "text": "Este año no hubo ningún caso en el grupo, y llega el momento de revisar el desempeño de los adultos. Una consejera dice que A Salvo del Peligro no tiene nada que aportar ahí. ¿Qué te propone la lección?",
             "options": [
-              "La del presidente: cuenta lo que el grupo hizo sin señalar unidad ni persona.",
-              "La de la secretaria: sin nombres, decir la unidad y el caso no expone a nadie.",
-              "Que no se mencione: A Salvo del Peligro no va en un informe que leen las familias."
+              "Que sí aporta: el consejo lo tiene en cuenta al acompañar las decisiones sobre el desempeño del Jefe de Grupo y de los demás jefes.",
+              "Que sí aporta: el Comité de Gestión de Incidentes lo tiene en cuenta al evaluar el desempeño del Jefe de Grupo y de los demás jefes.",
+              "Que sí aporta: el Comité de Gestión de Incidentes lo tiene en cuenta al evaluar el desempeño de los dirigentes de las unidades."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "El consejo acompaña las decisiones según el desempeño del Jefe de Grupo y de los demás jefes (ficha, Función 2): A Salvo del Peligro entra en esa conversación."
           },
           {
-            "text": "El consejo y el Jefe Regional van a hablar del desempeño del Jefe de Grupo. El vicepresidente propone tener en cuenta qué hizo el grupo en A Salvo del Peligro. Una consejera responde que este año no hubo ningún caso, así que no hay nada que mirar ahí. ¿Qué pide la Política?",
+            "text": "Al preparar el informe de gestión, la tesorera pregunta qué acciones pide la Política registrar en el nivel local. ¿Qué le respondes?",
             "options": [
-              "Lo del vicepresidente: aunque no haya casos, lo que el grupo hizo para prevenir cuenta ahí.",
-              "Lo de la consejera: sin incidentes en el año, ese punto de la evaluación queda vacío.",
-              "Ninguno: A Salvo del Peligro lo evalúa aparte el Comité de Gestión de Incidentes."
+              "Las de prevención, de reporte y de mitigación, y socializar con la Región lo aprendido.",
+              "Las de prevención, de formación y de mitigación, y socializar con la Región lo aprendido.",
+              "Las de sensibilización, de reporte y de mitigación, y socializar con la Región lo aprendido."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Realizar un registro de acciones de sensibilización, reporte y mitigación en informes de gestión y socializar aprendizajes y buenas prácticas con sus regiones"
           }
         ]
       },

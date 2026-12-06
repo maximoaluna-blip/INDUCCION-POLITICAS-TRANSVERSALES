@@ -3,7 +3,7 @@
   "title": "Inclusión de personas con discapacidad en el Movimiento",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Cuando una familia llega a tu grupo con un hijo con discapacidad, o un adulto con discapacidad quiere servir como voluntario, lo que decide su inclusión no es su condición: son las barreras que el grupo pone o quita. Aquí aprendes el proceso que proponen la Política Interamericana y la Guía de la Oficina Scout Mundial: conocerse antes, decidir con la familia, adecuar la propuesta y dejar los acuerdos por escrito.",
-  "contentVersion": "2026-10-04",
+  "contentVersion": "2026-12-06",
   "icon": "♿",
   "duration": "35 minutos",
   "status": "active",
@@ -157,22 +157,24 @@
         "nextLabel": "Continuar: antes de que llegue 🤝",
         "questions": [
           {
-            "text": "La sede de un grupo está en un segundo piso sin ascensor. En una reunión del grupo alguien dice: «Si un scout que usa silla de ruedas no puede subir, eso es por su discapacidad, no por nosotros». ¿Qué le responde la lección?",
+            "text": "Una Tropa cambia el plan de la salida a última hora, y un scout con discapacidad se desorienta y se queda atrás. Con las lentes de la lección para revisar el grupo, ¿cómo se lee eso?",
             "options": [
-              "Que es por la escalera también, y eso el grupo sí lo puede cambiar: reunirse abajo.",
-              "Que es por su condición, y por eso lo justo es ofrecerle que lo suban cargado.",
-              "Que es por la escalera, y por eso no se le recibe hasta que la sede tenga ascensor."
+              "Como una barrera de actitud del grupo, no de la persona, que el grupo sí puede quitar.",
+              "Como una barrera comunicativa del grupo, no de la persona, que el grupo sí puede quitar.",
+              "Como una barrera física del grupo, no de la persona, que el grupo sí puede quitar."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Todo dicho en voz alta y rápido; nada escrito, nada visual, nada anticipado."
           },
           {
-            "text": "Antes de recibir a una scout con discapacidad, un dirigente propone empezar por el diagnóstico exacto, «para saber qué tiene». ¿Qué te propone la lección?",
+            "text": "Antes de recibir a una scout con discapacidad, un dirigente pide a la familia «el diagnóstico exacto», y en la reunión habla de «la discapacitada». ¿Qué le propone la lección?",
             "options": [
-              "Preguntarle a ella y a su familia qué apoyos le sirven en las actividades.",
-              "Pedir el diagnóstico exacto a la familia, para planear según el tipo de discapacidad.",
-              "Leer sobre el diagnóstico que la familia mencione, para saber qué esperar de ella."
+              "Decir «persona con discapacidad», lo que la Guía Dos llama lenguaje asertivo, y preguntar qué apoyos le sirven.",
+              "Decir «persona con discapacidad», lo que la Guía Dos llama lenguaje incluyente, y preguntar qué apoyos le sirven.",
+              "Decir «persona con discapacidad», lo que la Política Interamericana llama lenguaje asertivo, y preguntar qué apoyos le sirven."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La Política Interamericana llama a esto lenguaje asertivo: términos y actitudes que valoran la diversidad (p. 6)."
           }
         ]
       },
@@ -229,22 +231,24 @@
         "nextLabel": "Continuar: la decisión ⚖️",
         "questions": [
           {
-            "text": "Un grupo quiere recibir a un joven con discapacidad visual. El jefe de Tropa propone que empiece el sábado y «ya iremos viendo». ¿Qué falta según la Guía?",
+            "text": "Antes de recibir a un joven con discapacidad visual, el jefe de Tropa dice que el encuentro con la familia sirve «para ver si el joven califica». ¿Qué le responde la lección?",
             "options": [
-              "El encuentro previo con la familia y el joven, y evaluarlo con el equipo.",
-              "Un informe de su médico que diga qué actividades puede hacer y cuáles no.",
-              "Lo inclusivo es recibirlo ya; el encuentro con la familia se hace en la primera semana, con él adentro."
+              "Que es un diagnóstico de lo que el grupo debe ajustar, lo que la Política Interamericana llama definir el alcance de la propuesta.",
+              "Que es un diagnóstico de lo que el grupo debe ajustar, lo que la Política Interamericana llama aplicar el enfoque diferencial.",
+              "Que es un diagnóstico de lo que el grupo debe ajustar, lo que la Guía Dos llama aplicar el enfoque diferencial."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Política Interamericana llama a este paso definir el alcance de la propuesta: después del diagnóstico inicial, se revisa si la organización está en condiciones y dispuesta a incluir a la persona"
           },
           {
-            "text": "En la entrevista, la mamá cuenta que su hijo toma un medicamento a mediodía y que se desorienta si cambian los planes sin aviso. El subjefe que lo acompañará en las salidas no estuvo. ¿Qué hace el grupo con eso?",
+            "text": "En la entrevista, la mamá cuenta varias cosas sobre la salud de su hijo, entre ellas que toma un medicamento a mediodía. ¿Qué hace el grupo con eso, según la lección?",
             "options": [
-              "Se lo cuenta al subjefe, que lo necesita para apoyarlo, y lo deja en la ficha guardada.",
-              "Lo pasa al chat de dirigentes, para que cualquiera que lo acompañe lo tenga a mano.",
-              "No se lo cuenta al subjefe: lo que dijo la mamá queda solo con quien la entrevistó."
+              "Anota todo lo que contó, lo guarda con acceso restringido y no lo pasa por el chat de dirigentes.",
+              "Anota lo que sirve para darle apoyo, lo guarda con acceso restringido y no lo pasa por el chat de dirigentes.",
+              "Anota todo lo que contó, lo guarda con acceso restringido y lo resume sin su nombre en el chat de dirigentes."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Se anota lo que sirve para darle apoyo, se guarda con acceso restringido y no circula por el chat de dirigentes."
           }
         ]
       },
@@ -326,22 +330,24 @@
         "nextLabel": "Continuar: una propuesta flexible 🧩",
         "questions": [
           {
-            "text": "Una familia pide entrada para su hijo, que usa silla de ruedas. La sede tiene tres escalones, el equipo nunca ha tenido un caso así y la mamá ofrece venir a las salidas. ¿Qué decide bien el equipo?",
+            "text": "Una familia pide entrada para su hijo, que usa silla de ruedas. La sede tiene tres escalones, el equipo nunca ha tenido un caso así y la mamá ofrece venir a las salidas. Con las preguntas de la lección, ¿cómo se busca el sí?",
             "options": [
-              "Que puede si adapta la entrada y se prepara, con la mamá como apoyo en las salidas.",
-              "Que puede si la mamá lo acompaña siempre, así el equipo no tiene que cambiar nada.",
-              "Que no puede: sin experiencia, lo orienta por escrito a un grupo mejor equipado."
+              "Sumar a la mamá como apoyo y adaptar la entrada; si eso no alcanza, preparar al equipo.",
+              "Adaptar la entrada y sumar a la mamá como apoyo; si eso no alcanza, preparar al equipo.",
+              "Adaptar la entrada y preparar al equipo; si el equipo no alcanza, sumar a la mamá como apoyo."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si el equipo no alcanza, ¿la familia o sus cuidadores pueden estar presentes y apoyar?"
           },
           {
-            "text": "El jefe de Manada habló con la familia, concluyó él solo que la unidad no puede recibir al niño y se lo dijo a la mamá a la salida de la reunión. ¿Qué faltó, según la lección?",
+            "text": "Tras buscar cómo sí, el equipo de Manada concluye que de verdad no puede recibir a un niño, y ya se lo contó a la familia. ¿Qué más pide la lección?",
             "options": [
-              "Decidirlo con el equipo y el grupo tras buscar apoyos, y dejar las razones por escrito.",
-              "Pedirle a la familia un informe médico antes de decidir, para que la decisión quede soportada.",
-              "Consultarlo con la Región, que es la instancia que decide si una unidad recibe a alguien."
+              "Dejar por escrito las razones, avisar a las instancias, explicarlo al resto de la unidad y orientar a la familia a otro grupo.",
+              "Dejar un acta de acuerdos firmada, avisar a las instancias, explicarlo al resto de la unidad y orientar a la familia a otro grupo.",
+              "Dejar un acta de acuerdos firmada, avisar a las instancias, no comentarlo con el resto de la unidad y orientar a la familia a otro grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Se le cuenta a la familia, se dejan por escrito las razones, se avisa a las instancias, se explica al resto de la unidad y se orienta a la familia hacia otro grupo que pueda recibirlo"
           }
         ]
       },
@@ -408,22 +414,24 @@
         "nextLabel": "Continuar: con la familia 👪",
         "questions": [
           {
-            "text": "La Tropa planea un juego de pistas con instrucciones dichas en voz alta. Un scout tiene discapacidad auditiva. ¿Qué te propone la lección?",
+            "text": "La Tropa planea una caminata con un tramo que no se puede hacer en silla de ruedas, y un scout de la Tropa usa silla. ¿Qué te propone la lección?",
             "options": [
-              "Dar las instrucciones también por escrito o con dibujos, para toda la Tropa.",
-              "Hablar más despacio y vocalizar bien, para que él pueda leer los labios.",
-              "Darle a él las instrucciones por escrito, y a los demás de viva voz, como siempre."
+              "Otra ruta para toda la Tropa, o que la patrulla resuelva cómo llegar junta, con un objetivo educativo ajustado a él.",
+              "Otra ruta para toda la Tropa, o que la patrulla resuelva cómo llegar junta, con el mismo objetivo educativo.",
+              "Otra ruta solo para su patrulla, o que ella resuelva cómo llegar junta, con un objetivo educativo ajustado a él."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si la caminata tiene un tramo imposible en silla, se elige otra ruta para todos, o la patrulla resuelve cómo llegar juntos. El objetivo educativo es el mismo."
           },
           {
-            "text": "Un lobato con discapacidad motriz rompe a propósito el material de su seisena. Un dirigente dice que «no se le puede llamar la atención, por su condición». ¿Qué dice la Guía?",
+            "text": "Un lobato con discapacidad motriz rompe a propósito el material de su seisena. ¿Cómo se actúa, según la Guía que cita la lección?",
             "options": [
-              "Que se le llama la atención como a cualquiera de la seisena que rompiera el material.",
-              "Que se le llama la atención más fuerte que a los demás, para que no crea que tiene privilegios.",
-              "Que se le deja pasar esta vez, y se le pide a la familia que hable con él en casa."
+              "Se le llama la atención con más suavidad que al resto, en el momento en que pasó.",
+              "Se le llama la atención con más suavidad que al resto, después, en una charla con su familia.",
+              "Se le llama la atención igual que al resto de la seisena, en el momento en que pasó."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Tiene un rol en la patrulla, como todos. Y ante el mal comportamiento, «se debe actuar igual que con el resto» (p. 46)."
           }
         ]
       },
@@ -489,22 +497,24 @@
         "nextLabel": "Continuar: el adulto voluntario 🙋",
         "questions": [
           {
-            "text": "En la primera reunión, la familia espera que el grupo le dé a su hijo terapia de lenguaje los sábados. El grupo no puede. ¿Qué te propone la lección?",
+            "text": "En la primera reunión, la familia de un lobato espera que el grupo le dé terapia de lenguaje los sábados. El grupo no tiene cómo. ¿Qué te propone la lección?",
             "options": [
-              "Decir desde el principio los límites y buscar juntos una alternativa.",
-              "No contradecirla al principio, para que el niño entre, y aclararlo luego.",
-              "Aceptar la terapia para no cerrarle la puerta, y buscar después quién del grupo la pueda dar."
+              "Decirle desde el principio que el grupo no la da, y buscar juntos, grupo y familia, una alternativa.",
+              "Decirle desde el principio que el grupo no la da, y que la red de apoyos del grupo le busque una alternativa.",
+              "Decirle desde el principio que el grupo no la da, y que la familia busque por su cuenta una alternativa."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Si el grupo no tiene cómo hacer algo, se dice al principio y se busca la alternativa juntos."
           },
           {
-            "text": "Como la Guía de Prevención pone la discapacidad entre los factores de riesgo de maltrato, una dirigente propone que el equipo «esté más pendiente» de la familia de un lobato con discapacidad. ¿Qué le respondes?",
+            "text": "Como la Guía de Prevención pone la discapacidad entre los factores de riesgo de maltrato, una dirigente propone «estar más pendiente» de la familia de un lobato con discapacidad. ¿Qué le respondes, según la lección?",
             "options": [
-              "Que la familia se trata como cualquiera: las señales se miran igual en todos, y él necesita cómo contar algo.",
-              "Que la familia se vigila con discreción, anotando todo lo que se vea en ella por si algún día hace falta.",
-              "Que la familia se vigila preguntándole al lobato, con cariño y en privado, cómo lo tratan en su casa."
+              "Que un factor no es una señal; lo que sí cambia es que él sepa a quién contarle, y que un dirigente que ya lo entiende le sirva de intérprete.",
+              "Que un factor no es una señal; lo que sí cambia es que él sepa a quién contarle, y que su familia le sirva de intérprete ante el grupo.",
+              "Que un factor no es una señal; lo que sí cambia es que él sepa a quién contarle, y que la unidad aprenda su forma de comunicarse."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "En la práctica, que él sepa, a su manera, a quién contarle y que alguien lo escuche. Si tiene otra forma de comunicarse, la unidad la aprende."
           }
         ]
       },
@@ -577,22 +587,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Una joven que usa silla de ruedas termina su paso por el Clan y quiere ser dirigente de Manada. Alguien propone ofrecerle, mejor, «algo en la tesorería del grupo». ¿Qué dice la lección?",
+            "text": "Una joven que usa silla de ruedas termina su paso por el Clan y quiere ser dirigente de Manada. ¿Qué propone la lección?",
             "options": [
-              "Que se le pregunta qué quiere hacer y qué apoyos necesitaría para animar la Manada.",
-              "Que conviene empezar por la gestión, que es el espacio que la Guía recomienda para ella.",
-              "Que se le ofrece la tesorería, pero dejándole la puerta abierta para animar más adelante."
+              "Acompañarla a empezar por la gestión, como sugiere la Guía, con una selección más flexible que la de otros adultos.",
+              "Acompañarla a animar la Manada, como ella pidió, con una selección igual a la de cualquier otro adulto.",
+              "Acompañarla a animar la Manada, como ella pidió, con una selección más flexible que la de otros adultos."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Esa regla vale para cualquier adulto, con discapacidad o sin ella — ni más estricta ni más laxa."
           },
           {
-            "text": "Un consejero de grupo perdió la audición hace un año y casi no participa en las reuniones del Consejo de Grupo, que siguen siendo solo habladas. Una consejera propone que alguien tome notas a la vista durante la reunión; otro dice que es más práctico mandarle el acta después. ¿Quién tiene razón, según la lección?",
+            "text": "Un adulto con discapacidad visual entra como voluntario al grupo y va a empezar su formación. ¿Qué pide la Guía, según la lección?",
             "options": [
-              "La primera: él participa en la reunión, con los apoyos que necesite.",
-              "El segundo: con el acta después, participa sin que la reunión se demore.",
-              "Ninguno: lo justo es que delegue su voto mientras se consiguen los apoyos."
+              "La misma formación que cualquier adulto, con material adaptado, como braille o sistemas alternativos de comunicación.",
+              "La misma formación que cualquier adulto, con un compañero de curso que le lea en voz alta el material.",
+              "Una formación propia para adultos con discapacidad, con un compañero de curso que le lea en voz alta el material."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Guía pide contemplar las necesidades funcionales de los adultos en la formación: sistemas alternativos de comunicación, braille, material adaptado (pp. 47–48)."
           }
         ]
       },

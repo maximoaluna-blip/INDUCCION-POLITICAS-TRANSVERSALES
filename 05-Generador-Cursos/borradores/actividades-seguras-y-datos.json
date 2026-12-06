@@ -3,7 +3,7 @@
   "title": "Actividades seguras: transporte, comida, accidentes y datos",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "La Asociación tiene protocolos de obligatorio cumplimiento para lo que más se improvisa en una salida: el bus, la comida, el fuego y el accidente. Aquí los recorres con una salida de grupo de principio a fin, aprendes qué firma la familia y qué no reemplaza esa firma, qué se avisa a quién cuando alguien se lastima, y qué haces con los datos que todo eso te obliga a recoger.",
-  "contentVersion": "2026-10-03",
+  "contentVersion": "2026-12-06",
   "icon": "🚌",
   "duration": "40 minutos",
   "status": "active",
@@ -153,22 +153,24 @@
         "nextLabel": "Continuar: el transporte 🚌",
         "questions": [
           {
-            "text": "El plan del campamento en un municipio nuevo ya trae el programa, el lugar y cómo se reporta. En «rutas» anotaron el hospital y la Comisaría de Familia que quedan cerca de la sede del grupo. ¿Qué le dirías al equipo?",
+            "text": "En la reunión de dirigentes se reparten dos tareas: el plan de A Salvo del Peligro del campamento regional de mayo y el de la salida de un sábado de tu unidad. ¿Quién arma cada uno, según la lección?",
             "options": [
-              "Que esas sirven en la ciudad; para el campamento van las del municipio donde acampan.",
-              "Que está completo: las rutas del grupo son las mismas para cualquier salida que se haga.",
-              "Que sobra: con el botón de reporte a mano, las rutas del municipio ya no hacen falta."
+              "El del campamento regional, la Comisión Regional de Gestión del Riesgo; el de la salida, la propia unidad, en pequeño y por escrito.",
+              "El del campamento regional, la Comisión Nacional de A Salvo del Peligro; el de la salida, la propia unidad, en pequeño y por escrito.",
+              "El del campamento regional, la Comisión Regional de Gestión del Riesgo; el de la salida, esa misma Comisión, en pequeño y por escrito."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "No te enredes con los nombres: la Comisión Nacional de A Salvo del Peligro arma el plan de los eventos nacionales y regionales"
           },
           {
             "text": "La Región le recuerda a tu grupo que debe entregar el «Informe Periódico de Actividades Seguras» de este cuatrimestre. ¿Qué te propone la lección?",
             "options": [
-              "Que preguntes con qué norma lo piden: la Política de 2025 no lo incluye.",
-              "Que lo entregues: el Manual de 2023 lo pide y la Región es quien lo exige.",
-              "Que preguntes si ahora va a la Comisión Nacional, que lo recibe directo."
+              "Que preguntes con qué formato y por qué norma lo piden: la Política de 2025 lo mantiene, cada cuatro meses, a cargo de los grupos.",
+              "Que preguntes con qué formato y por qué norma lo piden: la Política de 2025 lo pasó a semestral y lo pone en cabeza de los grupos.",
+              "Que preguntes con qué formato y por qué norma lo piden: la Política de 2025 ya no lo incluye entre sus instrumentos de seguimiento."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La Política de 2025, que prevalece, rehízo la lista de instrumentos de seguimiento y ese informe ya no aparece"
           }
         ]
       },
@@ -256,22 +258,24 @@
         "nextLabel": "Continuar: autorizaciones ✍️",
         "questions": [
           {
-            "text": "La buseta que consiguió el tío tiene 12 asientos, pero a dos se les dañó el cinturón. Viajan 10 scouts y 2 dirigentes: un asiento para cada uno. ¿Qué dice el protocolo?",
+            "text": "El grupo contrata, sin intermediarios, un bus para un viaje de siete horas de ida hasta el campamento, con el conductor ya verificado en el SIMIT. ¿Qué pide el protocolo de transporte para ese trayecto?",
             "options": [
-              "Que el cupo es de 10: dos personas tienen que irse en otro vehículo.",
-              "Que el cupo es de 12: los dos puestos sin cinturón los ocupan los dirigentes.",
-              "Que el cupo es de 10 en carretera; en un trayecto urbano y corto caben los 12."
+              "Paradas cada dos o tres horas, en las que nadie se aleja solo; segundo conductor no, porque se exige cuando el viaje pasa de ocho horas.",
+              "Paradas cada una o dos horas, en las que nadie se aleja solo; segundo conductor no, porque se exige cuando el viaje pasa de ocho horas.",
+              "Paradas cada una o dos horas, en las que nadie se aleja solo; y segundo conductor, porque se exige cuando el viaje pasa de seis horas."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Si el viaje pasa de ocho horas, segundo conductor"
           },
           {
-            "text": "Para el campamento de la Tropa, el Jefe de Grupo tiene que nombrar al Dirigente Designado para Seguimiento. ¿A quién le corresponde, según el protocolo?",
+            "text": "Para el campamento del grupo, el Dirigente Supervisor del Viaje ya diligenció la lista de chequeo del bus. ¿Qué envía con ella al correo de la Comisión Regional de Gestión del Riesgo?",
             "options": [
-              "Al Jefe de Manada, que se queda en la ciudad y conoce a todas las familias.",
-              "Al subjefe de Tropa, que va en el bus y puede ver todo lo que pase en el camino.",
-              "Al Jefe de Grupo, que va al campamento y es quien responde por la actividad."
+              "El listado de pasajeros y una copia del contrato escrito con la empresa, para que la avale el Comisionado Regional.",
+              "El listado de pasajeros y una copia del SOAT y de la revisión técnico-mecánica, para que la avale el Comisionado Regional.",
+              "El listado de pasajeros y una foto del vehículo y del conductor, para que la avale el Comisionado Regional."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La envía con el listado de pasajeros y la foto del vehículo y del conductor al correo institucional de la Comisión Regional de Gestión del Riesgo"
           }
         ]
       },
@@ -336,22 +340,24 @@
         "nextLabel": "Continuar: comida y fuego 🍲",
         "questions": [
           {
-            "text": "Antes del viaje, una mamá pregunta: «Si ya firmé la autorización que exime al grupo, ¿para qué tanta revisión del bus?». ¿Qué le respondes con la lección?",
+            "text": "Un lobato de siete años viajará al campamento con su abuela, no con sus padres. ¿Qué documentos le pide el protocolo para viajar?",
             "options": [
-              "Que la revisión va igual: firmó contando con que se cumplen los protocolos.",
-              "Que la revisión es solo para proteger al grupo de una posible demanda.",
-              "Que la revisión sobra: con la firma, el grupo ya quedó exento de responsabilidad."
+              "Su registro civil y el formato oficial de autorización de viaje, firmado y con sus anexos.",
+              "Su tarjeta de identidad y el formato oficial de autorización de viaje, firmado y con sus anexos.",
+              "Su registro civil y la autorización de participación del evento, firmada y con sus anexos."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Hasta 6 años, registro civil; de 7 a 17, tarjeta de identidad"
           },
           {
-            "text": "A la mitad de un campamento, un tío de una lobata llega a recogerla «porque la mamá no pudo venir». No trae nada firmado. ¿Qué pide la lección?",
+            "text": "Un dirigente adulto tiene que irse del campamento el sábado a mediodía por un asunto de trabajo, y se va por sus propios medios. ¿Qué pide el protocolo de salida anticipada?",
             "options": [
-              "Que la salida la firme la madre, padre o tutor en el reporte de salida anticipada.",
-              "Que se la entregas si la mamá lo autoriza por llamada o por mensaje al dirigente.",
-              "Que se la entregas si trae la autorización de participación firmada por la mamá."
+              "Que él mismo firme el reporte con la fecha y la hora, y desde esa firma cesa la supervisión de la Asociación sobre él.",
+              "Que el jefe del campamento firme el reporte con la fecha y la hora, y desde esa firma cesa la supervisión de la Asociación sobre él.",
+              "Que el jefe del campamento firme el reporte con la fecha y la hora, y la supervisión de la Asociación sigue hasta que avise que llegó."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Para un menor, lo firma su madre, padre o tutor; para un adulto, él mismo."
           }
         ]
       },
@@ -431,22 +437,24 @@
         "nextLabel": "Continuar: cuando hay un accidente 🩹",
         "questions": [
           {
-            "text": "El grupo le encarga el almuerzo del campamento a la mamá de un scout, que cocina para eventos en la cocina de su casa. ¿Qué dice el protocolo de alimentación?",
+            "text": "Tres scouts del campamento tienen vómito y diarrea unas cinco horas después del almuerzo que se sirvió a todos. ¿Qué dice el protocolo de alimentación?",
             "options": [
-              "Que no se contrata: la comida no puede venir de una vivienda familiar.",
-              "Que se contrata si ella tiene curso vigente de manipulación de alimentos.",
-              "Que no se contrata: en campamento el grupo siempre cocina su propia comida."
+              "Que los aíslas, los hidratas, los remites al centro de salud y reportas dentro de las 24 horas a la autoridad de salud y a la Comisión Regional.",
+              "Que los aíslas, los hidratas, los remites al centro de salud y reportas de inmediato a la autoridad de salud y a la Comisión Nacional de Gestión del Riesgo.",
+              "Que los aíslas, los hidratas, los remites al centro de salud y reportas de inmediato a la autoridad de salud y a la Comisión Regional de Gestión del Riesgo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "reportar de inmediato a la autoridad de salud del lugar y a la Comisión Nacional de Gestión del Riesgo"
           },
           {
-            "text": "Para la cocina del campamento, un dirigente sube al bus de los scouts la pipeta de gas de la estufa, bien cerrada. ¿Qué dice el protocolo de combustibles?",
+            "text": "El bus de los scouts sale a las seis de la mañana. Para la estufa del campamento, un dirigente lleva un galón de combustible. ¿Cómo lo lleva y lo guarda, según el protocolo de combustibles?",
             "options": [
-              "Que la pipeta va en otro vehículo: el combustible no viaja con pasajeros.",
-              "Que la pipeta puede ir en la bodega del bus, lejos de los pasajeros.",
-              "Que la pipeta va en otro vehículo, salvo que sea pequeña, de las de camping."
+              "En un vehículo distinto al de los pasajeros, en su envase original y en posición vertical, lejos de cualquier fuente de calor.",
+              "En un vehículo distinto al de los pasajeros, en un recipiente hermético y rotulado, en posición vertical, lejos de cualquier fuente de calor.",
+              "En un vehículo distinto al de los pasajeros, en un recipiente hermético y rotulado, acostado y bien sujeto, lejos de cualquier fuente de calor."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Está prohibido transportar combustible junto con pasajeros (p. 3). Y se guarda en su envase original, vertical, lejos de cualquier fuente de calor"
           }
         ]
       },
@@ -520,22 +528,24 @@
         "nextLabel": "Continuar: los datos que recoges 🗂️",
         "questions": [
           {
-            "text": "Un rover se cae en una caminata y se lesiona el tobillo. Llamas a la línea de la aseguradora. ¿Qué te pide el protocolo que solicites en esa llamada?",
+            "text": "Un rover se lesiona el tobillo en una caminata y ya lo atendieron por la póliza. ¿A quién notifica el responsable de la actividad, y en qué plazo?",
             "options": [
-              "Que te indiquen a qué institución médica llevarlo.",
-              "Que activen la póliza con el número que trae su carné.",
-              "Que te autoricen la atención en la clínica que tú elijas."
+              "A la Comisión Nacional de Gestión del Riesgo, de inmediato y a más tardar en 24 horas, por correo.",
+              "A la Comisión Regional de Gestión del Riesgo, de inmediato y a más tardar en 24 horas, por correo.",
+              "A la Comisión Regional de Gestión del Riesgo, a más tardar en 72 horas, por correo institucional."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "notifica de inmediato —y a más tardar en 24 horas— a la Comisión Nacional de Gestión del Riesgo"
           },
           {
-            "text": "En el campamento, una scout le cuenta a su dirigente que su padrastro le pega. ¿Qué hace el dirigente, según la lección?",
+            "text": "En el campamento, una scout llega con una lesión en el brazo y le cuenta a su dirigente que su padrastro se la causó. ¿Qué va en el correo a la Comisión de Gestión del Riesgo?",
             "options": [
-              "Reporta por el botón lo que ella contó, avisa también al Estado y no le anuncia el reporte a la familia.",
-              "Le pregunta los detalles para tener el relato completo, y luego lo reporta por el botón y al Estado.",
-              "Reporta por el botón lo que ella contó, avisa al Estado y llama a la mamá para que esté enterada."
+              "Nada de la lesión: como es un incidente de protección, todo lo que pasó va solo por el botón de reporte.",
+              "La lesión, sin contar lo que la scout reveló: eso va por el botón y, como posible delito, al Estado.",
+              "La lesión y lo que la scout reveló; y el daño que contó va además por el botón y al Estado."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "En el correo a Gestión del Riesgo cuentas la lesión; lo que el scout reveló va solo por el botón"
           }
         ]
       },
@@ -623,22 +633,24 @@
         "nextLabel": "Obtener Certificado 🏆",
         "questions": [
           {
-            "text": "Para que las familias estén tranquilas, un dirigente propone pasar al grupo de WhatsApp de acudientes el listado de pasajeros con documentos y contactos de emergencia. ¿Qué dicen el protocolo y la política de datos?",
+            "text": "Se prepara el viaje en bus al campamento. Según el protocolo y la política de datos, ¿qué se manda al correo de la Comisión de Gestión del Riesgo y qué al grupo de WhatsApp de los acudientes?",
             "options": [
-              "Que el listado va a la Comisión; a las familias, la ubicación y la llegada.",
-              "Que el listado puede ir, siempre que se le quiten los números de documento.",
-              "Que el listado va a la Comisión y también a las familias, que lo piden."
+              "A la Comisión, solo la lista de chequeo, sin datos de los scouts; a las familias, la ubicación, las paradas y la llegada del bus.",
+              "A la Comisión, solo la lista de chequeo, sin datos de los scouts; a las familias, la ubicación, las paradas y los contactos de emergencia.",
+              "A la Comisión, la lista de chequeo y el listado con los contactos de emergencia; a las familias, la ubicación, las paradas y la llegada del bus."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "El protocolo manda la lista de chequeo y el listado de ocupantes con sus contactos de emergencia al correo institucional de la Comisión de Gestión del Riesgo"
           },
           {
-            "text": "Al diseñar la ficha de inscripción del campamento, alguien duda de pedir la EPS y las alergias de cada scout, «porque son datos de salud». ¿Qué le respondes con la lección?",
+            "text": "Terminó el campamento y el responsable del transporte aún tiene en su celular copias de los documentos de los scouts. ¿Qué propone la lección?",
             "options": [
-              "Que se piden: hacen falta para atenderlos, y se guardan con acceso limitado.",
-              "Que no se piden: la salud es un dato sensible y la ley no deja recogerlo.",
-              "Que se piden, y se comparten en el chat de dirigentes para tenerlos a mano."
+              "Que salgan de su celular personal y se borren de todas partes, cuando termina la actividad.",
+              "Que salgan de su celular personal y pasen al correo de la Comisión, cuando termina la actividad.",
+              "Que salgan de su celular personal y vuelvan al archivo del grupo, cuando termina la actividad."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "cuando termina la actividad, esas copias vuelven al archivo del grupo y salen de tu celular personal"
           }
         ]
       },
