@@ -1,6 +1,7 @@
 # Diseño del Curso 04 — 🌈 Diversidad e Inclusión: un Movimiento abierto a todos
 
 > **Línea:** Políticas Transversales · **Nivel 1** Ruta de Fundamentación · `diversidad-e-inclusion-movimiento`
+> **Cambios del 08-dic-2026 (piloto del voluntario novato, `docs/piloto-novato/2026-12-06-pt/decisiones.md`), aplicados en el JSON, que manda:** el *Modelo de Aplicación* «El Gran Juego para la Vida» (2026) se glosa la primera vez que aparece y se remite a esa glosa en la lección de barreras (H11); la caja de la sobreprotección cierra con qué hacer con un adulto que quiere venir y tiene una limitación: preguntarle a él y decidir con eso, sin negociar la seguridad de los jóvenes (R32, ADR-097 regla 4); la pregunta 2 de «La inclusión empieza entre adultos» ya no empuja hacia «capacitar» (R20).
 > **Estado:** diseño, 27-sep-2026. **Diseñado por Claude Code** con la autonomía que Máximo dio ese día para cerrar el Nivel 1 (excepción §1.4 del `CREAR-CURSO.md` de PJ, por analogía).
 > **Ficha del Plan:** `../Plan-de-Formacion-Linea-Politicas-Transversales.md` §3.2. **Decisión que lo desbloquea:** `../../DECISIONES.md` **ADR-097**.
 > **Antes de tocar este diseño, leer `../CREAR-CURSO.md` §4-bis.**

@@ -3,7 +3,7 @@
   "title": "Bienvenida a las Políticas Transversales",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Hay tres cosas que la Asociación le pide a todo adulto antes de pedirle cualquier otra: cuidar, incluir y sostener. Aquí vas a saber cuáles son las tres políticas que lo sostienen, dónde las puso la ASC dentro de tu propia inducción, y —sobre todo— qué te exige la Asociación por fuera de esta plataforma, que no es lo mismo y son nueve pasos, no los seis del correo.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🛡️",
   "duration": "35 minutos",
   "level": 1,
@@ -76,11 +76,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Aceptaste un cargo. A los dos días te llega un correo del jefe de grupo con una lista: <em>registra tu hoja de vida, firma el acuerdo mutuo, inscríbete en SISCOUT, lee el manual de cargos, haz el curso de inducción, haz los cuatro módulos de A Salvo del Peligro.</em> Seis casillas. Y una sensación razonable: <strong>esto parece papeleo</strong>."
+          "text": "Aceptaste un cargo. A los dos días te llega un correo del jefe de grupo con una lista: <em>registra tu hoja de vida, firma el acuerdo mutuo, inscríbete en SISCOUT, lee el manual de cargos, haz el curso de inducción, haz los cuatro módulos de A Salvo del Peligro.</em> Seis casillas, algunas con nombres que quizá todavía no te dicen nada —en la Lección 5 las vemos una por una—. Y una sensación razonable: <strong>esto parece papeleo</strong>."
         },
         {
           "type": "paragraph",
-          "text": "Este curso recorre esa lista. Y al recorrerla vas a descubrir que <strong>dos de esas casillas no son papeleo</strong>: son los únicos temas que la Cartilla llama <em>«de vital importancia»</em>, porque de ellos salen las pautas que protegen los derechos de todos — niños y adultos."
+          "text": "Este curso recorre esa lista. Y al recorrerla vas a descubrir que <strong>dos de esas casillas no son papeleo</strong>: son los únicos temas que la <strong>Cartilla Metodológica</strong> —el documento oficial que explica cómo se aplica la Política de Adultos— llama <em>«de vital importancia»</em>, porque de ellos salen las pautas que protegen los derechos de todos — niños y adultos."
         },
         {
           "type": "info-box",
@@ -348,14 +348,14 @@
         "nextLabel": "Continuar a Diversidad e Inclusión 🌈",
         "questions": [
           {
-            "text": "El contador de tu grupo, que nunca va a campamentos, dice que A Salvo del Peligro «no es cosa suya». Quieres citarle la página donde la política lo incluye. ¿Cuál le indicas?",
+            "text": "El contador de tu grupo, que nunca va a campamentos, dice que A Salvo del Peligro «no es cosa suya»: él no trata con niños. Con las dos citas de la lección, ¿qué le respondes?",
             "options": [
-              "Que sí es cosa suya: la Política Nacional A Salvo del Peligro (DNDI, dic-2025), p. 30 del PDF, la llama compromiso de toda la membresía.",
-              "Que sí es cosa suya: la Política Nacional A Salvo del Peligro (DNDI, dic-2025), p. 33 del PDF, la llama compromiso de toda la membresía.",
-              "Que sí es cosa suya: la Política Nacional A Salvo del Peligro (DNDI, dic-2025), p. 11 del PDF, la llama compromiso de toda la membresía."
+              "Que sí es cosa suya: lo obliga como a toda la membresía, aunque su protección cubre solo a los jóvenes.",
+              "Que sí es cosa suya: lo obliga como a toda la membresía, y lo protege a él solo si tiene menores a su cargo.",
+              "Que sí es cosa suya: lo obliga como a toda la membresía, y también lo protege a él frente al maltrato o el acoso."
             ],
             "correctIndex": 2,
-            "evidencia": "A Salvo del Peligro es un compromiso y una responsabilidad de toda la membresía"
+            "evidencia": "la política no solo protege a jóvenes, sino también a los adultos frente a situaciones de riesgo, maltrato, abuso de poder o acoso."
           },
           {
             "text": "En tu grupo, a una dirigente se le cargan todas las salidas del año, y a otro dirigente nadie le ha dicho nunca que importa. ¿De qué política es materia cada caso?",
@@ -394,7 +394,7 @@
         },
         {
           "type": "info-box",
-          "text": "⚠️ <strong>Lo que este curso NO te va a decir, y por qué.</strong> No te vamos a decir <strong>cómo se titula</strong> la política de Diversidad e Inclusión que adoptó la ASC. El instrumento que la adopta es el <strong>Acuerdo C.S.N. 405</strong>, <strong>su texto no está publicado en la biblioteca virtual</strong> y las fuentes que tenemos <strong>discrepan</strong> sobre qué adoptó exactamente. Sabemos <em>que</em> la ASC la adoptó; no podemos probar <em>cuál</em>."
+          "text": "⚠️ <strong>Lo que este curso NO te va a decir, y por qué.</strong> No te vamos a decir <strong>cómo se titula</strong> la política de Diversidad e Inclusión que adoptó la ASC. El instrumento que la adopta es el <strong>Acuerdo C.S.N. 405</strong>, <strong>su texto no está publicado en la biblioteca virtual</strong> y las fuentes que tenemos <strong>discrepan</strong> sobre qué adoptó exactamente. Sabemos <em>que</em> la ASC la adoptó; no podemos probar <em>cuál</em>. <em>(Es el mismo acuerdo de 2020 con el que la ASC adoptó A Salvo del Peligro: por eso el Curso 02 lo nombra en su línea de tiempo.)</em>"
         },
         {
           "type": "paragraph",
@@ -464,7 +464,7 @@
           "items": [
             "<strong>Registrar tu hoja de vida en <a href=\"https://scouts.talento360.com.co/hrm/inicio.aspx\" target=\"_blank\" rel=\"noopener\">Talento 360°</a></strong> — todos los campos, con fotografía.",
             "<strong>Registrar el compromiso de acuerdo mutuo</strong> — el acuerdo de servicio voluntario, la solicitud de registro e inscripción, y el nombramiento oficial de tu jefe inmediato.",
-            "<strong>Inscribirte en <a href=\"https://colombia.siscout.org/login/\" target=\"_blank\" rel=\"noopener\">SISCOUT</a></strong> — registro completo.",
+            "<strong>Inscribirte en <a href=\"https://colombia.siscout.org/login/\" target=\"_blank\" rel=\"noopener\">SISCOUT</a></strong> — el sistema donde la Asociación registra a sus miembros; registro completo.",
             "<strong>Leer el Manual de Cargos, Perfiles y Funciones por Competencias</strong> — el de tu cargo. La Cartilla dice que <em>«su contenido es de estricto cumplimiento»</em>.",
             "<strong>Hacer el curso de inducción general</strong> en <a href=\"https://colombia.universidadscout.org/\" target=\"_blank\" rel=\"noopener\">Universidad Scout</a> — el módulo nacional de inducción, el de las seis estaciones. <strong>Descargar el certificado y entregarlo a tu jefe inmediato.</strong>",
             "<strong>Hacer los cuatro módulos oficiales de A Salvo del Peligro.</strong> ⚠️ Tres están en learn.scout.org y el cuarto en otra plataforma: los tienes enlazados justo debajo de esta lista. No des por terminado con tres. <strong>Descargar los certificados y entregarlos a tu jefe inmediato.</strong>",

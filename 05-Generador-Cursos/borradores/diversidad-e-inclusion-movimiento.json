@@ -3,7 +3,7 @@
   "title": "Diversidad e Inclusión: un Movimiento abierto a todos",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "«Abierta a todos» está en el Estatuto. Que sea verdad depende de cómo recibes al que llega distinto. Aquí vas a ver dónde escribió la ASC su compromiso con la inclusión, por qué lo adoptó en el mismo acto que A Salvo del Peligro, cómo se llama lo que excluye sin querer —y lo que excluye cuidando de más— y qué ajuste concreto puedes hacer tú esta semana.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🌈",
   "duration": "35 minutos",
   "status": "active",
@@ -239,7 +239,7 @@
         },
         {
           "type": "info-box",
-          "text": "📘 <strong>Con qué texto trabaja este curso.</strong> Con la <strong>Política Interamericana de Diversidad e Inclusión</strong> (2016): la de la <strong>Región Scout a la que pertenece la ASC</strong>, que pide a cada organización nacional aplicar sus disposiciones, y con la que el Modelo de Aplicación del Programa de Jóvenes (2026) dice ir en coherencia. Cuando leas «la política interamericana», es eso. <strong>No te estamos diciendo que sea la que adoptó el acuerdo.</strong>"
+          "text": "📘 <strong>Con qué texto trabaja este curso.</strong> Con la <strong>Política Interamericana de Diversidad e Inclusión</strong> (2016): la de la <strong>Región Scout a la que pertenece la ASC</strong>, que pide a cada organización nacional aplicar sus disposiciones, y con la que dice ir en coherencia el <strong>Modelo de Aplicación</strong> «El Gran Juego para la Vida» (2026), el documento que explica cómo se aplica en la ASC la Política Nacional de Programa de Jóvenes. Cuando leas «la política interamericana», es eso. <strong>No te estamos diciendo que sea la que adoptó el acuerdo.</strong>"
         },
         {
           "type": "policy-quote",
@@ -464,7 +464,7 @@
         },
         {
           "type": "paragraph",
-          "text": "El Modelo de Aplicación de 2026, pensando en las actividades de los jóvenes, pide diseñarlas <em>«eliminando barreras físicas, comunicativas o culturales»</em> (p. 92 de su índice; en otra página suma las sensoriales). Las mismas tres lentes sirven para revisar una reunión de adultos, y cada una ve cosas que las otras no ven:"
+          "text": "El Modelo de Aplicación de 2026 —el del Programa de Jóvenes, que viste en la Lección 2—, pensando en las actividades de los jóvenes, pide diseñarlas <em>«eliminando barreras físicas, comunicativas o culturales»</em> (p. 92 de su índice; en otra página suma las sensoriales). Las mismas tres lentes sirven para revisar una reunión de adultos, y cada una ve cosas que las otras no ven:"
         },
         {
           "type": "method-grid",
@@ -510,7 +510,7 @@
         },
         {
           "type": "info-box",
-          "text": "⚖️ <strong>La otra mitad, que la política pone en la página siguiente.</strong> Con cualquier adulto que se sume como voluntario —con discapacidad o sin ella— <em>«será preponderante garantizar la seguridad y la integridad de los jóvenes»</em> al seleccionar a quien anime el programa (p. 12). La inclusión no suspende la protección: van juntas, y se adoptaron en el mismo acto. Lo que no vale es usar la palabra «seguridad» para no preguntarle a la persona qué puede hacer."
+          "text": "⚖️ <strong>La otra mitad, que la política pone en la página siguiente.</strong> Con cualquier adulto que se sume como voluntario —con discapacidad o sin ella— <em>«será preponderante garantizar la seguridad y la integridad de los jóvenes»</em> al seleccionar a quien anime el programa (p. 12). La inclusión no suspende la protección: van juntas, y se adoptaron en el mismo acto. Lo que no vale es usar la palabra «seguridad» para no preguntarle a la persona qué puede hacer. En la práctica, con un adulto que quiere venir y tiene una limitación: <strong>pregúntale a él</strong> qué necesita y qué puede hacer, y con eso decidan la medida. La seguridad de los jóvenes no se negocia; tampoco se usa para no preguntar."
         }
       ],
       "quiz": {
@@ -614,7 +614,7 @@
             "evidencia": "Fíjate en lo que no pide: no pide borrar la dimensión espiritual para no incomodar. El mismo artículo manda promover «el reconocimiento de la diversidad espiritual y religiosa"
           },
           {
-            "text": "Un adulto nuevo todavía no sabe llevar bien su cargo, y lo va aprendiendo a fuerza de equivocarse delante de todos en cada reunión. La política interamericana pide reflejar la inclusión al reclutar, capacitar, apoyar y retener adultos. ¿Cuál de esas preguntas queda sin responder aquí?",
+            "text": "Un adulto nuevo ya hizo toda la formación que le ofrecieron, pero en las reuniones se equivoca delante de todos porque no tiene a quién consultar sus dudas. La política interamericana pide reflejar la inclusión al reclutar, capacitar, apoyar y retener adultos. ¿Cuál de las cuatro preguntas de la lección está fallando el grupo con él?",
             "options": [
               "La de capacitar, tal como la formula la lección.",
               "La de apoyar, tal como la formula la lección.",

@@ -3,7 +3,7 @@
   "title": "Entornos Seguros: la Política A Salvo del Peligro",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Cuatro palabras que usamos como sinónimos y no lo son: peligro, riesgo, abuso, violencia. Aquí vas a saber qué entiende la ASC por «entorno seguro», qué dice exactamente la política que se aprobó en diciembre de 2025, y por qué te protege a ti también. Sin esto, el Curso 03 se lee como una lista de prohibiciones.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🏕️",
   "duration": "30 minutos",
   "status": "active",
@@ -55,7 +55,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La política se llama <strong>«Haré todo cuanto de mí dependa: Política Nacional de Entornos Seguros»</strong> — de ahí sale el nombre de este curso. Si te suena, es porque esa frase ya la dijiste: está en medio de tu Promesa."
+          "text": "La política se llama <strong>«Haré todo cuanto de mí dependa: Política Nacional de Entornos Seguros»</strong> — de ahí sale el nombre de este curso. Si te suena, es porque sale de la <strong>Promesa Scout</strong>: si ya hiciste la tuya, esa frase ya la dijiste; si todavía no, es la que vas a decir."
         },
         {
           "type": "policy-quote",
@@ -65,7 +65,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Fíjate dónde está: <strong>en medio, no al principio</strong>. La Promesa no empieza «Haré todo cuanto…». El título de la política toma esa frase del cuerpo de la Promesa y la pone en primera persona del futuro. Es un guiño, y es deliberado: lo que la política pide no es nuevo — <strong>ya lo prometiste</strong>."
+          "text": "Fíjate en lo que hace el título. La Promesa dice «prometo hacer todo cuanto de mí dependa», y la política lo convierte en «Haré todo cuanto de mí dependa», en primera persona del futuro. Es un guiño, y es deliberado: lo que la política pide no es nuevo — <strong>es lo que promete todo scout</strong>."
         },
         {
           "type": "heading",
@@ -89,7 +89,7 @@
             },
             {
               "title": "2020 · Acuerdo C.S.N. 405",
-              "description": "La ASC adopta formalmente la Política Mundial A Salvo del Peligro, con aplicación ajustada al contexto nacional."
+              "description": "La ASC adopta formalmente la Política Mundial A Salvo del Peligro, con aplicación ajustada al contexto nacional. En el mismo acto adopta también una política de Diversidad e Inclusión: de ella habla el Curso 01, y la trabaja el Curso 04."
             },
             {
               "title": "Diciembre de 2025 · Acuerdo C.S.N. 657",
@@ -121,19 +121,19 @@
             "evidencia": "La Política nombra doce leyes colombianas —y aun así dice «entre otras»—: prevención del abuso sexual infantil, violencia basada en género, derechos de las personas con discapacidad, convivencia escolar…"
           },
           {
-            "text": "Un dirigente dice que la política le impone compromisos nuevos. Le muestras que el nombre mismo de la política sale de una frase de su Promesa Scout. ¿En qué parte de la Promesa está «hacer todo cuanto de mí dependa»?",
+            "text": "Un dirigente dice que la política le impone compromisos nuevos. Le muestras que el título de la política sale de una frase de la Promesa Scout. ¿Qué hace el título con esa frase?",
             "options": [
-              "En el inicio: la Promesa abre con esa frase, y el título la pone en primera persona del futuro.",
-              "En el cierre: la Promesa termina con esa frase, y el título la pone en primera persona del futuro.",
-              "En el medio: está dentro del cuerpo de la Promesa, y el título la pone en primera persona del futuro."
+              "La pasa a primera persona del plural: de «prometo hacer» a «Haremos», para que hable por toda la Asociación.",
+              "La deja tal como está en la Promesa, «prometo hacer», y solo le añade delante el nombre de la política.",
+              "La pasa a primera persona del futuro: de «prometo hacer» a «Haré», sin cambiar el resto de la frase."
             ],
             "correctIndex": 2,
-            "evidencia": "La Promesa no empieza «Haré todo cuanto…». El título de la política toma esa frase del cuerpo de la Promesa y la pone en primera persona del futuro."
+            "evidencia": "la política lo convierte en «Haré todo cuanto de mí dependa», en primera persona del futuro"
           }
         ]
       },
       "reflection": {
-        "prompt": "«Haré todo cuanto de mí dependa» ya lo dijiste tú, en voz alta y delante de gente. Escribe una cosa concreta que hayas hecho en tu grupo en los últimos tres meses —una sola, por pequeña que sea— que ahora reconozcas como parte de ese compromiso: revisar algo, preguntar algo, no dejar pasar algo. Si te cuesta encontrarla, tampoco pasa nada: escribe entonces cuál vas a poder escribir dentro de tres meses."
+        "prompt": "«Haré todo cuanto de mí dependa» es lo que se promete en voz alta y delante de gente — si ya hiciste tu Promesa, lo dijiste tú. Escribe una cosa concreta que hayas hecho en tu grupo en los últimos tres meses —una sola, por pequeña que sea— que ahora reconozcas como parte de ese compromiso: revisar algo, preguntar algo, no dejar pasar algo. Si te cuesta encontrarla, tampoco pasa nada: escribe entonces cuál vas a poder escribir dentro de tres meses."
       }
     },
     {
@@ -499,9 +499,9 @@
             "evidencia": "a los Sistemas estatales de Salud, Protección y/o Justicia, así como a los órganos disciplinarios y de protección de Scouts de Colombia"
           },
           {
-            "text": "Un scout de 15 años de tu tropa, que ya hizo su Promesa, se entera de un posible delito contra una compañera. Según la Declaración, ¿le corresponde la obligación de informar, derivar o reportar?",
+            "text": "Un guía de patrulla de 15 años se entera de un posible delito contra una scout de su patrulla. Según la Declaración, ¿le corresponde la obligación de informar, derivar o reportar, y por qué?",
             "options": [
-              "Le corresponde: la Declaración se la da a toda persona de la Asociación que ya hizo su Promesa.",
+              "Le corresponde: la Declaración se la da a toda persona de la Asociación con otros a su cargo.",
               "Le corresponde: la Declaración se la da a toda persona de la Asociación que se entere en una actividad scout.",
               "Le corresponde: la Declaración se la da a todas las personas en Scouts de Colombia, sin más."
             ],

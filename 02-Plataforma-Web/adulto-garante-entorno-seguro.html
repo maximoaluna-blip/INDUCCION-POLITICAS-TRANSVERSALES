@@ -1348,7 +1348,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -1451,7 +1451,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="info-box"><strong>2. Este curso no reemplaza los módulos oficiales.</strong> La Asociación exige sus propios módulos de A Salvo del Peligro, y esos certificados los emite la Asociación. Aquí preparamos, explicamos y aterrizamos. Si todavía no los has hecho, hazlos —los cuatro están enlazados en el <a href="bienvenida-politicas-transversales.html" target="_blank" rel="noopener">Curso 01</a>, lección «📋 Lo exigido»—: este curso te va a servir para aprovecharlos mejor, no para saltártelos.</div>
 
-                <div class="info-box"><strong>3. Aquí no vas a encontrar listas de señales de abuso.</strong> No por pudor: porque reconocer señales es otro oficio, y una lista sin acompañamiento invita justo a lo que la política prohíbe — diagnosticar. Ese contenido tendrá su propio curso en el Nivel 2 de esta línea, con la advertencia y el cuidado que pide. Hoy trabajamos <strong>conducta</strong>: qué haces tú.</div>
+                <div class="info-box"><strong>3. Aquí no vas a encontrar listas de señales de abuso.</strong> No por pudor: porque reconocer señales es otro oficio, y una lista sin acompañamiento invita justo a lo que la política prohíbe — diagnosticar. Ese contenido tiene su propio curso en el Nivel 2 de esta línea —el <a href="senales-maltrato-negligencia-vif.html" target="_blank" rel="noopener">Curso 08, «Reconocer señales»</a>—, con la advertencia y el cuidado que pide: allí se aprende a mirar para reportar, no para diagnosticar. Hoy trabajamos <strong>conducta</strong>: qué haces tú.</div>
 
                 <p>Son siete lecciones cortas. La tercera es la más importante — es la que vas a usar con las manos temblando.</p>
 
@@ -1515,7 +1515,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Piensa en una actividad concreta de las últimas cuatro semanas —una reunión, un traslado, una salida— en la que estuviste a cargo de menores de edad. No busques nada malo: busca un momento en el que, si algo hubiera pasado, habrías sido tú quien tenía el deber de actuar. Escribe cuál fue y por qué elegiste ese.</p>
-                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(2, this.value)"></textarea>
+                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(2, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 1</h3>
@@ -1593,6 +1593,10 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                         <h4>🗣️ Necesitas hablar en privado de algo delicado</h4>
                         <p>En un lugar visible, con otro adulto cerca aunque no escuche. Privado no es lo mismo que aislado.</p>
                     </div>
+                    <div class="method-element" style="background: linear-gradient(135deg, #fce4ec, #fce4ecdd); border-color: #d81b60;">
+                        <h4>🧑 Si tienes casi la edad de los mayores de la unidad</h4>
+                        <p>La medida no se ajusta por edad ni por confianza: si tú ya eres mayor de edad y él todavía no, eres un adulto con un menor. Que hayan sido compañeros, o que te traten como a uno más, no la suspende: es justo cuando más fácil se olvida.</p>
+                    </div>
                     <div class="method-element" style="background: linear-gradient(135deg, #f3e5f5, #f3e5f5dd); border-color: #8e24aa;">
                         <h4>🧑‍🤝‍🧑 Y también entre adultos</h4>
                         <p>La política extiende la medida a las comunicaciones entre adultos. Aplica a una reunión donde alguien queda a solas con la persona a la que le reporta.</p>
@@ -1604,7 +1608,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Escribe una situación real de las últimas semanas —tuya o que hayas visto— en la que la práctica 2+1 no se cumplió. No para señalar a nadie: para nombrar qué habría hecho falta. ¿Una llamada? ¿Cambiar de lugar? ¿Sumar a alguien al chat?</p>
-                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(3, this.value)"></textarea>
+                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(3, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 2</h3>
@@ -1661,11 +1665,11 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <details class="policy-quote">
                     <summary>📋 Ver el texto de la Guía</summary>
-                    <blockquote class="policy-quote-text">Es importante que en ningún momento se le falte al respeto a la presunta víctima, juzgando, poniendo en evidencia o interrogando inquisitivamente al niño, la niña, adolescente o joven, o adulto, ya que esto se puede convertir en otra vulneración de derechos para los mismos…</blockquote>
+                    <blockquote class="policy-quote-text">Es importante que en ningún momento se le falte al respeto a la presunta víctima, juzgando, poniendo en evidencia o interrogando inquisitivamente al niño, la niña, adolescente o joven, o adulto, ya que esto se puede convertir en otra vulneración de derechos para los mismos, las preguntas deben ser claras y concisas y solo para tomar información que en realidad ayude a esclarecer la situación.</blockquote>
                     <p class="policy-quote-source">— Guía de Prevención y Atención del Daño (Scouts de Colombia, 2020-2021), p. 15.</p>
                 </details>
 
-                <div class="info-box">⏳ <strong>Una nota sobre esta cita.</strong> La Guía es de 2021 y todavía contemplaba que preguntaras un poco. La Política de 2025 cerró esa puerta: tu función no es investigativa. Manda la Política.</div>
+                <div class="info-box">⏳ <strong>Una nota sobre esta cita, porque su última frase confunde.</strong> En 2021 la Guía todavía dejaba al adulto hacer algunas preguntas —«claras y concisas», para «esclarecer la situación»—. La Política de 2025 cerró esa puerta: tu función «en ningún caso» es «de carácter investigativo» (p. 29), y esclarecer los hechos le toca al Comité de Gestión de Incidentes, como verás en la lección siguiente. Donde las dos difieren, manda la Política. Para ti, hoy, la regla es más simple que la de 2021: <strong>escucha y no preguntes</strong>. Lo que no entiendas no hace falta entenderlo para reportar.</div>
 
                 <h3>Qué hacer y qué no hacer</h3>
 
@@ -1708,12 +1712,12 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="info-box">🔴 <strong>¿Y cuál es «el botón»?</strong> Es el formulario oficial de la Asociación. Se llama <strong>«Me Pongo A Salvo del Peligro»</strong> y está en la página de Scouts de Colombia, scout.org.co. Se llena desde el celular, a cualquier hora, y no hay que pedirle permiso a nadie para usarlo. En la lección siguiente lo vas a buscar con calma; por ahora quédate con que existe y con que es la única puerta.</div>
 
-                <div class="mission-box"><strong>Si pasa hoy.</strong><br>1 · Escucha. No preguntes.<br>2 · No prometas secreto — usa tu frase.<br>3 · Que la persona no quede sola.<br>4 · Reporta por el botón «Me Pongo A Salvo del Peligro», en scout.org.co. Hoy, no cuando estés seguro.<br>5 · No se lo cuentes a nadie más que a quien deba saberlo.<br><br>Cinco líneas. Si solo te llevas una pantalla de este curso, que sea esta — hazle captura.</div>
+                <div class="mission-box"><strong>Si pasa hoy.</strong><br>1 · Escucha. No preguntes.<br>2 · No prometas secreto — usa tu frase.<br>3 · Que la persona no quede sola.<br>4 · Reporta por el botón «Me Pongo A Salvo del Peligro», en scout.org.co. Hoy, no cuando estés seguro. Si hay riesgo o posible delito, avisa también al Estado; si el riesgo es inmediato, primero la Policía.<br>5 · No se lo cuentes a nadie más que a quien deba saberlo.<br><br>Cinco líneas. Si solo te llevas una pantalla de este curso, que sea esta — hazle captura.</div>
 
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Imagina que mañana un protagonista de tu unidad te dice «te voy a contar algo, pero no le digas a nadie». Escribe —y dila en voz alta si puedes— la frase exacta con la que le vas a responder. No la busques perfecta: búscala tuya. Lo que falla en el momento real no es el conocimiento, es no tener las palabras listas. Antes de pasar, léela otra vez despacio y mírala tú mismo: ¿prometes secreto? ¿le preguntas algo? ¿le prometes algo que no depende de ti? Si se te coló alguna, cámbiala y ya está.</p>
-                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(4, this.value)"></textarea>
+                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(4, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 3</h3>
@@ -1804,7 +1808,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Entra ahora mismo a scout.org.co y busca el botón. No reportes nada: solo localízalo. Anota en una frase dónde está y cuánto te tomó encontrarlo, y guárdalo en los favoritos de tu teléfono. Si a los tres minutos no aparece, para de buscar y anota «no lo encontré»: ese dato vale tanto como el otro. La política se compromete a que estos canales estén «claramente comunicados a la membresía», así que si no lo encuentras no estás fallando tú. En ese caso escribe también a quién le vas a preguntar esta semana — tu Jefe de Grupo o tu comisionado.</p>
-                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(5, this.value)"></textarea>
+                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(5, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 4</h3>
@@ -1889,7 +1893,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>¿Has estado en una conversación de adultos scouts donde se comentó el caso de un chico con gente que no tenía por qué saberlo? No hace falta que des nombres ni detalles. Escribe qué habrías dicho para cortar esa conversación, en una frase que puedas usar la próxima vez. Y si nunca te ha pasado, mejor: escribe la frase igual, para tenerla lista el día que pase.</p>
-                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(6, this.value)"></textarea>
+                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(6, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 5</h3>
@@ -1968,7 +1972,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <h3>Y ahora, la parte que envejece mal</h3>
 
-                <div class="mission-box"><strong>Si te formaron con los documentos de 2021 o 2023, aprendiste a llamar al «referente ASP». Ese rol ya no existe.</strong></div>
+                <div class="mission-box"><strong>Quizá oigas hablar del «referente ASP»: así se llamaba, en los documentos de 2021 y 2023, a quien se acudía para asesorarse sobre la ruta y gestionar los casos. Esa función ya no es suya.</strong></div>
 
                 <p>La Guía de Prevención, útil y vigente en mucho de lo que dice, todavía recomienda en su página 15 «contactar al Referente ASP para recibir la asesoría de la ruta a activar»: <strong>el consejo sigue siendo bueno; el destinatario cambió.</strong> Hoy, lo que hacía aquel referente lo hacen el <strong>Comité de Gestión de Incidentes</strong> y el <strong>Coordinador o Coordinadora Nacional de Gestión de Incidentes</strong>, y se llega a ellos <strong>por el botón</strong>. Nadie distinto de los integrantes designados de la Comisión Nacional puede recibir y gestionar reportes a nombre de la Asociación.</p>
 
@@ -1977,7 +1981,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>De las cinco cosas que no te corresponden, ¿cuál te costaría más no hacer si mañana pasara algo en tu unidad? Sé honesto contigo mismo: escribe cuál es y por qué. Saber de antemano dónde vas a sentir la tentación es la mejor manera de no caer en ella. Piensa en un chico o una chica concretos de tu unidad, sin escribir su nombre, y responde pensando en esa situación.</p>
-                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(7, this.value)"></textarea>
+                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(7, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 6</h3>
@@ -2057,7 +2061,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Piensa tus tres frases: la 1, una conducta que puedes revisar el domingo; la 2, un hecho —o guardaste el acceso al botón o no—; la 3, la frase que se ensaya hasta que te salga sola. ¿Cuál de las tres te va a costar más cumplir? <strong>Escribe solo el número</strong> y, si quieres, por qué en una línea. Las tres frases completas las escribes al final, en el cuadro «Compromiso Personal», que se queda solo en tu navegador — y de ahí puedes copiarlas para tu Jefe de Grupo.</p>
-                    <textarea id="reflection-8" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(8, this.value)"></textarea>
+                    <textarea id="reflection-8" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(8, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 7</h3>
@@ -2572,7 +2576,8 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         var avisoAnotaciones = anotaciones > 0
             ? '<p style="color: #636363; margin-top: 10px;">Tienes <strong>' + anotaciones +
               '</strong> anotaciones guardadas (reflexiones, compromisos o planes). ' +
-              'Lo que escribes <strong>no se recupera por correo</strong>: se queda en el navegador donde lo escribiste. ' +
+              'Lo que escribes <strong>no se recupera por correo</strong>: tu copia está en el navegador donde lo escribiste. ' +
+              '(Las reflexiones las recibe también el equipo de formación; tu compromiso del cierre, no.) ' +
               'Abre el curso en ese dispositivo para verlas.</p>'
             : '';
 
@@ -2585,7 +2590,7 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         }
         showModule(lastModule > 0 ? lastModule : 1);
     } else {
-        var reason = (data && (data.error || data.message)) || 'No se encontro avance asociado a este correo.';
+        var reason = (data && (data.error || data.message)) || 'No se encontró avance asociado a este correo.';
         // Un codigo errado no es "no tienes cuenta": se dice que hacer con el codigo.
         if (data && data.data && data.data.codeError) {
             msgDiv.innerHTML = '<p style="color: #B34700; font-weight: 600;">⚠️ ' + escapeHtml(reason) + '</p>' +
@@ -3940,7 +3945,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -4058,7 +4063,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -4119,7 +4124,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -4239,7 +4244,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -4275,7 +4281,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {

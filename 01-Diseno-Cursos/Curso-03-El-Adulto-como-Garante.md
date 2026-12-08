@@ -94,7 +94,7 @@ Apertura con el hook. Luego, el `heading` **«Tres cosas antes de entrar»** y t
 
 1. **Aviso de contenido:** el curso habla de situaciones de daño a niñas, niños y jóvenes en términos sobrios, sin casos gráficos y sin detalles. Si en algún momento te remueve algo propio, para. La Lección 7 habla justamente de eso.
 2. **Este curso no sustituye ni certifica los módulos oficiales de A Salvo del Peligro** que exige la ASC. Aquí se prepara, se explica y se aterriza; el certificado que la Asociación exige lo emite la Asociación. *(Política 2025, pp. 29 y 33.)*
-3. **No vas a encontrar listas de señales de abuso.** No por pudor: porque reconocer señales es otro oficio, y una lista sin acompañamiento invita justo a lo que la Política prohíbe — diagnosticar. Ese contenido **tendrá** su propio curso en el **Nivel 2 de esta línea**, con la advertencia y el cuidado que pide. Aquí se enseña **conducta**.
+3. **No vas a encontrar listas de señales de abuso.** No por pudor: porque reconocer señales es otro oficio, y una lista sin acompañamiento invita justo a lo que la Política prohíbe — diagnosticar. Ese contenido **tiene** su propio curso en el **Nivel 2 de esta línea** —el **Curso 08, «Reconocer señales»** (`senales-maltrato-negligencia-vif`), enlazado—, con la advertencia y el cuidado que pide: allí se aprende a mirar para reportar, no para diagnosticar. *(Actualizado el 08-dic-2026, hallazgo H02 del piloto del novato: el Curso 08 ya está publicado.)* Aquí se enseña **conducta**.
 
 > ⚠️ **Los punteros van en futuro** (hallazgo H4). Ninguno de los cursos que este curso anuncia existe todavía, así que el curso **no puede anunciarlos en presente**. Vale para este aviso y para el enlace a Programa de Jóvenes de la Lección 2.
 
@@ -175,6 +175,7 @@ Es el puente con el tono de la línea: **educación por el amor, no por el temor
 | 💬 Un protagonista te escribe por WhatsApp a las 10 de la noche | Respondes en el grupo, o sumas a otro adulto al chat. La conversación privada adulto-menor es justo lo que la medida evita. |
 | 🚗 Te toca llevar a un chico a su casa porque no lo recogieron | Llamas a otro adulto o a la familia antes de arrancar. Nunca el traslado a solas. |
 | 🗣️ Necesitas hablar en privado con un protagonista sobre algo delicado | En un lugar visible, con otro adulto cerca. Privado no es aislado. |
+| 🧑 Si tienes casi la edad de los mayores de la unidad | La medida no se ajusta por edad ni por confianza: si tú ya eres mayor de edad y él todavía no, eres un adulto con un menor. Que hayan sido compañeros, o que te traten como a uno más, no la suspende. *(Añadida el 08-dic-2026, hallazgo H08 del piloto del novato; Política p. 26.)* |
 | 🧑‍🤝‍🧑 Una reunión de consejo donde un adulto queda a solas con otro que le reporta | También aplica: la Política extiende la medida a las comunicaciones **entre adultos**. |
 
 > 🔗 **Aquí termina este curso (ADR-038).** Cómo se aplica 2+1 **al planear una actividad** —la Hoja de Ruta de Reunión, la pernocta, el transporte, la actividad acuática— lo **enseñará** el curso `a-salvo-del-peligro-programa` de la Línea Programa de Jóvenes (hallazgo H4: **en futuro**, porque ese curso todavía no existe). Este curso **enlaza y no reexplica**: si el lector dirige unidad, el enlace le dice exactamente a qué va.
@@ -221,9 +222,9 @@ Es el puente con el tono de la línea: **educación por el amor, no por el temor
 
 **Bloque 2-bis · Cita oficial** (`policy-quote`). Guía de Prevención y Atención del Daño (2020-2021), p. 15:
 
-> *"Es importante que en ningún momento se le falte al respeto a la presunta víctima, juzgando, poniendo en evidencia o interrogando inquisitivamente al niño, la niña, adolescente o joven, o adulto, ya que esto se puede convertir en otra vulneración de derechos para los mismos…"*
+> *"Es importante que en ningún momento se le falte al respeto a la presunta víctima, juzgando, poniendo en evidencia o interrogando inquisitivamente al niño, la niña, adolescente o joven, o adulto, ya que esto se puede convertir en otra vulneración de derechos para los mismos, las preguntas deben ser claras y concisas y solo para tomar información que en realidad ayude a esclarecer la situación."*
 
-> ⚠️ **El corte va marcado, y se explica** (hallazgo M2 de la auditoría del curso). La frase de la Guía no termina ahí: sigue con coma —*", las preguntas deben ser claras y concisas y solo para tomar información que en realidad ayude a esclarecer la situación."*—, justo donde la Guía de 2021 todavía admitía preguntar. Por eso la cita cierra con **puntos suspensivos** y debajo va un `info-box`: *"La Guía es de 2021 y todavía contemplaba que preguntaras un poco. La Política de 2025 cerró esa puerta: tu función no es investigativa. Manda la Política."* Es el **ADR-035** dicho en cristiano, y refuerza la Lección 6.
+> ⚠️ **Decisión del 08-dic-2026 (hallazgo H01 del piloto del novato), que supera la del corte marcado (M2).** La cita ya no se corta antes de *«las preguntas deben ser claras y concisas…»*: cortada, la nota que la acompañaba (*«todavía contemplaba que preguntaras un poco»*) contradecía la cita visible, y las tres personas del piloto leyeron que «un poco» se podía preguntar. Ahora la cita va entera y el `info-box` dice: *«En 2021 la Guía todavía dejaba al adulto hacer algunas preguntas —«claras y concisas», para «esclarecer la situación»—. La Política de 2025 cerró esa puerta: tu función «en ningún caso» es «de carácter investigativo» (p. 29), y esclarecer los hechos le toca al Comité de Gestión de Incidentes […]. Donde las dos difieren, manda la Política. Para ti, hoy, la regla es más simple que la de 2021: escucha y no preguntes.»* Sigue siendo el **ADR-035**.
 
 **Bloque 3 · Dos columnas** (`method-grid`), tomadas literalmente de la Guía, pp. 21–22:
 
@@ -260,7 +261,7 @@ La Lección 5 desarrolla por qué.
 > 1 · Escucha. No preguntes.
 > 2 · No prometas secreto — usa tu frase.
 > 3 · Que la persona no quede sola.
-> 4 · Reporta por el botón. Hoy, no cuando estés seguro.
+> 4 · Reporta por el botón «Me Pongo A Salvo del Peligro», en scout.org.co. Hoy, no cuando estés seguro. Si hay riesgo o posible delito, avisa también al Estado; si el riesgo es inmediato, primero la Policía.  *(Segunda frase añadida el 08-dic-2026, hallazgo R03 del piloto del novato: ninguna persona nombró al Estado; la tarjeta que se captura no lo decía. Fuentes: Política p. 21; Guía pp. 26, 28 y 30, ya citadas en el bloque 5.)*
 > 5 · No se lo cuentes a nadie más que a quien deba saberlo.
 >
 > Cinco líneas. Si solo te llevas una pantalla de este curso, que sea esta — hazle captura.
@@ -454,7 +455,9 @@ Y el límite del rol del adulto, Política 2025, p. 29: *"clarificar alcance del
 
 **Bloque 4 · Y ahora la parte que envejece mal** (`mission-box`) — **el corazón doctrinal de la lección**:
 
-> **Si te formaron con los documentos de 2021 o 2023, aprendiste a llamar al «referente ASP». Ese rol ya no existe.**
+> **Quizá oigas hablar del «referente ASP»: así se llamaba, en los documentos de 2021 y 2023, a quien se acudía para asesorarse sobre la ruta y gestionar los casos. Esa función ya no es suya.**
+>
+> *(Reescrito el 08-dic-2026, hallazgo H13 del piloto del novato: la frase anterior suponía que el alumno se había formado con esos documentos, y su «Ese rol ya no existe» chocaba con la regla «superado ≠ inexistente» de la línea y con la clave de la pregunta 6.1.)*
 >
 > La Guía de Prevención (2021) todavía dice, en su p. 15, *"se recomienda contactar al **Referente ASP** para recibir la asesoría de la ruta a activar"*. **El consejo sigue siendo bueno; el destinatario cambió.** Hoy, lo que hacía aquel referente lo hacen el **Comité de Gestión de Incidentes** y el **Coordinador o Coordinadora Nacional de Gestión de Incidentes**, y se llega a ellos **por el botón** *(Política 2025, p. 39)*. Nadie distinto de los integrantes designados de la Comisión Nacional puede recibir y gestionar reportes a nombre de la Asociación.
 

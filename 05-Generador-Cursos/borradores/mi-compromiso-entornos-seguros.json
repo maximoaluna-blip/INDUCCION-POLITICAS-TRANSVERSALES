@@ -3,7 +3,7 @@
   "title": "Mi Compromiso con los Entornos Seguros",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Aquí no se aprende nada nuevo: se cobra lo aprendido. Vas a mirar tu grupo con el semáforo oficial de la Asociación —17 preguntas, cinco áreas, tres colores—, a recoger lo que fuiste escribiendo curso a curso, y a salir con dos compromisos con fecha (tres si te animas con el de Inclusión) que puedas llevar al próximo consejo. Es el último curso publicado de la ruta, y el único que mira a tu grupo entero.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🗺️",
   "duration": "60 minutos",
   "status": "active",
@@ -71,6 +71,10 @@
         },
         {
           "type": "info-box",
+          "text": "🙋 <strong>¿Acabas de llegar a tu grupo, o todavía no tienes uno?</strong> El semáforo pregunta por el grupo entero, y nadie espera que un adulto nuevo sepa todas las respuestas. Contesta lo que sepas. Donde de verdad no lo sepas, no adivines un color: pon un <strong>«?»</strong> junto al ítem. Cada «?» es una pregunta para tu jefe de grupo, y llevar esas preguntas ya es un buen compromiso. Y si todavía no estás en ningún grupo, lee los diecisiete como la lista de lo que vas a preguntar al llegar."
+        },
+        {
+          "type": "info-box",
           "text": "⏱️ <strong>Unos 60 minutos, y la mayor parte no es leer: es contestar.</strong> Cada lección cierra con dos preguntas y hay que acertar <strong>las dos</strong> para seguir. <strong>No es examen:</strong> puedes reintentarlo las veces que quieras, y si te equivocas, el sistema te dice qué pregunta fallaste —no cuál era la buena— y te la vuelve a barajar. Tu avance se guarda, así que <strong>no lo hagas de una sentada</strong>: la Lección 4 te va a pedir pensar, y eso no se hace con prisa."
         },
         {
@@ -86,7 +90,7 @@
         {
           "type": "policy-quote",
           "label": "📋 La hoja lo dice en una frase: ábrela, son cuatro líneas y de ahí sale todo lo demás",
-          "source": "Autoevaluación de grupo en relación a la Política «A salvo del peligro», folio 1 — formato de la serie documental de la PNAM.",
+          "source": "Autoevaluación de grupo en relación a la Política «A salvo del peligro», folio 1 — formato de la serie documental de la Política Nacional de Adultos en el Movimiento (PNAM).",
           "text": "La puntuación en esta autoevaluación funciona como un semáforo. Cuanto más verde se encuentre, mejor. En las áreas que se obtuvo un puntaje rojo o amarillo, pueden reconocerse como aspectos a mejorar. Recomendamos elegir una o dos áreas para enfocarse en cada término y volver a realizar esta evaluación a lo largo del año para ver cómo se está realizando el seguimiento."
         },
         {
@@ -173,7 +177,7 @@
         },
         {
           "type": "info-box",
-          "text": "📭 <strong>¿Alguna caja salió vacía, o con solo un número, una palabra o un mes?</strong> Las cajas muestran el «Compromiso Personal» que escribiste al final de cada curso, y ese cuadro se queda en el navegador donde lo escribiste: «Recuperar mi avance» no lo trae. Si no lo llenaste, o cursaste en otro dispositivo, lo que ves es tu reflexión de cierre —el dato corto— o nada. Y del Curso 03 puede salirte solo la frase 1, si lo hiciste antes de octubre de 2026. En cualquiera de esos casos, <strong>escribe tú ahora en tu hoja</strong> —no en el cuadro de reflexión— lo que ese curso te habría pedido: una palabra que describa lo que te preocupa (Curso 01), una cosa que vas a hacer distinto desde mañana (Curso 02), tres frases sobre qué haces si alguien te cuenta algo (Curso 03), un ajuste para que tu grupo sea más abierto (Curso 04) y una persona de tu equipo a la que le vas a dar algo esta semana (Curso 05). Con eso tienes tu hilo, y la Lección 4 ya te funciona."
+          "text": "📭 <strong>¿Alguna caja salió vacía, incompleta o con solo un número, una palabra o un mes?</strong> Las cajas muestran el «Compromiso Personal» que escribiste al final de cada curso, y ese cuadro se queda en el navegador donde lo escribiste: «Recuperar mi avance» no lo trae. Si no lo llenaste, o cursaste en otro dispositivo, lo que ves es tu reflexión de cierre —el dato corto— o nada. En cualquiera de esos casos, <strong>escribe tú ahora en tu hoja</strong> —no en el cuadro de reflexión— lo que ese curso te habría pedido: una palabra que describa lo que te preocupa (Curso 01), una cosa que vas a hacer distinto desde mañana (Curso 02), tres frases sobre qué haces si alguien te cuenta algo (Curso 03), un ajuste para que tu grupo sea más abierto (Curso 04) y una persona de tu equipo a la que le vas a dar algo esta semana (Curso 05). Con eso tienes tu hilo, y la Lección 4 ya te funciona."
         },
         {
           "type": "mission-box",
@@ -244,6 +248,10 @@
         {
           "type": "info-box",
           "text": "⚠️ <strong>El ítem 4 nombra a alguien que ya no hace lo que el ítem supone, y lo dejamos tal cual porque así está en el formato oficial que se llena en papel.</strong> Ese reparto de tareas es de <strong>2021-2023</strong> y <strong>quedó atrás</strong>: quien recibe y gestiona un caso hoy es el <strong>Comité de Gestión de Incidentes</strong> (Política Nacional A Salvo del Peligro, dic-2025, pp. 39-42). El cargo regional <strong>sigue existiendo y sigue llamándose así</strong> — lo que ya no hace es gestionar casos. <strong>Si te formaron con el reparto antiguo, actualiza.</strong> Al contestar el ítem 4, léelo así: <em>«cada miembro del Grupo sabe por dónde se reporta y quién responde»</em> — y por dónde se reporta es el botón <strong>«Me Pongo A Salvo del Peligro»</strong> (Política 2025, p. 44). El Curso 03 lo desarrolla entero."
+        },
+        {
+          "type": "info-box",
+          "text": "🔎 <strong>Y el ítem 3, si vienes del Curso 03.</strong> Allí leíste «aquí no vas a encontrar listas de señales de abuso», y aquí el formato pregunta si los dirigentes «conocen los signos». No se contradicen: el 03 te da la <strong>conducta</strong> —reportar sin investigar— y deja las señales para un curso propio, el <a href=\"senales-maltrato-negligencia-vif.html\" target=\"_blank\" rel=\"noopener\">Curso 08, «Reconocer señales»</a>, porque una señal no es una prueba: es una razón para reportar, no para diagnosticar. La propia Política pide que la formación de los adultos incluya los «signos y síntomas de abuso» (p. 29). Si este ítem te sale en rojo o amarillo, ese curso es una respuesta concreta."
         },
         {
           "type": "heading",
@@ -361,7 +369,7 @@
           "type": "photo-upload",
           "photoId": "semaforo-lleno",
           "prompt": "📸 Hasta aquí se lee. De aquí en adelante se contesta.",
-          "hint": "Termina de ponerle color a la hoja que empezaste: los diecisiete, cada uno con 🔴, 🟡 o 🟢. <strong>No busques el color perfecto: busca el honesto.</strong> Si dudas entre amarillo y verde, es amarillo. Cuando la tengas, súbele una foto: es lo que vas a llevar al consejo.",
+          "hint": "Termina de ponerle color a la hoja que empezaste: los diecisiete, cada uno con 🔴, 🟡 o 🟢. <strong>No busques el color perfecto: busca el honesto.</strong> Si dudas entre amarillo y verde, es amarillo; si de verdad no lo sabes, «?», como te dijimos al empezar. Cuando la tengas, súbele una foto: es lo que vas a llevar al consejo.",
           "buttonLabel": "📷 Subir mi semáforo"
         }
       ],
@@ -431,7 +439,7 @@
             }
           ],
           "labels": {
-            "intro": "Abajo no eliges <strong>áreas del semáforo</strong> otra vez: eliges <strong>de qué política</strong> es cada compromiso. Te pedimos <strong>dos</strong>, y es a propósito: el semáforo solo te mira por el lado de <strong>A Salvo del Peligro</strong>, y esta ruta te enseñó también <strong>Gestión para la Motivación</strong> — que no sale en ninguna hoja y se nota en tu equipo. Y <strong>Diversidad e Inclusión</strong> está ahí para que la elijas cuando el ajuste que escribiste en el Curso 04 sea lo más urgente de tu grupo: dos es el mínimo, no el máximo.",
+            "intro": "Abajo no eliges <strong>áreas del semáforo</strong> otra vez: eliges <strong>de qué política</strong> es cada compromiso. Te pedimos <strong>dos</strong>, y es a propósito: el semáforo solo te mira por el lado de <strong>A Salvo del Peligro</strong>, y esta ruta te enseñó también <strong>Gestión para la Motivación</strong> — que no sale en ninguna hoja y se nota en tu equipo. Y <strong>Diversidad e Inclusión</strong> está ahí para que la elijas cuando el ajuste que escribiste en el Curso 04 sea lo más urgente de tu grupo: dos es el mínimo, no el máximo. Las dos cuentas no chocan: las <strong>una o dos áreas</strong> que elegiste arriba son todas del semáforo —es decir, de A Salvo del Peligro— y van juntas en el compromiso de esa política; el otro compromiso es de una política distinta.",
             "placeholderMeta": "Ej: llevar el ítem 4 al consejo y acordar quién explica la ruta de reporte a la unidad — se notará porque quedará escrito en el acta...",
             "placeholderPlazo": "Ej: antes del 6 de octubre",
             "placeholderRecursos": "Ej: los 17 ítems de este curso, el Curso 03 para la ruta de reporte, diez minutos del orden del día...",

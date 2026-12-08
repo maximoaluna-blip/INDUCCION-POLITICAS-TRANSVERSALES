@@ -1346,7 +1346,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -1427,14 +1427,14 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
             <div class="module" id="module-1">
                 <h2>👋 👋 Antes de empezar <span id="welcomeName"></span></h2>
 
-                <p>Si crees que este curso va a enseñarte a dar discursos motivadores, no. Va de algo más incómodo y más útil: <strong>la motivación no se da en general, se da en concreto y a una persona concreta</strong> — y probablemente ahora mismo hay alguien en tu equipo al que le estás dando exactamente lo que no necesita.</p>
+                <p>Si crees que este curso va a enseñarte a dar discursos motivadores, no. Va de algo más incómodo y más útil: <strong>la motivación no se da en general, se da en concreto y a una persona concreta</strong> — y, si ya tienes un equipo, probablemente ahora mismo hay alguien en él al que le estás dando exactamente lo que no necesita.</p>
 
                 <div class="info-box">⏱️ <strong>Unos 35 minutos de lectura y quizzes.</strong> Cada lección cierra con dos preguntas y hay que acertar <strong>las dos</strong> para seguir. <strong>No es examen:</strong> puedes reintentarlo las veces que quieras, y fallar es parte de aprender esto: si te equivocas, el sistema te dice qué pregunta fallaste —no cuál era la buena— y te la vuelve a barajar. Tu avance se guarda, así que no hace falta hacerlo de una sentada.</div>
 
                 <h3>🎯 Objetivos del Curso</h3>
 <ul>
                     <li><strong>Distinguir</strong> motivo, motivación y motivar según la cartilla.</li>
-                    <li><strong>Nombrar</strong> las cuatro familias en que la cartilla agrupa las maneras de dar, y saber por qué son veinticinco y no veintiséis.</li>
+                    <li><strong>Nombrar</strong> las cuatro familias en que la cartilla agrupa las maneras de dar, y cuál de las veintiséis maneras que desarrolla se queda fuera de ellas.</li>
                     <li><strong>Elegir</strong>, para un adulto concreto de tu equipo, <strong>una</strong> manera de dar de las veintiséis que puedas entregarle esta semana — y saber por qué esa y no la que te gustaría recibir a ti.</li>
                     <li><strong>Reconocer</strong> los cuatro momentos que la cartilla señala para motivar.</li>
                     <li><strong>Explicar</strong> por qué «nadie es responsable de tu motivación» y qué haces tú con eso.</li>
@@ -1507,7 +1507,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>De las cuatro razones, ¿cuál te mueve <strong>a ti</strong>? No la que suena mejor en una reunión de dirigentes: piensa en <strong>el último sábado que te levantaste temprano para el grupo</strong> teniendo excusas de sobra para no hacerlo. ¿Por cuál de las cuatro fuiste ese día? Escríbelo en una línea. Y si ninguna de las cuatro lo explica, escribe la tuya — eso también es un dato, y de los buenos.</p>
-                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(2, this.value)"></textarea>
+                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(2, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 1</h3>
@@ -1588,7 +1588,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Piensa en la última reunión de adultos de tu grupo. ¿Hubo algún momento en que alguien saliera con <strong>menos</strong> motivos de los que entró? No hace falta que fuera una pelea: basta un silencio, una respuesta cortante, una idea que nadie recogió. Descríbelo en una línea, sin nombres.</p>
-                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(3, this.value)"></textarea>
+                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(3, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 2</h3>
@@ -1684,7 +1684,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Elige a <strong>una</strong> persona de tu equipo de adultos. Una, con nombre — aunque no lo escribas. De las cuatro familias, ¿cuál crees que le falta? No la que a ti te gustaría recibir: <strong>la que le falta a ella</strong>. Y escribe una cosa concreta que puedas darle esta semana.</p>
-                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(4, this.value)"></textarea>
+                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(4, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 3</h3>
@@ -1764,7 +1764,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>De las tres —información, reconocimiento, confianza—, ¿cuál te falta <strong>a ti</strong> ahora mismo en tu grupo? Y ahora la incómoda, que es la que sirve: <strong>¿cuál estás dejando de dar tú, y a quién?</strong> Piensa en la persona, pero escribe las dos respuestas sin nombre ni cargo: basta con «a alguien de mi rama» o «a uno de los nuevos».</p>
-                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(5, this.value)"></textarea>
+                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(5, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 4</h3>
@@ -1841,7 +1841,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Mira el ciclo o el trimestre que tienes por delante. Señala <strong>el día concreto</strong> en que va a costar más — ese que ya sabes que va a costar. Escríbelo con fecha, y debajo, qué vas a preparar para ese día.</p>
-                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(6, this.value)"></textarea>
+                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(6, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 5</h3>
@@ -1902,7 +1902,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <p>Lo segundo que dice es que <strong>la motivación no es una y para siempre</strong>. Compara al adulto voluntario que acaba de entrar —<em>«estudiante, con tiempo libre y poco dinero»</em>— con el que lleva ocho años —<em>«trabajador, con hipoteca»</em>—. Y entonces cierra la trampa: <strong>puede ser la misma persona.</strong> Lo que te movía a los veinte no tiene por qué moverte a los treinta y cinco, y eso no es que te hayas enfriado: es que cambiaste.</p>
 
-                <div class="mission-box"><strong>«…debes hacer lo mismo con tus motivaciones. Nadie es responsable de tu motivación. Los demás pueden ayudar, pero tú eliges lo que haces, cuanto lo haces y por qué lo haces…»</strong><br><br><em>— Gestión para la Motivación, §7.1, folio 44</em><br><br>La cartilla lo dice comparándolo con algo que ya haces: <strong>igual que se actualiza y se renueva la Promesa</strong> para adaptarla a tu situación, toca actualizar los motivos.</div>
+                <div class="mission-box"><strong>«…debes hacer lo mismo con tus motivaciones. Nadie es responsable de tu motivación. Los demás pueden ayudar, pero tú eliges lo que haces, cuanto lo haces y por qué lo haces…»</strong><br><br><em>— Gestión para la Motivación, §7.1, folio 44</em><br><br>La cartilla lo compara con una costumbre scout: <strong>igual que la Promesa Scout se actualiza y se renueva periódicamente</strong> para adaptarla a la situación de cada uno, toca actualizar los motivos.</div>
 
                 <div class="info-box">⚖️ <strong>Las dos mitades van juntas.</strong> «Nadie es responsable de tu motivación» suena a <em>«apáñatelas»</em> — y sería justo lo contrario de un curso sobre cuidar a los adultos. Pero la misma frase sigue: <strong>«los demás pueden ayudar»</strong>. Lo que dice es que <strong>nadie puede hacerlo por ti</strong>, no que nadie deba ayudarte. Saber qué te motiva y <strong>decírselo a tu equipo</strong> es parte del trabajo: la cartilla pide expresamente que la persona lo sepa, que sus compañeros lo sepan, y que se lo proporcionen.</div>
 
@@ -1921,7 +1921,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>La cartilla propone cambiar la buena acción diaria por esto: cada día, una persona, y darle motivos. Empieza por una semana. Elige <strong>una</strong> de las veintiséis maneras de dar que puedas hacer en cinco minutos, pensando en una persona concreta de tu equipo, y <strong>escribe aquí solo cuál escogiste</strong> (su número o su nombre). Tu frase completa no va aquí: la escribes al final, en el cuadro «Compromiso Personal», que se queda solo en tu navegador.</p>
-                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(7, this.value)"></textarea>
+                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(7, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 6</h3>
@@ -2436,7 +2436,8 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         var avisoAnotaciones = anotaciones > 0
             ? '<p style="color: #636363; margin-top: 10px;">Tienes <strong>' + anotaciones +
               '</strong> anotaciones guardadas (reflexiones, compromisos o planes). ' +
-              'Lo que escribes <strong>no se recupera por correo</strong>: se queda en el navegador donde lo escribiste. ' +
+              'Lo que escribes <strong>no se recupera por correo</strong>: tu copia está en el navegador donde lo escribiste. ' +
+              '(Las reflexiones las recibe también el equipo de formación; tu compromiso del cierre, no.) ' +
               'Abre el curso en ese dispositivo para verlas.</p>'
             : '';
 
@@ -2449,7 +2450,7 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         }
         showModule(lastModule > 0 ? lastModule : 1);
     } else {
-        var reason = (data && (data.error || data.message)) || 'No se encontro avance asociado a este correo.';
+        var reason = (data && (data.error || data.message)) || 'No se encontró avance asociado a este correo.';
         // Un codigo errado no es "no tienes cuenta": se dice que hacer con el codigo.
         if (data && data.data && data.data.codeError) {
             msgDiv.innerHTML = '<p style="color: #B34700; font-weight: 600;">⚠️ ' + escapeHtml(reason) + '</p>' +
@@ -3804,7 +3805,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -3922,7 +3923,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -3983,7 +3984,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -4103,7 +4104,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -4139,7 +4141,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {

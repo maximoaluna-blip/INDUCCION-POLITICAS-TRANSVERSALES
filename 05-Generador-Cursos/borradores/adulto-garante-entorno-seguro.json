@@ -3,7 +3,7 @@
   "title": "El Adulto como Garante: reportar, no investigar",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Tu trabajo no es descubrir qué pasó. En 45 minutos vas a saber qué significa ser garante, cómo funciona la práctica 2+1 en tu día a día, qué decir exactamente cuando alguien te revela algo, por dónde entra un reporte y qué pasa después, dónde termina tu rol y por qué cuidarte a ti también es parte de la política. No hay listas de señales: hay conducta.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🤝",
   "duration": "45 minutos",
   "status": "active",
@@ -57,7 +57,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>3. Aquí no vas a encontrar listas de señales de abuso.</strong> No por pudor: porque reconocer señales es otro oficio, y una lista sin acompañamiento invita justo a lo que la política prohíbe — diagnosticar. Ese contenido tendrá su propio curso en el Nivel 2 de esta línea, con la advertencia y el cuidado que pide. Hoy trabajamos <strong>conducta</strong>: qué haces tú."
+          "text": "<strong>3. Aquí no vas a encontrar listas de señales de abuso.</strong> No por pudor: porque reconocer señales es otro oficio, y una lista sin acompañamiento invita justo a lo que la política prohíbe — diagnosticar. Ese contenido tiene su propio curso en el Nivel 2 de esta línea —el <a href=\"senales-maltrato-negligencia-vif.html\" target=\"_blank\" rel=\"noopener\">Curso 08, «Reconocer señales»</a>—, con la advertencia y el cuidado que pide: allí se aprende a mirar para reportar, no para diagnosticar. Hoy trabajamos <strong>conducta</strong>: qué haces tú."
         },
         {
           "type": "paragraph",
@@ -215,6 +215,12 @@
               "borderColor": "#1e88e5"
             },
             {
+              "title": "🧑 Si tienes casi la edad de los mayores de la unidad",
+              "description": "La medida no se ajusta por edad ni por confianza: si tú ya eres mayor de edad y él todavía no, eres un adulto con un menor. Que hayan sido compañeros, o que te traten como a uno más, no la suspende: es justo cuando más fácil se olvida.",
+              "color": "#fce4ec",
+              "borderColor": "#d81b60"
+            },
+            {
               "title": "🧑‍🤝‍🧑 Y también entre adultos",
               "description": "La política extiende la medida a las comunicaciones entre adultos. Aplica a una reunión donde alguien queda a solas con la persona a la que le reporta.",
               "color": "#f3e5f5",
@@ -283,11 +289,11 @@
           "type": "policy-quote",
           "label": "📋 Ver el texto de la Guía",
           "source": "Guía de Prevención y Atención del Daño (Scouts de Colombia, 2020-2021), p. 15.",
-          "text": "Es importante que en ningún momento se le falte al respeto a la presunta víctima, juzgando, poniendo en evidencia o interrogando inquisitivamente al niño, la niña, adolescente o joven, o adulto, ya que esto se puede convertir en otra vulneración de derechos para los mismos…"
+          "text": "Es importante que en ningún momento se le falte al respeto a la presunta víctima, juzgando, poniendo en evidencia o interrogando inquisitivamente al niño, la niña, adolescente o joven, o adulto, ya que esto se puede convertir en otra vulneración de derechos para los mismos, las preguntas deben ser claras y concisas y solo para tomar información que en realidad ayude a esclarecer la situación."
         },
         {
           "type": "info-box",
-          "text": "⏳ <strong>Una nota sobre esta cita.</strong> La Guía es de 2021 y todavía contemplaba que preguntaras un poco. La Política de 2025 cerró esa puerta: tu función no es investigativa. Manda la Política."
+          "text": "⏳ <strong>Una nota sobre esta cita, porque su última frase confunde.</strong> En 2021 la Guía todavía dejaba al adulto hacer algunas preguntas —«claras y concisas», para «esclarecer la situación»—. La Política de 2025 cerró esa puerta: tu función «en ningún caso» es «de carácter investigativo» (p. 29), y esclarecer los hechos le toca al Comité de Gestión de Incidentes, como verás en la lección siguiente. Donde las dos difieren, manda la Política. Para ti, hoy, la regla es más simple que la de 2021: <strong>escucha y no preguntes</strong>. Lo que no entiendas no hace falta entenderlo para reportar."
         },
         {
           "type": "heading",
@@ -363,7 +369,7 @@
         },
         {
           "type": "mission-box",
-          "text": "<strong>Si pasa hoy.</strong><br>1 · Escucha. No preguntes.<br>2 · No prometas secreto — usa tu frase.<br>3 · Que la persona no quede sola.<br>4 · Reporta por el botón «Me Pongo A Salvo del Peligro», en scout.org.co. Hoy, no cuando estés seguro.<br>5 · No se lo cuentes a nadie más que a quien deba saberlo.<br><br>Cinco líneas. Si solo te llevas una pantalla de este curso, que sea esta — hazle captura."
+          "text": "<strong>Si pasa hoy.</strong><br>1 · Escucha. No preguntes.<br>2 · No prometas secreto — usa tu frase.<br>3 · Que la persona no quede sola.<br>4 · Reporta por el botón «Me Pongo A Salvo del Peligro», en scout.org.co. Hoy, no cuando estés seguro. Si hay riesgo o posible delito, avisa también al Estado; si el riesgo es inmediato, primero la Policía.<br>5 · No se lo cuentes a nadie más que a quien deba saberlo.<br><br>Cinco líneas. Si solo te llevas una pantalla de este curso, que sea esta — hazle captura."
         }
       ],
       "reflection": {
@@ -649,7 +655,7 @@
         },
         {
           "type": "mission-box",
-          "text": "<strong>Si te formaron con los documentos de 2021 o 2023, aprendiste a llamar al «referente ASP». Ese rol ya no existe.</strong>"
+          "text": "<strong>Quizá oigas hablar del «referente ASP»: así se llamaba, en los documentos de 2021 y 2023, a quien se acudía para asesorarse sobre la ruta y gestionar los casos. Esa función ya no es suya.</strong>"
         },
         {
           "type": "paragraph",

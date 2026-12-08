@@ -5,6 +5,7 @@
 > **Fuente rectora:** *Autoevaluación de grupo en relación a la Política «A salvo del peligro»* (formato de la serie documental de la PNAM, 2 folios).
 > **Ficha del Plan:** `../Plan-de-Formacion-Linea-Politicas-Transversales.md` §3.2.
 > **Antes de tocar este diseño, leer `../CREAR-CURSO.md` §4-bis.**
+> **Cambios del 08-dic-2026 (piloto del voluntario novato, `docs/piloto-novato/2026-12-06-pt/decisiones.md`), aplicados en el JSON, que manda:** caja en la intro para quien acaba de llegar o no tiene grupo (los ítems que no sabe se marcan «?» y se vuelven preguntas para su jefe de grupo; H04), y la misma salida en la pista de la foto; la sigla PNAM desplegada en la fuente (H12); fuera la frase sobre el Curso 03 «antes de octubre de 2026» en el aviso de cajas vacías (H15); el bloque 4-bis (H02), y una frase en el constructor que separa las una o dos **áreas** del semáforo de las dos **políticas** del compromiso (R28).
 
 ---
 
@@ -188,6 +189,8 @@ El adulto entra con **cuatro cursos de doctrina en la cabeza** y sale con **dos 
 **Bloque 4** (`info-box`) — ⛔ **la glosa obligatoria del ítem 4.** Redacción cuidada para que caiga dentro de la ventana de la compuerta del ADR-060 y con marcador de superación:
 
 > ⚠️ **El ítem 4 nombra al «referente Safe From Harm», y ese término es de 2021-2023: hoy está superado.** Lo dejamos como está porque es el formato oficial tal cual se llena en papel. Pero **si te formaron con él, actualiza**: quien recibe y gestiona un caso hoy es el **Comité de Gestión de Incidentes** (Política 2025, pp. 39-42). El cargo regional sigue existiendo, pero **ya no gestiona casos**. Al contestar este ítem, léelo como *«cada miembro del Grupo sabe por dónde se reporta y quién responde»*.
+
+**Bloque 4-bis** (`info-box`, añadido el 08-dic-2026, hallazgo H02 del piloto del novato) — **concilia el ítem 3 con el Curso 03.** Las tres personas del piloto leyeron contradicción entre *«Aquí no vas a encontrar listas de señales de abuso»* (Curso 03) y el ítem 3 (*«conocen los signos del abuso»*). La caja explica que el 03 da la conducta y deja las señales al **Curso 08, «Reconocer señales»** (enlazado), y cita la Política p. 29: la formación de los adultos incluye los *«signos y síntomas de abuso»*.
 
 **Bloque 5** (`list`, ordenada) — **los dos ítems de LIDERAZGO**, literales.
 

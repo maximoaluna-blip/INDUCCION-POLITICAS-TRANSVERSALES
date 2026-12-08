@@ -1,6 +1,7 @@
 # Diseño del Curso 05 — 💪 Gestión para la Motivación: motivar es dar
 
 > **Línea:** Políticas Transversales · **Nivel 1** Ruta de Fundamentación · `gestion-para-la-motivacion`
+> **Cambios del 08-dic-2026 (piloto del voluntario novato, `docs/piloto-novato/2026-12-06-pt/decisiones.md`), aplicados en el JSON, que manda:** el objetivo 2 pide nombrar las cuatro familias y cuál de las veintiséis maneras queda fuera de ellas, en vez de «saber por qué son veinticinco y no veintiséis» (H14); la comparación con la Promesa en «Tu propia gasolina» ya no supone que el alumno la hizo (H05; cartilla §7.1, folio 44); la intro dice «si ya tienes un equipo» (H04).
 > **Estado:** diseño, 18-sep-2026. Sin construir.
 > **Fuente rectora:** *Gestión para la Motivación* (DNAM, agosto de 2020).
 > **Ficha del Plan:** `../Plan-de-Formacion-Linea-Politicas-Transversales.md` §3.2.
@@ -120,7 +121,7 @@ El adulto entra creyendo que motivar es **dar ánimo** —una charla, una palmad
 
 ### 4.1 Lección 0 — 👋 Antes de empezar
 
-> **Si crees que este curso va a enseñarte a dar discursos motivadores, no. Va de algo más incómodo y más útil: que la motivación no se da en general, se da en concreto y a una persona concreta — y que probablemente ahora mismo hay alguien en tu equipo al que le estás dando exactamente lo que no necesita.**
+> **Si crees que este curso va a enseñarte a dar discursos motivadores, no. Va de algo más incómodo y más útil: que la motivación no se da en general, se da en concreto y a una persona concreta — y que, si ya tienes un equipo, probablemente ahora mismo hay alguien en él al que le estás dando exactamente lo que no necesita.**
 
 `course-objectives` con los cinco. Y el `info-box` de orientación **con el aviso del 70 %** (el motor pide 70 % y con dos preguntas eso es un 100 %).
 

@@ -1346,7 +1346,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -1469,7 +1469,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="info-box"><strong>Idea central:</strong> esto no salió de una reunión. Salió de la ley — y el nombre ya lo dijiste tú.</div>
 
-                <p>La política se llama <strong>«Haré todo cuanto de mí dependa: Política Nacional de Entornos Seguros»</strong> — de ahí sale el nombre de este curso. Si te suena, es porque esa frase ya la dijiste: está en medio de tu Promesa.</p>
+                <p>La política se llama <strong>«Haré todo cuanto de mí dependa: Política Nacional de Entornos Seguros»</strong> — de ahí sale el nombre de este curso. Si te suena, es porque sale de la <strong>Promesa Scout</strong>: si ya hiciste la tuya, esa frase ya la dijiste; si todavía no, es la que vas a decir.</p>
 
                 <details class="policy-quote">
                     <summary>📋 Ver el texto de la Promesa</summary>
@@ -1477,7 +1477,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     <p class="policy-quote-source">— Estatuto Nacional de la Asociación Scouts de Colombia (2025), Artículo 5, p. 4.</p>
                 </details>
 
-                <p>Fíjate dónde está: <strong>en medio, no al principio</strong>. La Promesa no empieza «Haré todo cuanto…». El título de la política toma esa frase del cuerpo de la Promesa y la pone en primera persona del futuro. Es un guiño, y es deliberado: lo que la política pide no es nuevo — <strong>ya lo prometiste</strong>.</p>
+                <p>Fíjate en lo que hace el título. La Promesa dice «prometo hacer todo cuanto de mí dependa», y la política lo convierte en «Haré todo cuanto de mí dependa», en primera persona del futuro. Es un guiño, y es deliberado: lo que la política pide no es nuevo — <strong>es lo que promete todo scout</strong>.</p>
 
                 <h3>Y no salió de una reunión: salió de la ley</h3>
 
@@ -1494,7 +1494,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
                     <div class="timeline-item">
                         <h4>2020 · Acuerdo C.S.N. 405</h4>
-                        <p>La ASC adopta formalmente la Política Mundial A Salvo del Peligro, con aplicación ajustada al contexto nacional.</p>
+                        <p>La ASC adopta formalmente la Política Mundial A Salvo del Peligro, con aplicación ajustada al contexto nacional. En el mismo acto adopta también una política de Diversidad e Inclusión: de ella habla el Curso 01, y la trabaja el Curso 04.</p>
                     </div>
                     <div class="timeline-item">
                         <h4>Diciembre de 2025 · Acuerdo C.S.N. 657</h4>
@@ -1508,8 +1508,8 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
 
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
-                    <p>«Haré todo cuanto de mí dependa» ya lo dijiste tú, en voz alta y delante de gente. Escribe una cosa concreta que hayas hecho en tu grupo en los últimos tres meses —una sola, por pequeña que sea— que ahora reconozcas como parte de ese compromiso: revisar algo, preguntar algo, no dejar pasar algo. Si te cuesta encontrarla, tampoco pasa nada: escribe entonces cuál vas a poder escribir dentro de tres meses.</p>
-                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(2, this.value)"></textarea>
+                    <p>«Haré todo cuanto de mí dependa» es lo que se promete en voz alta y delante de gente — si ya hiciste tu Promesa, lo dijiste tú. Escribe una cosa concreta que hayas hecho en tu grupo en los últimos tres meses —una sola, por pequeña que sea— que ahora reconozcas como parte de ese compromiso: revisar algo, preguntar algo, no dejar pasar algo. Si te cuesta encontrarla, tampoco pasa nada: escribe entonces cuál vas a poder escribir dentro de tres meses.</p>
+                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(2, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 1</h3>
@@ -1531,18 +1531,18 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
 
                     <div class="question">
-                        <h4>2. Un dirigente dice que la política le impone compromisos nuevos. Le muestras que el nombre mismo de la política sale de una frase de su Promesa Scout. ¿En qué parte de la Promesa está «hacer todo cuanto de mí dependa»?</h4>
+                        <h4>2. Un dirigente dice que la política le impone compromisos nuevos. Le muestras que el título de la política sale de una frase de la Promesa Scout. ¿Qué hace el título con esa frase?</h4>
                         <label class="option" onclick="selectOption(this, 0)">
                             <input type="radio" name="q11">
-                            En el inicio: la Promesa abre con esa frase, y el título la pone en primera persona del futuro.
+                            La pasa a primera persona del plural: de «prometo hacer» a «Haremos», para que hable por toda la Asociación.
                         </label>
                         <label class="option" onclick="selectOption(this, 1)">
                             <input type="radio" name="q11">
-                            En el cierre: la Promesa termina con esa frase, y el título la pone en primera persona del futuro.
+                            La deja tal como está en la Promesa, «prometo hacer», y solo le añade delante el nombre de la política.
                         </label>
                         <label class="option" onclick="selectOption(this, 2)">
                             <input type="radio" name="q11">
-                            En el medio: está dentro del cuerpo de la Promesa, y el título la pone en primera persona del futuro.
+                            La pasa a primera persona del futuro: de «prometo hacer» a «Haré», sin cambiar el resto de la frase.
                         </label>
                     </div>
 
@@ -1604,7 +1604,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>«La política me protege a mí también.» Ponle un caso, porque en abstracto esa frase no se cree. Piensa en un momento del último año en tu grupo —un consejo, un chat, una salida— en el que a ti o a otro adulto se le habló mal, se le pasó por encima o se le pidió callar algo. No des nombres. Escribe la situación en una línea, y debajo qué habrías querido que pasara. Si no se te ocurre ninguna, escríbelo también: es un buen dato.</p>
-                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(3, this.value)"></textarea>
+                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(3, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 2</h3>
@@ -1687,7 +1687,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Piensa en la última actividad que planeaste o acompañaste. Nombra un peligro que había —no un riesgo: una cosa o situación con potencial de hacer daño— y una decisión concreta que tomaron, o que pudieron haber tomado, para bajar la probabilidad de que le hiciera daño a alguien. Si no se te ocurre ningún peligro, mira otra vez: el transporte cuenta.</p>
-                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(4, this.value)"></textarea>
+                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(4, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 3</h3>
@@ -1766,7 +1766,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>De las cuatro maneras de llegar a un entorno inseguro —falta de protocolos, ausencia de supervisión, normalización de conductas violentas, invisibilización—, ¿cuál se parece más a algo que hayas visto en un grupo scout? No hace falta que sea el tuyo ni que des nombres. Escribe qué viste y qué lo hacía pasar desapercibido. Si la respuesta es «en ninguno», vuelve a la tercera: «así se ha hecho siempre» casi nunca se ve desde adentro. Pregúntate qué costumbre de tu grupo le explicarías con algo de vergüenza a un papá que llega nuevo.</p>
-                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(5, this.value)"></textarea>
+                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(5, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 4</h3>
@@ -1851,7 +1851,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>«No cabrá la posibilidad de guardar ningún secreto.» Piensa en una situación —real o verosímil— en la que a ti te costaría cumplir eso. No busques un caso grave: busca el incómodo, el del compañero que aprecias, el de la familia que va a quedar mal. Escribe qué te costaría, en una frase. Y no te quedes ahí: lo que hace cumplible esa frase no es tener más valor, es tener las palabras listas — y eso es la lección «Si alguien te cuenta algo» del Curso 03.</p>
-                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(6, this.value)"></textarea>
+                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(6, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 5</h3>
@@ -1873,10 +1873,10 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                     </div>
 
                     <div class="question">
-                        <h4>2. Un scout de 15 años de tu tropa, que ya hizo su Promesa, se entera de un posible delito contra una compañera. Según la Declaración, ¿le corresponde la obligación de informar, derivar o reportar?</h4>
+                        <h4>2. Un guía de patrulla de 15 años se entera de un posible delito contra una scout de su patrulla. Según la Declaración, ¿le corresponde la obligación de informar, derivar o reportar, y por qué?</h4>
                         <label class="option" onclick="selectOption(this, 0)">
                             <input type="radio" name="q51">
-                            Le corresponde: la Declaración se la da a toda persona de la Asociación que ya hizo su Promesa.
+                            Le corresponde: la Declaración se la da a toda persona de la Asociación con otros a su cargo.
                         </label>
                         <label class="option" onclick="selectOption(this, 1)">
                             <input type="radio" name="q51">
@@ -1924,7 +1924,7 @@ html[data-theme="dark"] .courses-suggestion-empty { color: #e8c766; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Mira el último mes del grupo de WhatsApp de adultos de tu grupo, y míralo dos veces. La primera, buscando algo que tú no volverías a escribir. La segunda, buscando algo que a otro le dolió y nadie cortó. No cuentes ninguna de las dos cosas. ¿Cuál de las dos miradas te costó más, y cuántos mensajes encontraste en ella? <strong>Escribe solo eso</strong> — por ejemplo, «la primera, 2». La frase con lo que vas a hacer distinto a partir de mañana la escribes al final, en el cuadro «Compromiso Personal», que se queda solo en tu navegador.</p>
-                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(7, this.value)"></textarea>
+                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(7, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 6</h3>
@@ -2439,7 +2439,8 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         var avisoAnotaciones = anotaciones > 0
             ? '<p style="color: #636363; margin-top: 10px;">Tienes <strong>' + anotaciones +
               '</strong> anotaciones guardadas (reflexiones, compromisos o planes). ' +
-              'Lo que escribes <strong>no se recupera por correo</strong>: se queda en el navegador donde lo escribiste. ' +
+              'Lo que escribes <strong>no se recupera por correo</strong>: tu copia está en el navegador donde lo escribiste. ' +
+              '(Las reflexiones las recibe también el equipo de formación; tu compromiso del cierre, no.) ' +
               'Abre el curso en ese dispositivo para verlas.</p>'
             : '';
 
@@ -2452,7 +2453,7 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         }
         showModule(lastModule > 0 ? lastModule : 1);
     } else {
-        var reason = (data && (data.error || data.message)) || 'No se encontro avance asociado a este correo.';
+        var reason = (data && (data.error || data.message)) || 'No se encontró avance asociado a este correo.';
         // Un codigo errado no es "no tienes cuenta": se dice que hacer con el codigo.
         if (data && data.data && data.data.codeError) {
             msgDiv.innerHTML = '<p style="color: #B34700; font-weight: 600;">⚠️ ' + escapeHtml(reason) + '</p>' +
@@ -3807,7 +3808,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -3925,7 +3926,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -3986,7 +3987,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -4106,7 +4107,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -4142,7 +4144,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {

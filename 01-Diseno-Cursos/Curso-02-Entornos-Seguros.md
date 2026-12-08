@@ -1,6 +1,7 @@
 # Diseño del Curso 02 — 🏕️ Entornos Seguros: la Política A Salvo del Peligro
 
 > **Línea:** Políticas Transversales · **Nivel 1** Ruta de Fundamentación · `entornos-seguros-politica-asp`
+> **Cambios del 08-dic-2026 (piloto del voluntario novato, `docs/piloto-novato/2026-12-06-pt/decisiones.md`), aplicados en el JSON, que manda:** la lección 1 ya no da por hecho que el alumno hizo la Promesa (H05) ni dice que la frase está «en medio» de ella (R05: en el Estatuto 2025, Art. 5, p. 4, llega justo después de «prometo»); su pregunta 2 pregunta qué hace el título con la frase (la pasa a «Haré»); la línea de tiempo del Acuerdo 405 suma que en el mismo acto se adoptó una política de Diversidad e Inclusión, sin decir cuál (H06, Política p. 5, ADR-097); en la pregunta 2 de la Declaración, el distractor «que ya hizo su Promesa» se cambió por uno que el curso no respalda (H07).
 > **Estado:** diseño, 18-sep-2026. Sin construir.
 > **Fuente rectora:** *Política Nacional A Salvo del Peligro — «Haré todo cuanto de mí dependa»* (Acuerdo C.S.N. 657 del 3-dic-2025).
 > **Ficha del Plan:** `../Plan-de-Formacion-Linea-Politicas-Transversales.md` §3.2.

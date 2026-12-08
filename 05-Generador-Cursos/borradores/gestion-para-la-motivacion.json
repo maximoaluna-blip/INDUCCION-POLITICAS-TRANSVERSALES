@@ -3,7 +3,7 @@
   "title": "Gestión para la Motivación: motivar es dar",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "Motivar no es dar ánimo: es dar algo, y distinto a cada uno. Aquí vas a saber qué separa un motivo de una motivación, las veintiséis maneras concretas de dar que propone la ASC, en cuáles tres conviene detenerse porque no cuestan nada, cuándo hacerlo y —lo que casi nadie se plantea— de dónde sacas la tuya. Es el curso de cuidar a los adultos que cuidan.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "💪",
   "duration": "35 minutos",
   "status": "active",
@@ -73,7 +73,7 @@
       "sections": [
         {
           "type": "paragraph",
-          "text": "Si crees que este curso va a enseñarte a dar discursos motivadores, no. Va de algo más incómodo y más útil: <strong>la motivación no se da en general, se da en concreto y a una persona concreta</strong> — y probablemente ahora mismo hay alguien en tu equipo al que le estás dando exactamente lo que no necesita."
+          "text": "Si crees que este curso va a enseñarte a dar discursos motivadores, no. Va de algo más incómodo y más útil: <strong>la motivación no se da en general, se da en concreto y a una persona concreta</strong> — y, si ya tienes un equipo, probablemente ahora mismo hay alguien en él al que le estás dando exactamente lo que no necesita."
         },
         {
           "type": "info-box",
@@ -83,7 +83,7 @@
           "type": "course-objectives",
           "items": [
             "<strong>Distinguir</strong> motivo, motivación y motivar según la cartilla.",
-            "<strong>Nombrar</strong> las cuatro familias en que la cartilla agrupa las maneras de dar, y saber por qué son veinticinco y no veintiséis.",
+            "<strong>Nombrar</strong> las cuatro familias en que la cartilla agrupa las maneras de dar, y cuál de las veintiséis maneras que desarrolla se queda fuera de ellas.",
             "<strong>Elegir</strong>, para un adulto concreto de tu equipo, <strong>una</strong> manera de dar de las veintiséis que puedas entregarle esta semana — y saber por qué esa y no la que te gustaría recibir a ti.",
             "<strong>Reconocer</strong> los cuatro momentos que la cartilla señala para motivar.",
             "<strong>Explicar</strong> por qué «nadie es responsable de tu motivación» y qué haces tú con eso."
@@ -585,7 +585,7 @@
         },
         {
           "type": "mission-box",
-          "text": "<strong>«…debes hacer lo mismo con tus motivaciones. Nadie es responsable de tu motivación. Los demás pueden ayudar, pero tú eliges lo que haces, cuanto lo haces y por qué lo haces…»</strong><br><br><em>— Gestión para la Motivación, §7.1, folio 44</em><br><br>La cartilla lo dice comparándolo con algo que ya haces: <strong>igual que se actualiza y se renueva la Promesa</strong> para adaptarla a tu situación, toca actualizar los motivos."
+          "text": "<strong>«…debes hacer lo mismo con tus motivaciones. Nadie es responsable de tu motivación. Los demás pueden ayudar, pero tú eliges lo que haces, cuanto lo haces y por qué lo haces…»</strong><br><br><em>— Gestión para la Motivación, §7.1, folio 44</em><br><br>La cartilla lo compara con una costumbre scout: <strong>igual que la Promesa Scout se actualiza y se renueva periódicamente</strong> para adaptarla a la situación de cada uno, toca actualizar los motivos."
         },
         {
           "type": "info-box",

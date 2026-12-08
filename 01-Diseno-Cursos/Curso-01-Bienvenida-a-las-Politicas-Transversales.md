@@ -1,6 +1,7 @@
 # Curso 01 — 🛡️ Bienvenida a las Políticas Transversales
 
 > **Línea:** Políticas Transversales · **Nivel 1 — Ruta de Fundamentación** · **`courseId`: `bienvenida-politicas-transversales`** · **`order`: 1**
+> **Cambios del 08-dic-2026 (piloto del voluntario novato, `docs/piloto-novato/2026-12-06-pt/decisiones.md`), aplicados en el JSON, que manda:** la pregunta 1 del quiz de «Cuidar» ya no pide la página del PDF (p. 11, que solo estaba en la referencia y competía con las pp. 30 y 33 del mismo curso): ahora pide lo que dicen las dos citas, que la política obliga a toda la membresía y también protege al adulto (H03); la intro despliega «la Cartilla» como *Cartilla Metodológica* (H10) y avisa que las casillas del correo se explican en la Lección 5, donde SISCOUT queda glosado (H09); la lección de Diversidad e Inclusión dice que el Acuerdo 405 es el mismo con el que se adoptó A Salvo del Peligro, para que case con la línea de tiempo del Curso 02 (H06, ADR-097).
 > **Estado:** diseño del 17-sep-2026, tras la aprobación del Plan de Línea (**ADR-059**). Primer curso construido de la línea después del 03.
 > **Duración: 35 minutos**, medidos al cerrar las tres auditorías (**ADR-047**) — 4.358 palabras a 124,5 pal/min. El plan estimó 25.
 
